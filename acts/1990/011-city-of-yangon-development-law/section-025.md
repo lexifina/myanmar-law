@@ -1,0 +1,2 @@
+# Section 25
+In order to have speedy trial .and disposal of municipal cases involving commission of offences for which proceedings have been instituted in respect of the City of Yangon Municipal Act, rules, bye-laws, orders and directives, the Committee shall carry out in consultation with the Supreme Court for opening of Courts at appropriate places within the limits of the City of Yangon Municipality.
