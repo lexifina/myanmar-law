@@ -1,0 +1,3 @@
+# Section 14
+(a) The Ministry of Mines shall from time to time designate by notification areas where discovered blocks for gemstone production operation would be permitted;
+(b) If a person who, under the existing law has the right of cultivation, right of possession, right of use and occupancy, beneficial enjoyment, right of succession or transfer of a land which is situated within the designated area under sub-section (a), is desirous of carrying out gemstone production on the said land, application may be made to the Ministry of Mines in accordance with the stipulations for the issuance of a permit for the discovered block.
