@@ -1,0 +1,2 @@
+# Section 17
+The President of the Union may order any person apprehended or detained under the provisions of this Act to remove himself from any part of the Union of Burma in which all the provisions of this Act are for the time being in force, by sea or by such route as the President of the Union may direct; or the President of the Union may cause him to be removed from any such part of the Union of Burma by such route and in such manner as to the President of the Union shall seem fit.

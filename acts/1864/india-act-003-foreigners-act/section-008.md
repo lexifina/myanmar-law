@@ -1,0 +1,2 @@
+# Section 8 THE FOREIGNERS ACT
+The provisions of the last two preceding sections shall not extend to any person being the master or commander of a vessel or employed therein, but if any such person shall be in any part of the Union of Burma in which all the provisions of this Act are for the time being in force, after he shall have ceased to be actually employed in a vessel, he shall forthwith report himself in manner aforesaid.

@@ -1,0 +1,2 @@
+# Section 6
+Every foreigner on arriving in any part of the Union of Burma in which all the provisions of this Act are for the time being in force under an order issued as provided in the last preceding section from any port or place not within the Union of Burma, or from any port or place within the Union of Burma where all the provisions of this Act are not in force, shall forthwith report himself to the District Magistrate, or to such other officer as shall be appointed to receive such reports by the President of the Union.
