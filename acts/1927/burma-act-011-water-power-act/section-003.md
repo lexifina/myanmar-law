@@ -1,0 +1,2 @@
+# Section 3 When licence is necessary for use of public waters
+When rules made under this Act prescribe licences for the use of any public water for obtaining energy or for mining operations, no person shall use, or attempt to use, any such water for any such purpose, or pollute or obstruct the flow of any such water, or discharge therein any mining refuse, except under and in accordance with the terms of such licence or any grant, lease, or licence from the President of the Union of, or in respect of, any land.
