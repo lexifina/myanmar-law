@@ -1,0 +1,8 @@
+# Section 2
+In this Act, unless there is anything repugnant in the subject or context,-
+(i) “Public property” means any store or equipment or any other property whatsoever belonging to, or consigned to, or intended for the use of the army, naval or air forces serving in the Union of Burma or belonging to, or consigned to, or intended for the use of, the Government of the Union of Burma or any local authority * * * * * constituted under any law; and
+(ii) “prejudicial act” means the following acts:-
+(a) any act directly or indirectly connected with, or relating to, any unlawful activity having for its object the smuggling of any property in and out of the Union of Burma in contravention of import and export orders and rules duly made by the Government under the * * * * Control of Imports and Exports (Temporary) Act, 1947; or
+(b) any act which directly or indirectly abets or incites or facilitates the commission of any offence in respect of any Public property or the contravention of any rule or order made under this Act, the * * * * Control of Imports and Exports (Temporary) Act, 1947, the Public Utilities Protection Act, 1947, the [Foreign Exchange Regulation Act, 1947,] the Essential Supplies and Services Act, 1947; or
+(c) any wilful negligence, mismanagement or default on the part of a person who has, or has had, the custody, charge or control of any Public property, resulting directly or indirectly in loss, deterioration or destruction of any such Public property;
+(d) and dealing by any person directly or indirectly in any Public property which gives rise to a suspicion that the person concerned has obtained such Public property either by commission of theft, misappropriation, mischief, breach of trust or by any wrongful means.

@@ -1,0 +1,3 @@
+# Section 6
+(1) Notwithstanding anything contained in any other law for the time being in force, if any person is in unauthorized possession of any Public property, or commits theft, misappropriation or mischief in respect of any Public property, he shall be punishable with imprisonment for a term which may extend to seven years, or with whipping, or with both imprisonment and whipping, and shall also be liable to fine.
+(2) In any prosecution under sub-section (1) the burden of proving that the possession is authorized shall lie on the person in whose possession any such Public property is found.
