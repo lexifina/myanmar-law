@@ -1,0 +1,3 @@
+# Section 38 Application of the Sea Customs Act
+All prohibitions and restrictions imposed by or under this Act on the import into the Union of Burma, the export from the Union of Burma, and the transhipment of dangerous drugs, shall be deemed to be prohibitions and restrictions imposed under section 19 or section 134 of the Sea Customs Act, and the provisions of that Act shall apply accordingly:
+Provided that, where the doing of any thing is an offence punishable under that Act and under this Act, nothing in that Act or in this section shall prevent the offender from being punished under this Act.

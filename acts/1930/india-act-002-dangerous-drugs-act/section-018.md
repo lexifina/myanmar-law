@@ -1,0 +1,6 @@
+# Section 18 Security for abstaining from commission of certain offences
+(1) Whenever any person is convicted of an offence punishable under section 10, section 12, section 13, section 14 or section 14A, and the Court convicting him is of opinion that it is necessary to require such persons to excute a bond for abstaining from the commission of offences punishable under those sections, the Court may, at the time of passing sentence on such person, order him to execute a bond for a sum proportionate to his means, with or without sureties, for abstaining from the commission of such offences during such period, not exceeding three years, as it thinks fit to fix.
+(2) The bond shall be in the form contained in Schedule I, and the provisions of the Code of Criminal Procedure shall, in so far as they are applicable, apply to all matters connected with such bond as if it were a bond to keep the peace ordered to be executed under section 106 of that Code.
+(3) If the conviction is set aside on appeal or otherwise, the bond so executed shall become void.
+THE DANGEROUS DRUGS ACT.
+(4) An order under this section may also be made by an appellate Court, or by the High Court when exercising its powers of revision.

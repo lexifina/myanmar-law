@@ -1,0 +1,4 @@
+# Section 6 Control of President over manufacture of manufactured drugs
+(1) No one shall manufacture any manufactured drug, other than prepared opium, save in accordance with rules made under sub-section (2) and with the conditions of any licence for that purpose which he may be required to obtain under those rules.
+(2) The President of the Union may make rules permitting and regulating the manufacture of manufactured drugs, other than prepared opium, and such rules may prescribe the form and conditions of licences for such manufacture, the authorities by which such licences may be granted and the fees that may be charged therefor, and any other matter requisite to render effective the control of the President of the Union over such manufacture.
+(3) Nothing in this section shall apply to the manufacture of medicinal opium or of preparations containing morphine, diacetylmorphine or cocaine from materials which the maker is lawfully entitled to possess.

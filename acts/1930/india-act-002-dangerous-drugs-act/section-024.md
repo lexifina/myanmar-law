@@ -1,0 +1,4 @@
+# Section 24 Power of seizure and arrest in public places
+Any officer of any of the departments mentioned in section 23 may-
+(a) seize, in any public place or in transit, any dangerous drug in respect of which he has reason to believe an offence punishable under Chapter III has been committed, and, along with such drug, any other article liable to confiscation under section 33, and any document or other article which he has reason to believe may furnish evidence of the commission of an offence punishable under Chapter III relating to such drug;
+(b) detain and search any person whom he has reason to believe to have committed an offence punishable under Chapter III, and, if such person has any dangerous drug in his possession and such possession appears to him to be unlawful, arrest him and any other persons in his company.
