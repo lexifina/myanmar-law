@@ -1,0 +1,2 @@
+# Section 10 Present devices on coins
+Until the Governor General in Council otherwise orders under the power hereinafter conferred, the coins coined under this Act shall bear on the obverse the likeness of Her Majesty Queen Victoria, and the inscription “Victoria Queen,” and on the reverse the designations of the coins in English filled by the word “India, with such date and embellishments on each coin as the Governor General in Council from time to time determines.
