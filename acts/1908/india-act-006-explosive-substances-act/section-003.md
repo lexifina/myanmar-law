@@ -1,0 +1,3 @@
+# Section 3 Punishment for causing explosion likely to endanger life or property
+Any person who unlawfully and maliciously causes by any explosive substance an explosion of a nature likely to endanger life cr to cause serious injury to property shall, whether any injury to person or property has been actually caused or not, be punished with transportation for life or any shorter term, to which fine may be added, or with imprisonment for a term which may extend to ten years, to which fine may be added.
+Punishment for attempt to cause explosion, or for making or keeping explosive with intent to endanger life or property.
