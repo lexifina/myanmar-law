@@ -1,0 +1,2 @@
+# Section 18
+If a person dissatisfied with the decision passed by the Motion Picture Censor Board under section 13 sub-section (b), sub-section (c), sub-section (d). sub-section (e) or under section 17 sub-section (b), an appeal to the Ministry of Information, the Motion Picture Censor Board shall cause compliance in accordance with the order passed in the appeal. If no appeal is filed, it shall cause compliance in accordance with its decision on the expiry of the appellate period.
