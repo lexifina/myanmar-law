@@ -1,0 +1,2 @@
+# Section 8 THE WEIGHTS AND MEASURES OF CAPACITY ACT
+Whenever the President of the Union considers that proper standard weights and measures of capacity have been made available for the verification of the weights and measures of capacity to be used by any Government office or municipal body or railway company, the President of the Union may, by notification in the Gazette, direct that, after a date to be fixed therein, all or any of the weights and measures of capacity authorized as aforesaid shall be used in dealings and contracts by such office, body or company.
