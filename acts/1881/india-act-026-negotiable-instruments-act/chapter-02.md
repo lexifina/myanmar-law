@@ -1,0 +1,3 @@
+# CHAPTER II.
+OF NOTES, BILLS AND CHEQUES.
+“Promissory note.”
