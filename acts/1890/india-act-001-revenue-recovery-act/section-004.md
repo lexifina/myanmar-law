@@ -1,0 +1,7 @@
+# Section 4
+(1) When proceedings are taken against a person under the last foregoing section for the recovery of an amount stated in a certificate, that person may, if he denies his liability to pay the amount or any part thereof and pays the same under protest made in writing at the time of payment and signed by him or his agent, institute a suit for the repayment of the amount or the part thereof so paid.
+(2) A suit under sub-section (1) must be instituted in a civil Court having jurisdiction in the local area in which the office of the Collector who made the certificate is situate, and the suit shall be determined in accordance with the law in force at the place where the arrear accrued or the liability for the payment of the sum arose.
+THE REVENUE RECOVERY ACT.
+(3) In the suit the plaintiff may, notwithstanding anything in the last foregoing section, but subject to the law in force at the place aforesaid, give evidence with respect to any matter stated in the certificate.
+(4) This section shall apply if under this Act as in force as part of the law of India or Pakistan, or under any other similar Act forming part of the law of India or Pakistan, proceedings are taken against a person in India or Pakistan for recovery of an amount stated in a certificate made by a Collector in the Union of Burma.
+Recovery by Collectors of sums recoverable as arrears of revenue by other public officers or by local authorities.
