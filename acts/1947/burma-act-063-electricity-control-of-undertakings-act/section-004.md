@@ -1,0 +1,2 @@
+# Section 4
+Where an owner is dissatisfied with the amount of the hire charge or allowance made by the Governor under section 2, he may apply to the Governor to appoint an arbitrator who shall determine, subject to the provisions of sections 2 and 3, the amount of the hire charge or allowance payable under section 2, and shall make an award which shall be final. The arbitrator may be appointed either by name or by virtue of the office which he holds.
