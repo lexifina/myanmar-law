@@ -1,3 +1,1 @@
-# ပုဒ်မ ၂၂
-အသင်းချုပ်သည် အမြတ်အစွန်းကို မရည်ရွယ်သည့် အစိုးရမဟုတ်သော အဖွဲ့အစည်းဖြစ်သည်။
-Page 6 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ
+# Section 22 The federation shall set up an office establishment to perform its daily office work

@@ -1,14 +1,12 @@
-# ပုဒ်မ ၂
-ဤဥပဒေတွင်ပါရှိသော အောက်ပါစကားရပ်များသည် ဖော်ပြပါအတိုင်းအဓိပ္ပာယ်သက်ရောက်စေရမည်-
-(က) ကွန်ပျူတာ ဆိုသည်မှာ စုဆောင်းထားသောအချက်အလက်များကို တိုက်ဆိုင်စိစစ်၍ လိုအပ်သောအဖြေ၊
-ပုံစံဇယားတို့ကို တိကျမှန်ကန်စွာ ထုတ်လုပ်ပေးနိုင်သည့် တစ်ဦးချင်းသုံး စက်ငယ်များ၊ အများသုံး အလတ်စားနှင့် အကြီးစားအီလက်ထရွန်နစ်စက်ကိရိယာကိုဆိုသည်။ယင်းစကားရပ်တွင်ဆက်သွယ်ရေးဝန်ကြီးဌာနက အခါအားလျော် စွာ အမိန့်ကြော်ငြာစာ ထုတ်ပြန်သတ်မှတ်သည့် အီလက်ထရွန်နစ် စက်ကိရိယာလည်းပါဝင်သည်၊
-(ခ) ကွန်ပျူတာအမာထည်(Hardware) ဆိုသည်မှာ ကွန်ပျူတာနှင့်ကွန်ပျူတာတွင် ပါဝင်သည့်စက်ပစ္စည်းများ၊ အရန် စက်ပစ္စည်းများ ကို ဆိုသည်၊
-(ဂ) ကွန်ပျူတာအပျော့ထည်( Software) ဆိုသည်မှာ ကွန်ပျူတာကို လိုအပ်သည့်အတိုင်း ညွှန်ကြားနိုင်ရန်စီစဉ် ရေးဆွဲထားသည့် ကွန်ပျူတာပရိုဂရမ်ကို ဆိုသည်၊
-(ဃ) ကွန်ပျူတာကွန်ရက် ဆိုသည်မှာ ကွန်ပျူတာကို အသုံးပြု၍ ဂြိုလ်တုမှတစ်ဆင့်ဖြစ်စေ၊ အခြားနည်းပညာ တစ်ရပ် ရပ်မှ တစ်ဆင့် ဖြစ်စေ ဆက်သွယ်သည့် စနစ်ကိုဆိုသည်၊
-(င) သတင်းဆိုင်ရာနည်းပညာ ဆိုသည်မှာ သတင်းအချက်အလက်များကို အီလက်ထရွန်နစ်စနစ်ဖြင့် ဖြန့်ချိသည့် နည်းပညာကို ဆိုသည်၊
-(စ) ကွန်ပျူတာပညာရှင် ဆိုသည်မှာ ပြည်တွင်း သို့မဟုတ် ပြည်ပမှ ကွန်ပျူတာပညာဆိုင်ရာ ဘွဲ့တစ်ခုခုကိုဖြစ်စေ၊
-ဘွဲ့ကြိုဒီပလိုမာ သို့မဟုတ် ဘွဲ့လွန်ဒီပလိုမာတစ်ခုခုကိုဖြစ်စေ ရရှိထားသူကို ဆိုသည်။ ယင်းစကားရပ်တွင် ကွန်ပျူတာ ပရိုဂရမ် ရေးသားနည်းများကို တတ်ကျွမ်းသူလည်းပါဝင်သည်၊
-(ဆ) ကွန်ပျူတာလုပ်ငန်းရှင် ဆိုသည်မှာ ကွန်ပျူတာအမာထည် သို့မဟုတ် ကွန်ပျူတာ အပျော့ထည်ကို ပြည်တွင်းတွင် ထုတ်လုပ်ရောင်းချခြင်း၊ ပြည်ပသို့တင်ပို့ရောင်းချခြင်း သို့မဟုတ် ပြည်ပမှ ဝယ်ယူတင်သွင်းခြင်းလုပ်ငန်း လုပ်ကိုင်သူ Page 1 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ ကိုဆိုသည်။ ယင်းစကားရပ်တွင် ကွန်ပျူတာစက်ကို ပြုပြင်ထိန်းသိမ်းသော ဝန်ဆောင်မှုလုပ်ငန်း လုပ်ကိုင်သူ နှင့် ပုဂ္ဂလိက ကွန်ပျူတာသင်တန်း တည်ထောင်ဖွင့်လှစ် လုပ်ကိုင်သူလည်း ပါဝင်သည်၊
-(ဇ) ကွန်ပျူတာဝါသနာရှင် ဆိုသည်မှာ ကွန်ပျူတာပညာကို စိတ်ဝင်စားပြီး တစ်နည်းနည်းဖြင့် လေ့လာ ဆည်းပူးနေသူ ကိုဆိုသည်။ ယင်းစကားရပ်တွင် ကွန်ပျူတာကို တစ်နည်းနည်းဖြင့် အသုံးချနေသူလည်း ပါဝင်သည်၊
-(ဈ) ကောင်စီ ဆိုသည်မှာ ဤဥပဒေအရ ဖွဲ့စည်းသောမြန်မာနိုင်ငံ ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးကောင်စီကိုဆိုသည်၊
-(ည) အသင်းချုပ် ဆိုသည်မှာ ဤဥပဒေအရဖွဲ့စည်းသောမြန်မာနိုင်ငံ ကွန်ပျူတာအသင်းချုပ် ကိုဆိုသည်။
+# Section 2 This Law shall be called the Computer Science Development Law
+The following expression contained in this Law shall have the meanings given hereunder:-
+(a) Computer means individually-used small-size machines, commonly-used medium-size and large-size electronic machinery which can produce the required answers and diagrams by comparative scruting of collected data. This expression also includes electronic machinery which is prescribed by notification from time to time by the Ministry of Communications;
+(b) Computer Hardware means the computer, its components and the accessories;
+(c) Computer Software means the computer programme written to give directions as may be necessary to the computer;
+(d) Computer network means the communicating system through satellite or any other technology using the computer;
+(e) Information Technology means the technology by means of which information is transmitted electronically;
+(f) Computer Scientist means the holder of a local or foreign degree, undergraduate diploma or a postgraduate diploma in the field of computer science. This expression also includes a person who is conversant with computer programming;
+(g) Computer Entrepreneur means a person engaged in the business of producing and selling computer hardware or computer software locally or in the business of exporting or importing the same. This The Computer Science Development Law expression also includes a person engaged in maintenance service of computers and a person who has established a private computer training couse;
+(h) Computer Enthusiast means a person; who is interested in computer science and is studying the same in any manner. This expression also includes a person who is utilizing a computer in any manner;
+(i) Council means the Myanmar Computer Science Development Council formed under this Law;
+(j) Federation means the Myanmar Computer Federation formed under this Law.

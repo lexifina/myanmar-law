@@ -1,7 +1,7 @@
-# ပုဒ်မ ၈
-ကွန်ပျူတာ ဝါသန�ရှင်အသင်း အဆင့်ဆင့်ကို အောက်ပါအတိုင်းဖွဲ့စည်းနိုင်သည်-
-(က) ကွန်ပျူတာဝါသန�ရှင်အခြေခံအသင်း၊
-(ခ) မြို့နယ် ကွန်ပျူတာဝါသန�ရှင်အသင်း၊
-(ဂ) ခရိုင် ကွန်ပျူတာဝါသန�ရှင်အသင်း၊
-(ဃ) ပြည်နယ်၊တိုင်း ကွန်ပျူတာဝါသန�ရှင်အသင်း၊
-(င) မြန်မာနိုင်ငံ ကွန်ပျူတာဝါသန�ရှင်အသင်း။
+# Section 8
+The different leaves of Computer Enthusiasts' Associations may be formed as follows:-
+(a) Computer Enthusiasts' Basic Association;
+(b) Township Computer Enthusiasts' Association;
+(c) District Computer Enthusiasts' Association;
+(d) State/Divisional Computer Enthusiasts' Association;
+(e) Myanmar Computer Enthusiasts' Association.

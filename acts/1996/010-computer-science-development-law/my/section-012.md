@@ -1,6 +1,6 @@
-# ပုဒ်မ ၁၂
-ကွန်ပျူတာလုပ်ငန်းရှင်အသင်းအဆင့်ဆင့်ကို အောက်ပါအတိုင်းဖွဲ့စည်းနိုင်သည်-
-(က) မြို့နယ်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်း၊
-(ခ) ခရိုင်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်း၊
-(ဂ) ပြည်နယ်၊ တိုင်း ကွန်ပျူတာလုပ်ငန်းရှင်အသင်း၊
-(ဃ) မြန်မာနိုင်ငံ ကွန်ပျူတာလုပ်ငန်းရှင်အသင်း။
+# Section 12 Divisional Computer Scientists' Association in accordance with the stipulations
+The different levels of Computer Entrepreneurs' Association may be famed as follows:-
+(a) Township Computer Entrepreneurs' Association;
+(b) District Computer Entrepreneurs' Association;
+(c) State/ Division Computer Entrepreneurs' Association;
+(d) Myanmar Computer Entrepreneurs' Association.

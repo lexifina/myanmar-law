@@ -1,2 +1,2 @@
-# အခန်း(၆)
-အသင်းချုပ်ဖွဲ့စည်းခြင်း
+# Chapter VI
+Formation of the Federation

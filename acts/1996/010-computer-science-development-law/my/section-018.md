@@ -1,7 +1,7 @@
-# ပုဒ်မ ၁၈
-ကောင်စီသည်-
-(က) မြန်မာနိုင်ငံကွန်ပျူတာဝါသန�ရှင်များအသင်း၊ မြန်မာနိုင်ငံကွန်ပျူတာပညာရှင်များအသင်းနှင့် မြန်မာနိုင်ငံ ကွန်ပျူတာလုပ်ငန်း ရှင်များအသင်းတို့ကသတ်မှတ်ချက်များနှင့်အညီ ရွေးချယ်စေလွှတ်သည့် ကိုယ်စားလှယ်များ၊
-မိမိကခန့်အပ်တာဝန်ပေးသည့်ပုဂ္ဂိုလ်များ ပါဝင်စေလျက် မြန်မာနိုင်ငံကွန်ပျူတာအသင်းချုပ်ကို ဖွဲ့စည်းရမည်၊
-(ခ) အသင်းချုပ်၏ အဖွဲ့ဝင်ဦးရေကို လိုအပ်သလို သတ်မှတ်နိုင်သည်၊
-(ဂ) အသင်းချုပ်၏ ဥက္ကဋ္ဌနှင့် အတွင်းရေးမှူးတို့ကို ခန့်အပ် တာဝန်ပေးရမည်။ လိုအပ်ပါက ဒုတိယဥက္ကဋ္ဌနှင့် တွဲဖက်အတွင်းရေးမှူး တို့ကို ခန့်အပ် တာဝန်ပေးနိုင်သည်၊
-(ဃ) အသင်းချုပ်တွင် မိမိက ခန့်အပ်တာဝန်ပေးသည့် ပုဂ္ဂိုလ်များ၏ သက်တမ်းကို သတ်မှတ်ရမည်။
+# Section 18
+The Council:-
+(a) shall form the Myanmar Computer Federation comprising representatives chosen from the Myanmar Computer Enthusiasts' Association, the Myanmar Computer, Scientists' Association and the Myanmar Computer Entrepreneurs Association in accordance with the stipulations;
+(b) may determine the number of members of the Federation as may be necessary;
+(c) shall appoint the Chairman and Secretary of the Federation and assign duties may appoint the Deputy Chairman and Joint Secretary if necessary;
+(d) shall determine the tenure of the persons appointed by it in the federation.
+The Computer Science Development Law

@@ -1,4 +1,2 @@
-# ပုဒ်မ ၃၇
-မည်သူမဆို ကောင်စီက ပုဒ်မ ၇ ပုဒ်မခွဲ (ည) အရ ကွန်ပျူတာဆိုင်ရာ အသင်းတစ်ခုခုကို ဖျက်သိမ်းသည့် အမိန့်အား လိုက်န�ရန် ပျက်ကွက်ကြောင်း ပြစ်မှုထင်ရှားစီရင်ခြင်းခံရလျှင် ထိုသူကို ထောင်ဒဏ် ၃ နှစ်ထိ ဖြစ်စေ၊ ငွေဒဏ်ဖြစ်စေ၊
-ဒဏ်နှစ်ရပ်လုံးဖြစ်စေ ချမှတ်ရမည်။
-Page 10 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ
+# Section 37
+Whoever fails to comply with an order abolishing any computer association, issued by the Council under sub-section (j) of section 7 shall, on conviction be punished with imprisonment for a term which may extend to 3 years, or with fine or with both.

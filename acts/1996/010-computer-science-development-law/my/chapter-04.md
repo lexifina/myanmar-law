@@ -1,2 +1,2 @@
-# အခန်း(၄)
-ကောင်စီ၏ တာဝန်နှင့် လုပ်ပိုင်ခွင့်များ
+# Chapter IV
+Duties and Powers of the Council

@@ -1,2 +1,2 @@
-# ပုဒ်မ ၂၀
-အသင်းချုပ်သည် အစည်းအဝေး ကျင်းပခြင်းဆိုင်ရာ ကိစ္စရပ်များနှင့် လုပ်ငန်း ဆောင်ရွက်ပုံနည်းစနစ်များကို သတ်မှတ် ထားရှိရမည်။
+# Section 20
+The federation shall determine the business and procedures with respect to the holding of the meeting.

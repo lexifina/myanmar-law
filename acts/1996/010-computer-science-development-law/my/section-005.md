@@ -1,3 +1,3 @@
-# ပုဒ်မ ၅
-အစိုးရဝန်ထမ်း မဟုတ်သော ကောင်စီဝင်များသည် သိပ္ပံနှင့်နည်းပညာဝန်ကြီးဌာနက သတ်မှတ်သည့် ချီးမြှင့်ငွေကို ခံစားခွင့်ရှိသည်။
-<ပြင်ဆင် 23.02.1998>
+# Section 5
+The non-governmental Council members are entitled to Stich renumeration as may be prescribed by the Ministry of Science and Technology.
+<Amendment 23.02.1998>

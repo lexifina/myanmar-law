@@ -1,2 +1,2 @@
-# ပုဒ်မ ၃၅
-မည်သူမဆို ကောင်စီက ပုဒ်မ ၇၊ ပုဒ်မခွဲ(ဂ) အရဖြစ်စေ၊ ပုဒ်မခွဲ(င) အရဖြစ်စေ ထိန်းချုပ်ခြင်းနှင့် စပ်လျဉ်း၍ ထုတ်ပြန်သော အမိန့်တစ်ရပ်ရပ်ကို ဖောက်ဖျက်ကျူးလွန်ကြောင်း ပြစ်မှုထင်ရှားစီရင်ခြင်းခံရလျှင် ထိုသူကို ထောင်ဒဏ် ၃ နှစ် အထိဖြစ်စေ၊ ငွေဒဏ်ဖြစ်စေ၊ ဒဏ်နှစ်ရပ်လုံးဖြစ်စေ ချမှတ်ရမည်။
+# Section 35
+Whoever violates any order relating to control issued by the Council under Sub-section (c) and Sub-section (d) of section 7 shall, on conviction be punished with imprisonment for a term which may extend to 3 years or with fine or with both.

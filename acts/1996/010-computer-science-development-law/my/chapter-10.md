@@ -1,2 +1,2 @@
-# အခန်း(၁၀)
-ပြစ်မှုနှင့် ပြစ်ဒဏ်များ
+# Chapter X
+Offences and Penalties

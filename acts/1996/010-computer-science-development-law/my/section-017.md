@@ -1,2 +1,2 @@
-# ပုဒ်မ ၁၇
-ပုဒ်မ ၈၊ ပုဒ်မ ၁၀ သို့မဟုတ် ပုဒ်မ ၁၂ ပါ အသင်းများသည် အမြတ်အစွန်းကို မရည်ရွယ်သည့် အစိုးရမဟုတ်သော အဖွဲ့အစည်းဖြစ်သည်။
+# Section 17
+The associations formed under section 8, section 10 or section 12 are non-governmental organizations without a profit-making motive.

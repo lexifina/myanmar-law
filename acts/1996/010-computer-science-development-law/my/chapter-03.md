@@ -1,2 +1,2 @@
-# အခန်း(၃)
-မြန်မာနိုင်ငံ ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးကောင်စီ ဖွဲ့စည်းခြင်း
+# Chapter III
+Formation of the Myanmar Computer Science Development Council

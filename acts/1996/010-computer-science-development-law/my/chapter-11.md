@@ -1,2 +1,2 @@
-# အခန်း(၁၁)
-အထွေထွေ
+# Chapter XI
+Miscellaneous

@@ -1,2 +1,2 @@
-# ပုဒ်မ ၄၁
-ဤဥပဒေအရတရားစွဲဆိုရာတွင် ပြည်ထဲရေးဝန်ကြီးဌာန၏ကြိုတင်ခွင့်ပြုမိန့်ကို ရယူရမည်။
+# Section 41 Chapter VII of the Science and Technology Development Law
+In -instituting legal proceedings under this Law, prior sanction of the Ministry of Home Affairs shall be obtained.

@@ -1,2 +1,2 @@
-# အခန်း(၇)
-အသင်းချုပ်၏ တာဝန်နှင့် လုပ်ပိုင်ခွင့်များ
+# Chapter VII
+Duties and Powers of the Federation

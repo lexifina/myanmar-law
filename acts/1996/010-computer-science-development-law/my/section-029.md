@@ -1,2 +1,2 @@
-# ပုဒ်မ ၂၉
-ဆက်သွယ်ရေး၊စာတိုက်နှင့် ကြေးနန်းဝန်ကြီးဌာနသည် ပုဒ်မ ၂၇ အရဖြစ်စေ၊ ပုဒ်မ ၂၈ အရဖြစ်စေ လျှောက်ထားချက်ကို သတ်မှတ်ချက်များနှင့်အညီ စိစစ်ပြီး ကြိုတင်ခွင့်ပြုချက် ထုတ်ပေးခြင်း သို့မဟုတ် ကြိုတင် ခွင့်ပြု ချက်ထုတ်ပေးရန် ငြင်းပယ်ခြင်း ပြုနိုင်သည်။
+# Section 29
+The Ministry of Communications, Posts and Telegraphs may, after scrutinizing the applications submitted under section 27 or section 28 in accordance with the stipulations, grant prior sanction or refuse to grant prior sanction.

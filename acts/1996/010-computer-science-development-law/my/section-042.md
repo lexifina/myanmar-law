@@ -1,8 +1,6 @@
-# ပုဒ်မ ၄၂
-ဤဥပဒေပါ ပြဋ္ဌာန်းချက်များကို ဆောင်ရွက်နိုင်ရန်-
-(က) သိပ္ပံနှင့်နည်းပညာဝန်ကြီးဌာနသည် အစိုးရအဖွဲ့၏ သဘောတူညီချက်ဖြင့် လိုအပ်သောနည်းဥပဒေများ၊
-လုပ်ထုံးလုပ်နည်းများကို ထုတ်ပြန်နိုင်သည်၊
-(ခ) ကောင်စီ သို့မဟုတ် သိပ္ပံနှင့်နည်းပညာဝန်ကြီးဌာနသည် လိုအပ်သောအမိန့်၊ ညွှန်ကြားချက်များကို ထုတ်ပြန်နိုင်သည်၊
-(ဂ) ဆက်သွယ်ရေး၊ စာတိုက်နှင့် ကြေးနန်းဝန်ကြီးဌာနသည် လိုအပ်သော အမိန့်၊ ညွှန်ကြားချက်များကို ထုတ်ပြန်နိုင်သည်။
-<ပြင်ဆင် 23.02.1998>
-(ပုံ) သန်းရွှေ ဗိုလ်ချုပ်မှူးကြီး ဥက္ကဋ္ဌ နိုင်ငံတော်ငြိမ်ဝပ်ပိပြားမှုတည်ဆောက်ရေးအဖွဲ့ Page 11 of 11
+# Section 42
+In order to carry out the provisions of this Law;
+(a) The Ministry of Science and Technology may, with the approval of the Government; issue such rules and procedures may be necessary;
+(b) The Council or the Ministry of Science and Technology may issue such orders and directives as may be necessary;
+(c) The Ministry of Communications, Posts and Telegraphs may issue such orders and directives as may be necessary.
+<Amendment 23.02.1998> Sd./ Than Shwe Senior General Chairman The State Law and Order Restoration Council

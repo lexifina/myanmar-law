@@ -1,5 +1,4 @@
-# ပုဒ်မ ၃၄
-မည်သူမဆို ကွန်ပျူတာ ကွန်ရက်ကို အသုံးပြု၍ဖြစ်စေ၊ သတင်းဆိုင်ရာနည်းပညာတစ်ရပ်ရပ်ကို အသုံးပြု၍ဖြစ်စေ အောက်ပါ ပြုလုပ်မှု တစ်ရပ်ရပ်ကိုကျူးလွန်ကြောင်း ပြစ်မှုထင်ရှားစီရင်ခြင်းခံရလျှင် ထိုသူအား ထောင်ဒဏ် အနည်းဆုံး ၇ နှစ်မှ အများဆုံး ၁၅ နှစ် အထိ ချမှတ်ရမည့်အပြင် ငွေဒဏ်လည်းချမှတ်နိုင်သည်-
-(က) နိုင်ငံတော်၏ လုံ�ခုံရေး၊ တရားဥပဒေစိုးမိုးရေးနှင့် နယ်မြေအေးချမ်းသာယာရေး၊ တိုင်းရင်းသား စည်းလုံး ညီညွတ်ရေး၊ နိုင်ငံတော်၏စီးပွားရေး သို့မဟုတ် အမျိုးသား ယဉ်ကျေးမှုကို ထိခိုက်စေသည့် ပြုလုပ်မှုတစ်ရပ်ရပ်ကို ပြုလုပ်ခြင်း၊
-(ခ) နိုင်ငံတော်၏လုံ�ခုံရေး၊ တရားဥပဒေစိုးမိုးရေးနှင့်နယ်မြေအေးချမ်းသာယာရေး၊တိုင်းရင်းသားစည်းလုံးညီညွတ်ရေး၊
-နိုင်ငံတော်၏စီးပွားရေး သို့မဟုတ် အမျိုးသားယဉ်ကျေးမှုနှင့် စပ်လျဉ်းသည့် နိုင်ငံတော်၏ လျှို့ဝှက်ချက်နှင့် သက်ဆိုင်သော သတင်းအချက်အလက်တစ်ရပ်ရပ်ကို ရယူခြင်း သို့မဟုတ် ပေးပို့ဖြန့်ချိခြင်း။
+# Section 34
+Whoever commits any of the following acts using computer network or any information technology shall, on conviction be punished with imprisonment for a term which may extend from a minimum of 7 years to a maximum of 15 years, and may also be liable to a fine:-
+(a) carrying out any act which undermines State Security, prevalence of law and order and community peace and tranquillity, national unity, State economy or national culture;
+(b) obtaining or sending and distributing any information of State secret relevant to State security, pre valance of law and order and community peace and tranquillity, national unity, State economy or national Culture.

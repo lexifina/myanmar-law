@@ -1,2 +1,2 @@
-# ပုဒ်မ ၃၂
-မည်သူမဆို ဆက်သွယ်ရေး၊စာတိုက်နှင့်ကြေးနန်းဝန်ကြီးဌာန၏ ကြိုတင်ခွင့်ပြုချက်မရှိဘဲ ကွန်ပျူတာကွန်ရက် ထူထောင်ခြင်း၊ သို့မဟုတ် ကွန်ပျူတာကွန်ရက်အတွင်း ဝင်ရောက် ချိတ်ဆက်ခြင်းပြုကြောင်း ပြစ်မှု ထင်ရှား စီရင်ခြင်း ခံရလျှင် ထိုသူအား ထောင်ဒဏ် အနည်းဆုံး ၇ နှစ်မှ အများဆုံး ၁၅ နှစ်အထိ ချမှတ်ရမည့်အပြင် ငွေဒဏ်လည်း ချမှတ်နိုင်သည်။
+# Section 32
+Whoever sets up a computer network, or connects a link inside the computer network, without the prior sanction of the Ministry of Communications, Posts and Telegraphs shall, on conviction be punished with imprisonment for a term which may extend from a minimum of 7 years to a maximum of 15 years and may also be liable to a fine.
