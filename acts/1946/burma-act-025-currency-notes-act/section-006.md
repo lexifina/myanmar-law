@@ -1,0 +1,2 @@
+# Section 6 Governor may appoint Bank as agent
+The Governor may, by order in writing, authorize the Bank to exercise and perform all or any of his duties, powers or functions under this Act other than the duties, powers or functions specified in sections 1 (3), 4 (2) and 7 (2) and the proviso to section 5 (1) and may for such services pay to the Bank such remuneration as may be agreed upon between Bank and Governor of Burma.
