@@ -1,0 +1,2 @@
+# Section 48
+When an offence committed under this Law is sent up for trial, things seized in accordance with law such as fish, vessels and fishing implements, other articles which are not practicable to be produced easily before the court are not required to be produced before the court as exhibits; instead, report or other supporting documents relating to how these articles have been administered shall be submitted to the court.
