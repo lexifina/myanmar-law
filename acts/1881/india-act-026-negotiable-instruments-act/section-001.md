@@ -1,0 +1,2 @@
+# Section 1 Saving as to paper currency law and of usages relating to hundis, etc
+Nothing herein contained affects the law relating to paper currency; and nothing herein contained affects any local usage relating to any instrument in an oriental language: Provided that such usages may be excluded by any words in the body of the instrument which indicate an intention that the legal relations of the parties thereto shall be governed by this Act.

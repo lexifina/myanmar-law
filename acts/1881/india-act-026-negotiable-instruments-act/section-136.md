@@ -1,0 +1,2 @@
+# Section 136 Instrument made, etc., out of the Union of Burma, but in accordance with its law
+If a negotiable instrument is made, drawn, accepted or indorsed out of the Union of Burma, but in accordance with the law of the Union of Burma, the circumstance that any agreement evidenced by such instrument is invalid according to the law of the country wherein it was entered into does not invalidate any subsequent acceptance or indorsement made thereon in the Union of Burma.
