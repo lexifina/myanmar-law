@@ -1,0 +1,2 @@
+# Section 5
+Where the President of the Union is of opinion that the Khoja community in the Union of Burma or any part thereof desire that the provisions of this Act should be extended to such community, he may>> by notification in the Gazette, declare that the provisions of this Act, with the substitution of the word “Khojas” or “Khoja”, as the case may be, for the word “Hindus” or Hindu”, wherever those words occur, shall apply to that community in such area as may be specified in the notification, and this Act shall thereupon have effect accordingly.
