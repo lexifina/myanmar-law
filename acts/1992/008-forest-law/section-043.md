@@ -1,0 +1,3 @@
+# Section 43
+(a) Whoever fells, cuts, girdles, marks, lops, taps, injures by fire or otherwise any teak tree in a forest land or land at the disposal of the Government or extract, moves or keeps in possession unlawfully any teak timber without a permit shall be punished with fine which may extend to kyats 50,000 or with imprisonment for a term which may extend to 7 years or with both.
+(b) If the commission of offence under sub-section (a) is in respect of teak timber or teak tree growing or standing upon land other than forest land and land at the disposal of the Government, such person shall be punished with fine which may extend to kyats 5,000 or with imprisonment for a term which may extend to 6 months or with both.
