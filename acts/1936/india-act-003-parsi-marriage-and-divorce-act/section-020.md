@@ -1,0 +1,2 @@
+# Section 20 Parsi District Matrimonial Courts
+Subject to the provisions contained in section 21, the local limits of the jurisdiction of such Court shall be conterminous with the limits of the district in which it is held. In Rangoon, a Judge of the High Court, and elsewhere the Judge of the principal Court of original civil jurisdiction at such place, shall be the Judge of such Matrimonial Court, and in the trial of cases under this Act he shall be aided by seven delegates.
