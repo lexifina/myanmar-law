@@ -1,0 +1,7 @@
+# Section 17 Magistrates in session
+(1) All Magistrates appointed under sections 12, 13 and 14 and all Benches constituted under section 15, shall be subordinate to the District Magistrate, and he may, from time to time, make rules or give special orders consistent with this Code ‘as to the distribution of business among such Magistrates and Benches and
+(2) Every Magistrate (other than a sub-divisional Magistrate) and every Bench exercising powers in a sub-division shall also be subordinate to the Sub-divisional Magistrate, subject, however, to the general control of the District Magistrate.
+(3) All Assistant Sessions Judges shall be subordinate to the Sessions Judge in whose Court they exercise jurisdiction, and he may, from time to tune, make rules consistent with this Code as to the distribution of business among such Assistant Sessions Judges.
+(4) The Sessions Judge may also, when he himself is unavoidably absent or incapable of acting, make provision for the disposal of any urgent application by an Additional or Assistant Sessions Judge, or, if there be no Additional or Assistant Judge, by the District Magistrate, and such Judge or Magistrate shall have jurisdiction to deal with any such application.
+(5) Neither the District Magistrate nor the Magistrates or Benches appointed or constituted under sections 12, 13, 14 and 15 shall be subordinate to the Sessions Judge, except to the extent and in the manner hereinafter expressly provided.
+D.- Courts of Presidency Magistrate 18-21 * * * *
