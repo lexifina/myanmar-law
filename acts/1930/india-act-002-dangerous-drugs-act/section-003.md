@@ -1,0 +1,3 @@
+# Section 3 Calculation of percent ages in liquid preparations
+The President of the Union may make rules prescribing the method by which percentages in the case of liquid preparations shall be calculated for the purposes of caluses (a), (b), (e) and (f) of section 2:
+Provided that, unless and until such rules are made, such percentages shall be calculated on the basis that a preparation containing one per cent. of a substance means a preparation in which one gramme of the substance, if a solid, or one millilitre of the substance, if a liquid, is contained in every one hundred millilitres of the preparation, and so in proportion for any greater or less percentage.
