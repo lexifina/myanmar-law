@@ -1,0 +1,2 @@
+# Section 8 THE PARSI MARRIAGE AND DIVORCE ACT
+The register of marriages mentioned in section 6 shall, at all reasonable times, be open for inspection, and certified extracts therefrom shall, on application, be given by the Registrar on payment to him by the applicant of two rupees for each such extract. Every such register shall be evidence of the truth of the statements therein contained.

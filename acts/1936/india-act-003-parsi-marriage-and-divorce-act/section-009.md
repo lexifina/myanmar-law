@@ -1,0 +1,2 @@
+# Section 9 Copy of certificate to be sent to Registrar-General of Births, Deaths and Marriages
+Every Registrar shall, at such intervals as the President of the Union directs, send to the Registrar-General of Births, Deaths and Marriages a true copy, certified by him in such form as the President of the Union from time to time prescribes, of all certificates entered by him in the said register of marriages since the last of such intervals.
