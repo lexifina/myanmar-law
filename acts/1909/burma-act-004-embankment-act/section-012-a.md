@@ -1,0 +1,2 @@
+# Section 12A
+1 Any person in charge of or employed upon any embankment may remove from the lands or buildings belonging thereto, or may arrest without a warrant and take forthwith before a Magistrate or to the nearest police-station to be dealt with according to law, any person, who within his view, commits any of the offences mentioned in clauses (a), (b) and (c) of sub-section (7) of section 9.

@@ -1,0 +1,4 @@
+# Section 11
+(1) The Deputy Commissioner may by notice require any person who constructs, maintains, repairs or adds to a dyke, embankment or bund in contravention of the provisions of section 10, sub-section (1), to remove the same within a time to be specified in the notice.
+(2) If any dyke, embankment or bund of which the removal has been required by notice under sub-section (1) is not removed within the time specified in the notice, the Deputy Commissioner may cause the same to be removed.
+(3) The cost of the removal of any dyke, embankment or bund removed under the provisions of sub-section (2) shall be recoverable an arrear of revenue either from the person who constructed, maintained, repaired or added to the dyke, embankment or bund, or from the owner or occupier of the land on which it was situated, or jointly and severally from both such persons, as the Deputy Commissioner may determine.
