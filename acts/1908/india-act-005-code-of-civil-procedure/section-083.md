@@ -1,0 +1,4 @@
+# Section 83 Su i t s by A l i e n s and by o r a g a in s t F o re ig n a n d N ativ e R u le rs 
+(!) Alien enemies residing in the Union of Burma with the permis- When aliens sion of the President of the Union, and alien friends, may sue in the Courts ma) *ue-of the Union of Burma, as if they were [citizens of the Union].3
+(2) No alien enemy residing in the Union of Burma without such permission, or residing in a foreign country, shall sue in any of such Courts-
+Explanation.—Every person residing in a foreign country the Govern-ment of which is at war with the [Union of Burma]*, and carrying on business in that country without a licence in that behalf under the hand [* * * *]J of a Secretary to the Government, shall, for the purpose of sub-section (2), be deemed to be an alien enemy residing in a foreign country-

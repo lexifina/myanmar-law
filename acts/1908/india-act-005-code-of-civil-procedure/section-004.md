@@ -1,0 +1,3 @@
+# Section 4 Distiict Court
+(/) in the absence of any specific provision to the contrary, nothing in this Cods shall be deemed to limit or otherwise affect any special or local law now in force, or any special jurisdiction or power conferred, or any special form of procedure prescribed, by or under any other law for the time being in force.
+(2) In particular, and Without prejudice to the generality of the proposition costaised in sub-section (/), nothing in this Code shall be deemed to limit or otherwise affect any remedy which a landholder or landlord may have under any law for the time being in force for the recovery of rent of agricultural Sand from the .produce of such land-

@@ -1,0 +1,4 @@
+# Section 85
+(/) Persons specially appointed by order of the Government at the request of any [* * * *]' Ruling Chief, [« » * *]1 whether residing within or without the Union of Burma, or at the request of any person competent, in the opinion of the Government, to act on behalf of such [* *]■ Chief, to prosecute or defend any suit on his behalf, shall be deemed to be the recognized agents by whom appearances, acts and applications under this Code may be made or done on behalf of such [* *]' Chief.
+(2) An appointment under this section may be made for the purpose of a specified suit or of several specified suits, or for the purpose of all sue!) suits as it may from time to time be necessary to prosecute or defend on behalf of the [* *]1 Chief.
+(J) A person appointed under this section may authorize or appoint persons to make appearances and applications and do acts in any such suit or suits as if he were himself a party thereto.
