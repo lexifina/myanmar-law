@@ -1,0 +1,2 @@
+# Section 27 Amendment of order or certificate
+If, after the reception of any lunatic into any asylum on a reception order, it appears that the order upon which he was received or the medical certificate or certificates upon which such order was made is or are defective or incorrect, the same may at any time afterwards be amended by the person or persons signing the same with the sanction of two or more of the visitors of the said asylum, one of whom shall be a medical officer.

@@ -1,0 +1,2 @@
+# Section 84A Power to cancel licence if provision for curative treatment is insufficient
+If in any licensed asylum no provision for curative treatment has been made, or the President of the Union considers that the provision made is insufficient, the President of the Union may require the person in charge of the asylum to take such measures for making or supplementing such provision as he may deem necessary, and, if such person does not comply with the requisition within a reasonable time, the President of the Union may revoke the licence.

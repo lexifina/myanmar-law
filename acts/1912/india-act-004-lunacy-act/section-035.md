@@ -1,0 +1,5 @@
+# Section 35 Removal of lunatics and criminal lunatics
+(1) Any lunatic may, in accordance with any general or special order of the President of the Union, be removed from any asylum established by Government to any other asylum within the Union of Burma, or to any other asylum in [any foreign State] with the consent of the Government concerned:
+Provided that no lunatic admitted into an asylum on reception order made on petition shall be removed in accordance with the provisions of this sub-section until notice of such intended removal has been given to the petitioner.
+(2) The President of the Union may make such general or special order as he thinks fit directing the removal of any person for whose detention an order has been made under section 466 or section 471 of the Code of Criminal Procedure * * * *, or under the Burma Army Act, from the place where he is for the time being detained to any asylum, jail or order place of safe custody in the Union of Burma * * * *.
+Escape and re-capture.

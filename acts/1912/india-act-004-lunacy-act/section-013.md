@@ -1,0 +1,3 @@
+# Section 13
+(1) Every officer in charge of a police-station may arrest or cause to be arrested all persons found wandering at large within the limits of his station whom he has reason to believe to be lunatics, and shall arrest or cause to be arrested all persons within the limits of his station whom he has reason to believe to be dangerous by reason of lunacy. Any person so arrested shall be taken forthwith before the Magistrate.
+(2) Every officer in charge of a police-station who has reason to believe that any person within the limits of his station is deemed to be a lunatic and is not under proper care and control, or is cruelly treated or neglected by any relative or other person having the charge of him, shall immediately report the fact to the Magistrate.

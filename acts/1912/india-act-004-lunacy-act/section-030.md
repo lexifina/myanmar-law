@@ -1,0 +1,4 @@
+# Section 30 Inspection of criminal lunatics by Inspector-General or visitors
+(1) When any person is detained under the provisions of section 466 or section 471 of the Code of Criminal Procedure. * * * * or under the Burma Army Act, the Inspector-General of Prisons, if such person is detained in a jail, or the visitors of the asylum or any two of them, if he is detained in an asylum, may visit him in order to ascertain his state of mind; and he shall be visited once at least in every six months by such Inspector-General or by two of such visitors as aforesaid; and such Inspector-General or visitors shall make a special report as to the state of mind of such person to the authority under whose order he is detained.
+(2) The President of the Union may empower the officer in charge of the jail in which such person may be detained to discharge all or any of the functions of the Inspector-General under sub-section (1).
+Discharge of lunatics.

@@ -1,0 +1,3 @@
+# Section 88
+If a lunatic detained in as asylum on a reception order made under section 14, section 15 or section 17 has an estate applicable to his maintenance, or if any person legally bound to maintain such lunatic has the means to maintain him, the authority which made the reception order or any local authority liable for the cost of maintenance of such lunatic under any law for the time being in force may apply to the High Court or District THE LUNACY ACT.
+Court, within the local limits of the original jurisdiction of which the estate of the lunatic is situate or the person legally bound to maintain him resides, for an order for the payment of the cost of maintenance of the lunatic.
