@@ -1,0 +1,5 @@
+# Section 5A Hearing of objections
+(1) Any person interested in any land which has been notified under section 4, sub-section (1), as being needed or likely to be needed for a public purpose or for a company may, within thirty days after the issue of the notification, object to the acquisition of the land or of any land in the locality, as the case may be.
+(2) Every objection under sub-section (1) shall be made to the Collector in writing, and the Collector shall give the objector an opportunity of being heard either in person or by pleader and shall, after hearing all such objections and after making such further inquiry, if any, as he thinks necessary, submit the case for the decision of the President of the Union , together with the record of the proceedings held by him and a report containing his recommendations on the objections. The decision of the President of the Union on the objections shall be final.
+(3) For the purposes of this section, a person shall be deemed to be interested in land who would be entitled to claim an interest in compensation if the land were acquired under this Act.
+Declaration of intended Acquisition.
