@@ -1,0 +1,4 @@
+# Section 20 Power for occupier of house to require owner to provide works for water-supply
+(1) Any occupier holding direct from the owner of a house may, by notice in writing signed by him, require the owner of the house to construct all such works as may be necessary for bringing into the house a supply of water for domestic purposes.
+(2) Every notice under this section shall contain an undertaking on the part of the occupier to pay interest at the rate of one per centum per mensem, calculated from the date of the completion of the works, on the cost of the works during the residue of his term of occupation.
+(3) If the house or the land attached thereto does not abut upon a street in which there is a supply-main, the occupier shall undertake to pay the cost of connecting the house with the nearest supply-main.
