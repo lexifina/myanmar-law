@@ -1,0 +1,2 @@
+# Section 10 Surrender of certificate and equipment
+Every person who ceases to be a police-officer shall forthwith deliver up to the District Superintendent of the district in which he is serving at the time when he so ceases to be a police-officer the certificate granted to him under section 9 and the clothing, accoutrements, appointments and other articles which have been supplied to him for the execution of his duty.

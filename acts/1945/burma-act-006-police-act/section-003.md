@@ -1,0 +1,2 @@
+# Section 3 Constitution of the force
+The entire police establishment, except the police establishment constituted under the Rangoon Police Act, shall, for the purposes of this Act, be deemed to be one police-force, and shall be formally enrolled; and shall consist of such number of officers and men, and shall (subject to the provisions of section 6) be constituted in such manner, and the members of such force shall receive such pay as shall from time to time be ordered by the President of the Union.

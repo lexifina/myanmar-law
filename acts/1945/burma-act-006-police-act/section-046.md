@@ -1,0 +1,2 @@
+# Section 46 THE POLICE ACT, 1945
+Every person opposing or not obeying any order issued under section 31, 32 or 33, or violating the conditions of any licence granted by a District Superintendent or Deputy or Assistant Superintendent of Police for the use of music, or for the conduct of assemblies and processions, shall be punishable with imprisonment for a term which may extend to three months, or with fine not exceeding two hundred rupees, or with both.

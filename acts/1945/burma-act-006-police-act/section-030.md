@@ -1,0 +1,2 @@
+# Section 30 Powers of special police and special police reserve officers
+Every special police-officer appointed under section 27, and every special police reserve officer who has been called out under sub-section (2) of section 28, shall have the same powers, privileges and protection, be amenable to the same penalties, be subordinate to the same officers of police, and be liable to perform the same duties in connection with the preservation of the public peace and the protection of life and property in the district in which he resides, as the ordinary officers of police.

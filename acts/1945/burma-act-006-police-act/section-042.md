@@ -1,0 +1,2 @@
+# Section 42 Penalty for failure to surrender clothing, etc
+Every person, having ceased to be a police-officer under this Act, who shall not forthwith deliver up the certificate granted to him under section 9 and the clothing, accoutrements, appointments and other articles, which shall have been supplied to him for the execution of his duty, shall be punishable with fine not exceeding two hundred rupees, or with imprisonment for a term which may extend to six months, or with both.

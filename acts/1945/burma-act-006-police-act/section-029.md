@@ -1,0 +1,2 @@
+# Section 29 Rules relating to special police reserve officers
+The Inspector-General of Police may, subject to the control of the President of the Union, frame such orders and rules as he shall deem expedient relating to the organization, conditions of appointment and service, duties, discipline, arms, accoutrements and clothing of the special police reserve officers appointed under section 28, and generally for the purpose of rendering such officers efficient in the discharge of their duties and for preventing abuse of power or neglect of duty.
