@@ -1,0 +1,2 @@
+# Section 14
+If any foreigner travel in or attempt to pass through any part of the Union of Burma without such license as aforesaid, or beyond the districts or limits mentioned therein, or after such license shall have been revoked, or shall violate any of the conditions therein specified, he may be apprehended without warrant by any officer exercising any of the powers of a Magistrate,[* * * *] or by any police-officer.
