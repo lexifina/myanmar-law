@@ -1,0 +1,2 @@
+# Section 24 Government free from all claims
+Notwithstanding anything hereinbefore contained, any Forest Officer, Game Warden or Police Officer empowered in this behalf by the President of the Union may direct at any time the immediate release of any thing or animal seized under section 16 which is not the property of the Government and the withdrawal of any charge made in respect of such property.

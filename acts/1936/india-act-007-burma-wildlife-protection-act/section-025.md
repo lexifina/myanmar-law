@@ -1,0 +1,2 @@
+# Section 25
+When any person, in compliance with any rule under this Act, binds himself by any instrument to perform any duty or act, or covenants by any instrument that he, or that he and his servants and agents, will abstain from any act, the whole sum mentioned in such instrument as the amount to be paid in case of a breach of the conditions thereof may, notwithstanding anything in section 74 of the Indian Contract Act, 1872, be recovered from him in case of such breach as if it were an arrear of land revenue.

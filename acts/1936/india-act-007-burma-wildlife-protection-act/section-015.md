@@ -1,0 +1,3 @@
+# Section 15
+(1) Any Forest Officer, Game Warden or Police Officer may, without orders from a Magistrate and without a warrant, arrest any person reasonably suspected of having been concerned in any offence under this Act if such person refuses to give his name and residence, or gives a name or residence which there is reason to believe to be false, or if there is reason to believe that he will abscond.
+(2) Every officer making an arrest under sub-section (omitted) shall without unnecessary delay, take or send the person arrested before a Magistrate having jurisdiction in the case or the officer in-charge of the nearest police-station.
