@@ -1,0 +1,3 @@
+# Section 4 Power to close unlicensed tubes
+(1) Any Magistrate taking cognizance of an offence under section 3 may at any time order the tube in respect of which the offence has been or is alleged to have been committed to be forthwith closed until such time as a licence for the same has been taken out in accordance with the provisions of the said section.
+(2) If the order for the closure of a tube under sub-section (1) is not complied with, the Deputy Commissioner, Subdivisional Officer or Township Officer exercising jurisdiction over the local area concerned may cause the said tube to be closed, and the expense of such closure shall be recoverable from the owner of the tube as if it were an arrear of land-revenue.
