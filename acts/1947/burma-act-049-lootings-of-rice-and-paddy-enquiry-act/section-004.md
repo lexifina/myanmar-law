@@ -1,0 +1,2 @@
+# Section 4
+The Committee, or a person appointed by them for this purpose, shall cause public notice to be given at convenient places in the locality in which the Committee intends to hold an enquiry, stating that the Committee has power to decide the rights and liabilities arising from a looting of paddy or rice at a specified place on a specified date and will hold enquiry into the facts on a certain date at a specified place, and calling upon all persons having any interest therein to state their claims and the facts within their knowledge.

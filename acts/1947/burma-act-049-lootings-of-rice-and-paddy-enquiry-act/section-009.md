@@ -1,0 +1,2 @@
+# Section 9 THE LOOTINGS OF RICE AND PADDY ENQUIRY ACT, 1947
+For the purposes of an enquiry the Committee shall have power, extending over the whole of Burma, to summon and enforce the attendance of witnesses (including persons interested in the subject matter of the enquiry), to compel the production of documents and material things, and to issue commissions for the examination of witnesses, by the same means and (as far as may be) in the same manner as is provided in the case of a court by the Code of Civil Procedure.

@@ -1,0 +1,2 @@
+# Section 1
+The Committee appointed by the Governor by a resolution in the Agriculture and Rural Economy Department, dated the 3rd July 1947 (hereinafter called “the Committee”) shall consist of the members so appointed : Provided that the Governor may, at any time, appoint any person to be a member of the said Committee in the place of a member who is, by reason of illness or otherwise, unable to continue to perform his duties as a member thereof.
