@@ -1,12 +1,12 @@
-# ပုဒ်မ ၂၅
-အသင်းချုပ်သည်-
-(က) မိမိရန်ပုံငွေဖြင့် ရပ်တည်ရမည်။ ထို့ပြင် မိမိ၏ ဘဏ္ဍာရေးရာ ကိစ္စအဝဝကိုလည်း တာဝန်ယူရမည်၊
-(ခ) မိမိကျင့်သုံးမည့် ဘဏ္ဍာရေးစည်းမျဉ်းများကို ရေးဆွဲထားရှိရမည်၊
-(ဂ) အစိုးရဌာန၊အဖွဲ့အစည်းတစ်ခုခုထံမှဖြစ်စေ၊ ငွေရေးကြေးရေးအဖွဲ့အစည်းတစ်ခုခုထံမှဖြစ်စေ ထောက်ပံ့ငွေ သို့မဟုတ် ချေးငွေကို ရယူ သုံးစွဲခွင့်ရှိသည်၊
-(ဃ) မိမိပိုင်ငွေများကို ဘဏ်တွင် ငွေစာရင်းဖွင့်လှစ်၍ အပ်နှံထားရှိပြီး ဘဏ္ဍာရေးစည်းမျဉ်းများနှင့်အညီ သုံးစွဲရမည်၊
-(င) ငွေစာရင်းများကို စနစ်တကျ ထိန်းသိမ်းထားရှိရမည်၊
-(စ) လတ်တလောအသုံးပြုရန် မလိုအပ်သည့်ရန်ပုံငွေကို တိုးပွားစေရန် ဘဏ္ဍာရေးစည်းမျဉ်းများနှင့်အညီ ဆောင်ရွက် ခြင်း၊ ရန်ပုံငွေရှာဖွေခြင်း ပြုနိုင်သည်၊
-(ဆ) ပြည်တွင်း၊ ပြည်ပမှ လှူဒါန်းထောက်ပံ့သောငွေ၊ ပစ္စည်းများကို လက်ခံရယူ၍ ကွန်ပျူတာဆိုင်ရာအသင်းများသို့ သင့်လျော်သလို ခွဲဝေ သုံးစွဲခွင့်ပြုနိုင်သည်၊
-(ဇ) မိမိပိုင်နိုင်ငံခြားငွေကို သီးခြားဘဏ်စာရင်းဖွင့်လှစ်ထားရှိပြီးတည်ဆဲဥပဒေ၊စည်းမျဉ်း၊စည်းကမ်းများနှင့်အညီ သုံးစွဲ ခွင့်ရှိသည်၊
-(ဈ) ငွေစာရင်းထိန်းသိမ်းခြင်း၊ ငွေစာရင်းများကို စစ်ဆေးခြင်းတို့နှင့် စပ်လျဉ်း၍ လိုအပ်ပါက စာရင်းစစ်ချုပ်ရုံး၏ အကူအညီကို တောင်းခံရယူနိုင်သည်။
-Page 8 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ
+# Section 25
+The Federation:-
+(a) shall subsist on its own fund; moveover, it shall undertake responsibility for all its financial matters;
+(b) shall prescribe financial regulations which it is to be abided by;
+(c) has the right to acquire and use grants or loans from any government department or organization; or from any financial institution;
+(d) shall deposit its funds in an account at the bank and shall use them in accordance with the financial regulations;
+(e) shall keep accounts systematically;
+(f) may carry out to increase funds which are not required immediately, in accordance with the financial regulations and may raise funds;
+(g) may accept cash and kind donated locally and from abroad and may make appropriations computer associations as may be necessary;
+(h) shall deposit its own foreign currency in a separate bank account and is entitled to use the same in accordance with the existing laws, rules and regulations;
+The Computer Science Development Law
+(i) may request assistance, if necessary from the Office of the Auditor-General with respect to book-keeping and auditing of accounts.

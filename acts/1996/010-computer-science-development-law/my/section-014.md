@@ -1,2 +1,2 @@
-# ပုဒ်မ ၁၄
-ပုဒ်မ ၈၊ ပုဒ်မ ၁၀ သို့မဟုတ် ပုဒ်မ ၁၂ ပါ အသင်းတစ်ခုခုကို ဖွဲ့စည်းလိုသူများသည် အသင်းဖွဲ့စည်းပုံစည်းမျဉ်းကို ရေးဆွဲပြီး သက်ဆိုင်ရာ အသင်းဖွဲ့စည်းရေးဆိုင်ရာ အစည်းအဝေးတွင် တင်ပြ၍ အတည်ပြုချက်ရယူရမည်။
+# Section 14
+Persons who wish to form an association under section 8, section 10 or section 12 shall, after drawing up the constitution of the association submit to and obtain the approval of the organizational meeting of the association concerned.

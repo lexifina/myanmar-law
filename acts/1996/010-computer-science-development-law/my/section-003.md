@@ -1,8 +1,8 @@
-# ပုဒ်မ ၃
-ဤဥပဒေ၏ ရည်ရွယ်ချက်များမှာ အောက်ပါအတိုင်းဖြစ်သည်-
-(က) ခေတ်မီဖွံ့ဖြိုးတိုးတက်သော နိုင်ငံတော်ဖြစ်ထွန်းရေးအတွက် ကွန်ပျူတာပညာဖြင့် အထောက်အကူပြုရန်၊
-(ခ) ကွန်ပျူတာပညာ ဖွံ့ဖြိုးရေးနှင့် ပြန့်ပွားရေးအတွက် လိုအပ်သော အစီအမံများကို ချမှတ်ဆောင်ရွက်ရန်၊
-(ဂ) လူငယ်လူရွယ်များ၊ အထူးသဖြင့် ကျောင်းသူကျောင်းသားများ ကွန်ပျူတာပညာလေ့လာ ဆည်းပူးခွင့်ရရှိစေရေး အတွက် အခွင့်အလမ်းများ ဖန်တီးပေးရန်၊
-(ဃ) နိုင်ငံတကာတွင် ဖွံ့ဖြိုးတိုးတက်လျက်ရှိသော ကွန်ပျူတာပညာရပ်များကို လေ့လာဆည်းပူး၍ နိုင်ငံတော်အတွက် အကျိုးအရှိဆုံး အသုံးချနိုင်ရန်၊
-(င) လုပ်ငန်းနယ်ပယ်အသီးသီးတွင် ကွန်ပျူတာပညာအသုံးချမှု ကျယ်ကျယ်ပြန့်ပြန့်ဖွံ့ဖြိုးတိုးတက်လာစေရန်၊
-(စ) ကွန်ပျူတာအပျော့ထည်များ သို့မဟုတ် သတင်းချက်အလက်များ ပြည်တွင်းသို့ တင်သွင်းခြင်းနှင့် ပြည်ပသို့ တင်ပို့ခြင်း လုပ်ငန်းများကို ကြီးကြပ်ကွပ်ကဲရန်။
+# Section 3
+The Objectives of this Law are as follows:-
+(a) to contribute towards the emergence of a modern developed State through computer science;
+(b) to lay down, and implement measures necessary for the development and dissemination of computer science and technology;
+(c) to create: opportunities for the youth, especially students, to study computer science;
+(d) to study computer science, which is developing internationally and to utilize the same in a manner which is most beneficial for the State;
+(e) to cause extensively development in the use of computer science in the respective fields of work;
+(f) to supervise the; import and export of computer software or information.

@@ -1,2 +1,2 @@
-# ပုဒ်မ ၁၉
-အသင်းချုပ်တွင် အသင်းအသီးသီး၏ ကိုယ်စားလှယ်အဖြစ် ပါဝင်သူများ၏ သက်တမ်းသည် မိမိအား ရွေးချယ်စေလွှတ်သော သက်ဆိုင်ရာကွန်ပျူတာအသင်း အမှုဆောင်အဖွဲ့၏ သက်တမ်းနှင့်အညီဖြစ်စေရမည်။
+# Section 19
+The tenure of members included as representatives of the respective associations in the federation shall be the same as the tenure of the executive committee of the computer associations concerned that has chosen them.

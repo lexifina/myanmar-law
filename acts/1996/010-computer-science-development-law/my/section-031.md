@@ -1,2 +1,2 @@
-# ပုဒ်မ ၃၁
-မည်သူမဆို ပုဒ်မ ၂၆ ပုဒ်မခွဲ (က) အရ သတ်မှတ်သည့် ကွန်ပျူတာအမျိုးအစားကို ဆက်သွယ်ရေး၊ စာတိုက်နှင့် ကြေးနန်း ဝန်ကြီးဌာန၏ ကြိုတင်ခွင့်ပြုချက် မရှိဘဲ ပြည်ပမှ တင်သွင်းခြင်း၊ လက်ဝယ်ထားရှိခြင်း သို့မဟုတ် Page 9 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ အသုံးပြုခြင်းပြုကြောင်း ပြစ်မှုထင်ရှားစီရင်ခြင်းခံရလျှင် ထိုသူအား ထောင်ဒဏ် အနည်းဆုံး ၇ နှစ်မှ အများဆုံး ၁၅ နှစ်အထိ ချမှတ်ရမည့်အပြင် ငွေဒဏ်လည်း ချမှတ်နိုင်သည်။
+# Section 31
+Whoever imports or keeps in possession or utilizes any type of computer prescribed under sub-section (a) of Section 26, without the prior sanction of the Ministry of Communications, Posts and Telegraphs shall, The Computer Science Development Law on conviction be punished with imprisonment for a term which may extend from a minimum of 7 years to a miximum of 15 years and may also be liable to a line.

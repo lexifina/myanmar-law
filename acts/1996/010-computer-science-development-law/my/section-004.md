@@ -1,10 +1,10 @@
-# ပုဒ်မ ၄
-နိုင်ငံတော်ငြိမ်ဝပ်ပိပြားမှုတည်ဆောက်ရေးအဖွဲ့သည်-
-(က) အောက်ပါပုဂ္ဂိုလ်များပါဝင်သော မြန်မာနိုင်ငံကွန်ပျူတာပညာဖွံ့ဖြိုးရေးကောင်စီကိုဖွဲ့စည်းရမည်-
-(၁) နိုင်ငံတော်ငြိမ်ဝပ်ပိပြားမှုတည်ဆောက်ရေးအဖွဲ့က တာဝန်ပေးအပ်သည့်ပုဂ္ဂိုလ် ဥက္ကဋ္ဌ
-(၂) သက်ဆိုင်ရာ ဝန်ကြီးဌာနများမှ ဝန်ကြီးများ သို့မဟုတ် ဒုတိယဝန်ကြီးများ အဖွဲ့ဝင်များ
-(၃) သက်ဆိုင်ရာအစိုးရဌာန၊ အဖွဲ့အစည်းများမှ အကြီးအကဲများ အဖွဲ့ဝင်များ Page 2 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ
-(၄) သင့်လျော်သည့် ကွန်ပျူတာပညာရှင်များ အဖွဲ့ဝင်များ
-(၅) ဒုတိယဝန်ကြီး၊ သိပ္ပံနှင့်နည်းပညာဝန်ကြီးဌာန အတွင်းရေးမှူး
-(ခ) ကောင်စီကို ဖွဲ့စည်းရာတွင် လိုအပ်ပါက ဒုတိယဥက္ကဋ္ဌနှင့် တွဲဖက်အတွင်းရေးမှူးတို့ကို သတ်မှတ်နိုင်သည်။
-<ပြင်ဆင် 23.02.1998>
+# Section 4
+The State Law and Order Restoration Council:-
+(a) shall form the Myanmar Computer Science Development Council comprising the following persons:-
+(1) Person assigned by the State Chairman Law and Order Restoration Council
+(2) Ministers or Deputy Ministers Members from relevant Ministries The Computer Science Development Law
+(3) Heads of the relevant government Members departments and organizations
+(4) Suitable Computer scientists Members
+(5) Deputy Minister, Ministry of Science and Technology Secretary
+(b) may determine the Deputy Chairman and Joint Secretary if necessary in forming the Council.
+<Amendment 23.02.1998>

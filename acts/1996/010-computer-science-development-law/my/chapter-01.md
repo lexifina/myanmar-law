@@ -1,2 +1,2 @@
-# အခန်း(၁)
-အမည်နှင့် အဓိပ္ပာယ်ဖော်ပြချက်
+# Chapter I
+Title and Definition

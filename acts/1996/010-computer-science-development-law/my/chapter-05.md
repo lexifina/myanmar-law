@@ -1,2 +1,2 @@
-# အခန်း(၅)
-ကွန်ပျူတာဆိုင်ရာ အသင်းများဖွဲ့စည်းခြင်း
+# Chapter V
+Formation of Computer Associations

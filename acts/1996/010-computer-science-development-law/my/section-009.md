@@ -1,6 +1,6 @@
-# ပုဒ်မ ၉
-(က) ကွန်ပျူတာဝါသန�ရှင် အခြေခံအသင်းကို ကွန်ပျူတာဝါသန�ရှင် အနည်းဆုံး (၇) ဦးဖြင့် ဖွဲ့စည်းနိုင်သည်၊
-(ခ) မြို့နယ်ကွန်ပျူတာဝါသန�ရှင်အသင်းကို ကွန်ပျူတာဝါသန�ရှင်အခြေခံအသင်းများက သတ်မှတ်ချက်များနှင့်အညီ ရွေးချယ် စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့် ဖွဲ့စည်းနိုင်သည်၊
-(ဂ) ခရိုင်ကွန်ပျူတာဝါသန�ရှင်အသင်းကို မြို့နယ်ကွန်ပျူတာဝါသန�ရှင်အသင်းများက သတ်မှတ်ချက်များနှင့်အညီ ရွေးချယ် စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်ဖွဲ့စည်းနိုင်သည်၊
-(ဃ) ပြည်နယ်၊ တိုင်း ကွန်ပျူတာဝါသန�ရှင်အသင်းကို ခရိုင်ကွန်ပျူတာဝါသန�ရှင်အသင်းများက သတ်မှတ်ချက် များနှင့်အညီ ရွေးချယ်စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်ဖွဲ့စည်းနိုင်သည်၊
-(င) မြန်မာနိုင်ငံ ကွန်ပျူတာဝါသန�ရှင်အသင်းကို ပြည်နယ်၊ တိုင်းကွန်ပျူတာဝါသန�ရှင်အသင်းများက သတ်မှတ် ချက်များနှင့်အညီ ရွေးချယ်စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့် ဖွဲ့စည်းနိုင်သည်။
+# Section 9
+(a) The Computer Enthusiasts' Basic Association may be formed with at least seven computer enthusiasts;
+(b) The Township Computer Enthusiasts' Association may be formed with representatives chosen by the Computer Enthusiasts' Basic Associations in accordance with the stipulations;
+(c) The District Computer Enthusiasts' Association may be formed with representatives chosen by the Township Computer Enthusiasts' Associations in accordance with the stipulations;
+(d) The State/ Divisional Computer Enthusiasts' Association may be formed with representatives chosen by the District Computer Enthusiasts' Associations in accordance with the stipulations;
+(e) The Myanmar Computer Enthusiasts' Association may be formed with representatives chosen by the

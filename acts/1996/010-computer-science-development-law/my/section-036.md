@@ -1,2 +1,2 @@
-# ပုဒ်မ ၃၆
-မည်သူမဆို ကောင်စီက ပုဒ်မ ၇ ၊ ပုဒ်မခွဲ (ဆ) အရ သတ်မှတ်ထားသော ကွန်ပျူတာ အပျော့ထည် အမျိုးအစားတစ်ခုခု သို့မဟုတ် သတင်းအချက်အလက်တစ်ရပ်ရပ်ကို ပြည်တွင်းသို့ တင်သွင်းကြောင်းသို့မဟုတ် ပြည်ပသို့တင်ပို့ကြောင်း ပြစ်မှုထင်ရှား စီရင်ခြင်း ခံရလျှင် ထိုသူကို အနည်းဆုံးထောင်ဒဏ် ၅ နှစ်မှ အများဆုံး ၁၀ နှစ်အထိ ချမှတ်ရမည့်အပြင် ငွေဒဏ်လည်း ချမှတ်နိုင်သည်။
+# Section 36
+Whoever imports or export any type of computer software or any information prescribed by the Council under sub-section (g) of section 7 shall on conviction be punished with imprisonment for a term which may extend from a minimum of 5 years to a maximum of 10 years and may also be liable to a fine.

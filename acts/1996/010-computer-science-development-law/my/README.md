@@ -2,61 +2,61 @@
 
 Computer Science Development Law (Law No. 10/1996 of September 20, 1996, as amended by Law No. 3/1998 of February 23, 1998)
 
-Text: Burmese, from the copy held by WIPO Lex: https://wipolex-res.wipo.int/edocs/lexdocs/laws/my/mm/mm074my.pdf (record: https://www.wipo.int/wipolex/en/legislation/details/20436).
+Text: English, from the copy held by WIPO Lex: https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/mm/mm074en.pdf (record: https://www.wipo.int/wipolex/en/legislation/details/20436).
 
 | File | Provision |
 | --- | --- |
-| [preamble](preamble.md) | ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ |
-| [chapter-01](chapter-01.md) | အခန်း(၁) |
-| [section-001](section-001.md) | ပုဒ်မ ၁ |
-| [section-002](section-002.md) | ပုဒ်မ ၂ |
-| [chapter-02](chapter-02.md) | အခန်း(၂) |
-| [section-003](section-003.md) | ပုဒ်မ ၃ |
-| [chapter-03](chapter-03.md) | အခန်း(၃) |
-| [section-004](section-004.md) | ပုဒ်မ ၄ |
-| [section-005](section-005.md) | ပုဒ်မ ၅ |
-| [section-006](section-006.md) | ပုဒ်မ ၆ |
-| [chapter-04](chapter-04.md) | အခန်း(၄) |
-| [section-007](section-007.md) | ပုဒ်မ ၇ |
-| [chapter-05](chapter-05.md) | အခန်း(၅) |
-| [section-008](section-008.md) | ပုဒ်မ ၈ |
-| [section-009](section-009.md) | ပုဒ်မ ၉ |
-| [section-010](section-010.md) | ပုဒ်မ ၁၀ |
-| [section-011](section-011.md) | ပုဒ်မ ၁၁ |
-| [section-012](section-012.md) | ပုဒ်မ ၁၂ |
-| [section-013](section-013.md) | ပုဒ်မ ၁၃ |
-| [section-014](section-014.md) | ပုဒ်မ ၁၄ |
-| [section-015](section-015.md) | ပုဒ်မ ၁၅ |
-| [section-016](section-016.md) | ပုဒ်မ ၁၆ |
-| [section-017](section-017.md) | ပုဒ်မ ၁၇ |
-| [chapter-06](chapter-06.md) | အခန်း(၆) |
-| [section-018](section-018.md) | ပုဒ်မ ၁၈ |
-| [section-019](section-019.md) | ပုဒ်မ ၁၉ |
-| [section-020](section-020.md) | ပုဒ်မ ၂၀ |
-| [section-021](section-021.md) | ပုဒ်မ ၂၁ |
-| [section-022](section-022.md) | ပုဒ်မ ၂၂ |
-| [section-023](section-023.md) | ပုဒ်မ ၂၃ |
-| [chapter-07](chapter-07.md) | အခန်း(၇) |
-| [section-024](section-024.md) | ပုဒ်မ ၂၄ |
-| [chapter-08](chapter-08.md) | အခန်း(၈) |
-| [section-025](section-025.md) | ပုဒ်မ ၂၅ |
-| [chapter-09](chapter-09.md) | အခန်း(၉) |
-| [section-026](section-026.md) | ပုဒ်မ ၂၆ |
-| [section-027](section-027.md) | ပုဒ်မ ၂၇ |
-| [section-028](section-028.md) | ပုဒ်မ ၂၈ |
-| [section-029](section-029.md) | ပုဒ်မ ၂၉ |
-| [section-030](section-030.md) | ပုဒ်မ ၃၀ |
-| [chapter-10](chapter-10.md) | အခန်း(၁၀) |
-| [section-031](section-031.md) | ပုဒ်မ ၃၁ |
-| [section-032](section-032.md) | ပုဒ်မ ၃၂ |
-| [section-033](section-033.md) | ပုဒ်မ ၃၃ |
-| [section-034](section-034.md) | ပုဒ်မ ၃၄ |
-| [section-035](section-035.md) | ပုဒ်မ ၃၅ |
-| [section-036](section-036.md) | ပုဒ်မ ၃၆ |
-| [section-037](section-037.md) | ပုဒ်မ ၃၇ |
-| [section-038](section-038.md) | ပုဒ်မ ၃၈ |
-| [section-039](section-039.md) | ပုဒ်မ ၃၉ |
-| [chapter-11](chapter-11.md) | အခန်း(၁၁) |
-| [section-040](section-040.md) | ပုဒ်မ ၄၀ |
-| [section-041](section-041.md) | ပုဒ်မ ၄၁ |
-| [section-042](section-042.md) | ပုဒ်မ ၄၂ |
+| [preamble](preamble.md) | The Computer Science Development Law |
+| [chapter-01](chapter-01.md) | Chapter I |
+| [section-001](section-001.md) | Section 1 |
+| [section-002](section-002.md) | Section 2 This Law shall be called the Computer Science Development Law |
+| [chapter-02](chapter-02.md) | Chapter II |
+| [section-003](section-003.md) | Section 3 |
+| [chapter-03](chapter-03.md) | Chapter III |
+| [section-004](section-004.md) | Section 4 |
+| [section-005](section-005.md) | Section 5 |
+| [section-006](section-006.md) | Section 6 |
+| [chapter-04](chapter-04.md) | Chapter IV |
+| [section-007](section-007.md) | Section 7 |
+| [chapter-05](chapter-05.md) | Chapter V |
+| [section-008](section-008.md) | Section 8 |
+| [section-009](section-009.md) | Section 9 |
+| [section-010](section-010.md) | Section 10 State/ Divisional 'Computer Enthusiasts' Associations |
+| [section-011](section-011.md) | Section 11 |
+| [section-012](section-012.md) | Section 12 Divisional Computer Scientists' Association in accordance with the stipulations |
+| [section-013](section-013.md) | Section 13 |
+| [section-014](section-014.md) | Section 14 |
+| [section-015](section-015.md) | Section 15 |
+| [section-016](section-016.md) | Section 16 |
+| [section-017](section-017.md) | Section 17 |
+| [chapter-06](chapter-06.md) | Chapter VI |
+| [section-018](section-018.md) | Section 18 |
+| [section-019](section-019.md) | Section 19 |
+| [section-020](section-020.md) | Section 20 |
+| [section-021](section-021.md) | Section 21 |
+| [section-022](section-022.md) | Section 22 The federation shall set up an office establishment to perform its daily office work |
+| [section-023](section-023.md) | Section 23 The federation is a non-governmental organization without profit-making motive |
+| [chapter-07](chapter-07.md) | Chapter VII |
+| [section-024](section-024.md) | Section 24 |
+| [chapter-08](chapter-08.md) | Chapter VIII |
+| [section-025](section-025.md) | Section 25 |
+| [chapter-09](chapter-09.md) | Chapter IX |
+| [section-026](section-026.md) | Section 26 |
+| [section-027](section-027.md) | Section 27 |
+| [section-028](section-028.md) | Section 28 |
+| [section-029](section-029.md) | Section 29 |
+| [section-030](section-030.md) | Section 30 |
+| [chapter-10](chapter-10.md) | Chapter X |
+| [section-031](section-031.md) | Section 31 |
+| [section-032](section-032.md) | Section 32 |
+| [section-033](section-033.md) | Section 33 |
+| [section-034](section-034.md) | Section 34 |
+| [section-035](section-035.md) | Section 35 |
+| [section-036](section-036.md) | Section 36 |
+| [section-037](section-037.md) | Section 37 |
+| [section-038](section-038.md) | Section 38 |
+| [section-039](section-039.md) | Section 39 |
+| [chapter-11](chapter-11.md) | Chapter XI |
+| [section-040](section-040.md) | Section 40 |
+| [section-041](section-041.md) | Section 41 Chapter VII of the Science and Technology Development Law |
+| [section-042](section-042.md) | Section 42 |

@@ -1,2 +1,2 @@
-# ပုဒ်မ ၂၈
-ကွန်ပျူတာကွန်ရက်ထူထောင်ခြင်း၊ကွန်ပျူတာကွန်ရက်အတွင်းဝင်ရောက်ချိတ်ဆက်ခြင်း ပြုလုပ်လိုသူသည် ကြိုတင်ခွင့်ပြုချက်ရရှိရန်သတ်မှတ်ချက်များနှင့်အညီဆက်သွယ်ရေး၊စာတိုက်နှင့်ကြေးနန်းဝန်ကြီးဌာနသို့ လျှောက်ထား ရမည်။
+# Section 28
+A person desirous of setting up a computer network or connecting a link inside the computer network shall apply to the Ministry of Communications, Posts and Telegraphs in accordance with the stipulations to obtain prior sanction.

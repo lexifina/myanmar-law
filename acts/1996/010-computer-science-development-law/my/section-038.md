@@ -1,3 +1,3 @@
-# ပုဒ်မ ၃၈
-မည်သူမဆို ဤဥပဒေပါ ပြစ်မှုတစ်ရပ်ရပ်ကို ကျူးလွန်ရန်အားထုတ်ခြင်း၊ ပူးပေါင်း�ကံစည်ခြင်း ပြုလျှင်ဖြစ်စေ၊
-ယင်းပြစ်မှု တစ်ရပ်ရပ်ကျူးလွန်ရာတွင် အားပေးကူညီခြင်းပြုလျှင်ဖြစ်စေ ယင်းပြစ်မှုအတွက် ဤဥပဒေတွင် ပြဋ္ဌာန်း ထားသည့် ပြစ်ဒဏ် ချမှတ်ခြင်း ခံရမည်။
+# Section 38
+Whoever attempts or conspires to commit any offence under this law or abets in the commission of such offence shall, on conviction be punished with the same penalty, prescribed in this Law for such offence.
+The Computer Science Development Law

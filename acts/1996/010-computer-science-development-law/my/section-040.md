@@ -1,2 +1,2 @@
-# ပုဒ်မ ၄၀
-ကွန်ပျူတာနည်းပညာ လွှဲပြောင်းရေးနှင့် စပ်လျဉ်း၍ သိပ္ပံနှင့် နည်းပညာဖွံ့ဖြိုးရေးဥပဒေ အခန်း (၇) ပါပြဋ္ဌာန်း ချက်များနှင့် အညီဆောင်ရွက်ရမည်။
+# Section 40
+With respect to transferring computer technology, it shall be done in accordance with the provisions of

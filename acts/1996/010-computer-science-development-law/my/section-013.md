@@ -1,5 +1,6 @@
-# ပုဒ်မ ၁၃
-(က) မြို့နယ်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်းကို မြို့နယ်အတွင်းရှိ ကွန်ပျူတာလုပ်ငန်းရှင်အနည်းဆုံး(၇) ဦးဖြင့် ဖွဲ့စည်းနိုင်သည်၊
-(ခ) ခရိုင်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်းကို မြို့နယ်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်းများက သတ်မှတ်ချက်များနှင့်အညီ ရွေးချယ် စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်လည်းကောင်း၊ မြို့နယ်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်းများ ဖွဲ့စည်း နိုင်ခြင်း မရှိသေးလျှင် ခရိုင် အတွင်းရှိ ကွန်ပျူတာလုပ်ငန်းရှင်အနည်းဆုံး (၇) ဦးဖြင့်လည်းကောင်း ဖွဲ့စည်းနိုင်သည်၊
-(ဂ) ပြည်နယ်၊တိုင်းကွန်ပျူတာလုပ်ငန်းရှင်အသင်းကို ခရိုင်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်းများက သတ်မှတ်ချက် များနှင့်အညီ ရွေးချယ်စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်လည်းကောင်း၊ ခရိုင်ကွန်ပျူတာလုပ်ငန်းရှင်အသင်းများ ဖွဲ့စည်းနိုင်ခြင်းမရှိသေးလျှင် ပြည်နယ်၊ တိုင်းအတွင်းရှိ ကွန်ပျူတာ လုပ်ငန်းရှင်အနည်းဆုံး (၇) ဦးဖြင့်လည်းကောင်း ဖွဲ့စည်းနိုင်သည်၊
-(ဃ) မြန်မာနိုင်ငံကွန်ပျူတာလုပ်ငန်းရှင်အသင်းကို ပြည်နယ်၊ တိုင်းကွန်ပျူတာလုပ်ငန်းရှင်အသင်းများက သတ်မှတ်ချက်များနှင့် အညီ ရွေးချယ်စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်ဖွဲ့စည်းနိုင်သည်။
+# Section 13
+(a) The Township Computer Entrepreneurs' Association may be formed with at least, seven computer entrepreneurs of the, township;
+(b) The District Computer Entrepreneurs' Association may be formed with representatives chosen by the Township Computer Entrepreneurs' Association in accordance with the stipulations. In case the Township Computer Entrepreneurs' Association has not been formed as yet, it may be formed with at least seven computer enthusiasts of the District;
+(c) The State/ Divisional Computer Entrepreneurs' Association may be formed with representatives chosen by the District Computer Entrepreneurs' Association in accordance with the stipulations. In case the District Computer Entrepreneurs' Association, has not been formed as yet, it may be formed with at least seven computer entrepreneurs, of the State/ Division;
+The Computer Science Development Law
+(d) The Myanmar Computer Entrepreneurs' Association may be formed with the representatives chosen by the State/ Divisional Computer Entrepreneurs' Association in accordance with the stipulations.

@@ -1,27 +1,26 @@
-# ပုဒ်မ ၂၄
-အသင်းချုပ်၏ တာဝန်နှင့် လုပ်ပိုင်ခွင့်များမှာ အောက်ပါအတိုင်းဖြစ်သည်-
-(က) နိုင်ငံတော်အတွင်း ခေတ်နှင့်အညီ ကွန်ပျူတာပညာဖွံ့ဖြိုးတိုးတက်လာစေရေးအတွက် ဆောင်ရွက်ခြင်း၊
-(ခ) ကွန်ပျူတာပညာဆိုင်ရာ သုတေသန လုပ်ငန်းများဆောင်ရွက်ခြင်း၊ သုတေသနလုပ်ငန်းလုပ်ကိုင်သူများအား အားပေးကူညီခြင်း၊
-(ဂ) လုပ်ငန်းနယ်ပယ်အသီးသီးတွင် ကွန်ပျူတာပညာအသုံးချမှု ကျယ်ကျယ်ပြန့်ပြန့် တိုးတက်လာစေရန် ဆောင်ရွက် ခြင်း၊
-(ဃ) ကွန်ပျူတာသင်တန်းကျောင်းများတွင် သင်ကြားပို့ချရမည့် သင်ရိုးညွှန်းတမ်းနှင့် သင်ရိုး မာတိကာတို့ကို သတ်မှတ် ခြင်း၊
-(င) ကွန်ပျူတာသင်တန်းကျောင်းများ၏ သင်ကြားပို့ချမှုအဆင့် မီ မမီ လိုအပ်သလိုစစ်ဆေးခြင်း၊
-(စ) ကွန်ပျူတာပညာဆိုင်ရာ သင်တန်းများဖွင့်လှစ်ခြင်း၊ ဟောပြောပွဲများကျင်းပခြင်း၊ စွမ်းရည်ပြိုင်ပွဲများပြုလုပ်ခြင်း၊
-လေ့လာရေး အစီအစဉ်များပြုလုပ်ခြင်း၊
-(ဆ) ကွန်ပျူတာပညာဆိုင်ရာ စာမေးပွဲများ ကျင်းပခြင်း၊ အောင်လက်မှတ်များ၊ တံဆိပ်များပေးအပ်ခြင်း၊
-(ဇ) ကွန်ပျူတာပညာ ဖွံ့ဖြိုးရေးနှင့်စပ်လျဉ်း၍ အခါအားလျော်စွာ ကောင်စီသို့ အ�ကံပြုတင်ပြခြင်း၊
-(ဈ) ကွန်ပျူတာအမာထည်နှင့် ကွန်ပျူတာအပျော့ထည်များ၊ အရည်အသွေးမြင့်မားလာစေရေးအတွက် ထုတ်လုပ်သူ များအား ပံ့ပိုး ကူညီခြင်း၊
-(ည) ကွန်ပျူတာအမာထည်နှင့် ကွန်ပျူတာအပျော့ထည်များကို ထုတ်လုပ်၍ ပြည်တွင်း၊ပြည်ပ၌ ရောင်းချနိုင်ရေး အတွက် ပံ့ပိုး ကူညီခြင်း၊
-(ဋ) ကောင်စီ၏ လမ်းညွှန်ချက်နှင့်အညီ သတင်းဆိုင်ရာ နည်းပညာ စီမံချက် ချမှတ်ခြင်း၊
-(ဌ) အပြည်ပြည်ဆိုင်ရာ ကွန်ပျူတာအဖွဲ့အစည်းများနှင့် ဆက်သွယ်ဆောင်ရွက်ခြင်း၊
-(ဍ) ကွန်ပျူတာပညာဆိုင်ရာ ပြည်တွင်း၊ပြည်ပဆွေးနွေးပွဲများ၊အစည်းအဝေးများ၊ အလုပ်ရုံဆွေးနွေးပွဲများ၊ နှီးနှေ� ဖလှယ်ပွဲများ၊ စာတမ်းဖတ်ပွဲများကျင်းပရေး၊တက်ရောက်ရေးတို့နှင့် စပ်လျဉ်း၍ လိုအပ်သလို စီမံဆောင်ရွက်ခြင်း၊
-(ဎ) မြန်မာဘာသာဖြင့် ကွန်ပျူတာကို အသုံးချနိုင်မည့်စနစ်တစ်ခုဖြစ်မြောက်ရေးကို ရည်မှန်းဆောင်ရွက်ခြင်း၊
-(ဏ) အစိုးရဌာန၊ အဖွဲ့အစည်းများက ကွန်ပျူတာနှင့် စပ်လျဉ်း၍ အ�ကံဉာဏ်များ တောင်းခံလာပါက အ�ကံဉာဏ် ပေးခြင်း၊
-(တ) ကွန်ပျူတာဆိုင်ရာ စာအုပ်၊စာတမ်း၊စာစောင်၊ဂျာနယ်များပြုစုခြင်း၊ပုံနှိပ်ထုတ်ဝေခြင်း၊ ဖြန့်ချိရောင်းချခြင်း၊
-Page 7 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ
-(ထ) စာကြည့်တိုက် ဖွင့်လှစ်ထားရှိပြီး ကွန်ပျူတာဆိုင်ရာ စာပေများကို ပြည်တွင်း၊ပြည်ပမှ ဝယ်ယူစုဆောင်းခြင်း၊
-(ဒ) လူငယ်လူရွယ်များ၊ အထူးသဖြင့် ကျောင်းသူ ကျောင်းသားများ အခြေခံကွန်ပျူတာ ပညာရရှိရေးနှင့် ထူးချွန်သော ကွန်ပျူတာ ပညာရှင်များ ပေါထွန်းရေးအတွက် ဆောင်ရွက်ခြင်း၊
-(ဓ) ထူးချွန်သော ကွန်ပျူတာပညာရှင်များ၊တီထွင်သူများအား ဆုငွေချီးမြှင့်ခြင်း၊
-(န) ထူးချွန်သောကွန်ပျူတာပညာရှင်များ၊ တီထွင်သူများအား နိုင်ငံတော်ကဂုဏ်ထူးဆောင်ဘွဲ့များ၊ တံဆိပ်များ ချီးမြှင့် အပ်နှင်းနိုင်ရန် ကောင်စီသို့ ထောက်ခံတင်ပြခြင်း၊
-(ပ) ကွန်ပျူတာပညာရှင်များ၊ တီထွင်သူများ၏ အကျိုးခံစားခွင့်များကို အကာအကွယ်ပေးရေးနှင့် စပ်လျဉ်း၍ ကောင်စီ သို့ အ�ကံပြု တင်ပြခြင်း၊
-(ဖ) လိုအပ်သောကော်မတီများ၊ အဖွဲ့များ ဖွဲ့စည်း၍ ယင်းကော်မတီများ၊ အဖွဲ့များ၏ လုပ်ငန်းတာဝန်များကို သတ်မှတ်ခြင်း၊
-(ဗ) ကောင်စီက သတ်မှတ်ပေးသော ကွန်ပျူတာပညာနှင့် စပ်လျဉ်းသည့် လုပ်ငန်းများကို ဆောင်ရွက်ခြင်း။
+# Section 24
+The duties and, powers of the federation are as follows:-
+(a) carrying out for the development of computer science in the State to keep abreast with the times.
+(b) conducting research: in computer science, giving assistance to the persons conducting research;
+(c) promoting extensive utilization of computer science in the respective fields of work;
+(d) prescribing the syllabi and curricula for computer training schools;
+(e) inspecting teaching in computer training schools as may be necessary so as to determine whether it is up to the standard or not;
+(f) running computer science courses, holding lectures, competitions and organizing study tours;
+(g) holding examinations in computer science, conferring certificates and medals;
+(h) submitting advice to the Council from time to time on the development of computer science;
+(i) giving assistance to manufacturers so as to enhance the quality of computer hardware and computer software;
+(j) giving assistance for production of computer hardware and computer software and for sale inside and outside the country;
+(k) laying down projects on information technology in accordance with the guidance of the Council;
+(l) communicating with international computer organizations;
+(m) making arrangements for holding and dispatching delegates to local and foreign conferences, meeting, workshops, seminars, paper-reading sessions as may be necessary;
+(n) fulfilling a target to devise a system that can use Myanmar language in the computer;
+The Computer Science Development Law
+(o) tendering advice to government departments and organizations which seek advice with respect to computer;
+(p) compiling, publishing and distribution books, papers, periodicals and journals on computer;
+(q) setting up a library to collect books on computer from inside and outside the country;
+(r) carrying out for the youth especially students, to acquire basic computer knowledge and to cause emergence of outstanding computer scientists;
+(s) awarding monetary prize to outstanding computer scientists and inventors;
+(t) recommending to the Council to confer honorary titles and awards on outstanding computer scientists and inventors by the State;
+(u) submitting advice to the Council in order to protect the benefits of computer scientists and inventors;
+(v) forming necessary committees and bodies, and determining the functions and duties those of;
+(w) carrying out tasks with respect to computer science, assigned by the Council.

@@ -1,2 +1,2 @@
-# အခန်း(၉)
-ကြိုတင်ခွင့်ပြုချက်နှင့် လိုင်စင်
+# Chapter IX
+Prior Sanction and Licence

@@ -1,9 +1,9 @@
-# ပုဒ်မ ၁၅
-ပုဒ်မ ၁၄ အရ ရေးဆွဲသည့် အသင်းဖွဲ့စည်းပုံစည်းမျဉ်းတွင် အောက်ပါတို့နှင့် စပ်လျဉ်းသည့် သတ်မှတ်ချက် များပါဝင်စေရမည်-Page 5 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ
-(က) အသင်းဖွဲ့စည်းခြင်းရည်ရွယ်ချက်၊
-(ခ) အခြေခံအသင်း သို့မဟုတ် အသင်းသားများဖြင့်ဖွဲ့စည်းသည့်အသင်းဖြစ်လျှင် အသင်းသားများ၏ အရည်အချင်း သတ်မှတ်ချက်၊
-(ဂ) အမှုဆောင်အဖွဲ့ဖွဲ့စည်းခြင်းနှင့် လုပ်ငန်းတာဝန်သတ်မှတ်ချက်၊
-(ဃ) တစ်ဆင့်မြင့်အသင်းသို့ ကိုယ်စားလှယ်ရွေးချယ်စေလွှတ်ခြင်း၊
-(င) ရန်ပုံငွေထားရှိခြင်းနှင့် သုံးစွဲခြင်း၊
-(စ) အစည်းအဝေးများကျင်းပခြင်း၊
-(ဆ) သက်ဆိုင်ရာ အသင်းအမျိုးအစားအလိုက် လိုအပ်သည့်အခြားသတ်မှတ်ချက်များ။
+# Section 15
+The constitution of the association drawn up under section 14, shall contain stipulations in respect of the following:-
+(a) objective of forming the association;
+(b) if the association is formed at the basic level or with members of that level stipulation as to the qualification of its members;
+(c) forming the executive committee and stipulations as to its functions and duties;
+(d) choosing and sending representative to the one level higher association;
+(e) maintaining a fund and utilization;
+(f) holding meetings;
+(g) other necessary stipulations in accordance with the type of association concerned.

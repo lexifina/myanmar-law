@@ -1,2 +1,2 @@
-# အခန်း(၈)
-ဘဏ္ဍာရေး
+# Chapter VIII
+Finance

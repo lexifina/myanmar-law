@@ -1,5 +1,5 @@
-# ပုဒ်မ ၁၁
-(က) မြို့နယ်ကွန်ပျူတာပညာရှင်အသင်းကို မြို့နယ်အတွင်းရှိကွန်ပျူတာပညာရှင် အနည်းဆုံး (၇)ဦးဖြင့် ဖွဲ့စည်းနိုင်သည်၊
-(ခ) ခရိုင်ကွန်ပျူတာပညာရှင်အသင်းကို မြို့နယ်ကွန်ပျူတာပညာရှင်အသင်းများက သတ်မှတ်ချက်များနှင့် အညီရွေးချယ် စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်လည်းကောင်း၊ မြို့နယ်ကွန်ပျူတာပညာရှင်အသင်းများ ဖွဲ့စည်းနိုင်ခြင်း မရှိသေးလျှင် ခရိုင်အတွင်းရှိ ကွန်ပျူတာပညာရှင် အနည်းဆုံး (၇) ဦးဖြင့်လည်းကောင်း ဖွဲ့စည်းနိုင် သည်၊
-(ဂ) ပြည်နယ်၊ တိုင်း ကွန်ပျူတာပညာရှင်အသင်းကို ခရိုင်ကွန်ပျူတာပညာရှင်အသင်းများက သတ်မှတ်ချက် များနှင့်အညီ ရွေးချယ်စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်လည်းကောင်း၊ ခရိုင်ကွန်ပျူတာပညာရှင်အသင်းများ ဖွဲ့စည်းနိုင်ခြင်း မရှိသေးလျှင် ပြည်နယ်၊ တိုင်းအတွင်းရှိ ကွန်ပျူတာပညာရှင် အနည်းဆုံး (၇) ဦးဖြင့်လည်းကောင်း ဖွဲ့စည်းနိုင်သည်၊
-(ဃ) မြန်မာနိုင်ငံ ကွန်ပျူတာရှင်အသင်းကို ပြည်နယ်၊ တိုင်းကွန်ပျူတာပညာရှင်အသင်းများက သတ်မှတ်ချက်များ နှင့်အညီ ရွေးချယ် စေလွှတ်သော ကိုယ်စားလှယ်များဖြင့်ဖွဲ့စည်းနိုင်သည်။
+# Section 11
+(a) Township Computer Scientists' Association may be formed with at least seven members of the township;
+(b) The District Computer Scientists' Association may be formed with representatives chosen by the Township Computer Scientists' Association in accordance with the stipulations. In case the Township Computer Scientists' Association has not been formed as yet it may be formed, with at least .seven members of the District;
+(c) The State/ Divisional Computer Scientists' Association may be formed with representatives chosen by the District Computer Scientists Association in accordance with the stipulations. In case the District Computer Scientists' Association has not been formed as yet, it may be formed with at least seven members of the State/ Division;
+(d) The Myanmar Computer Association may be formed with representatives chosen by the State/

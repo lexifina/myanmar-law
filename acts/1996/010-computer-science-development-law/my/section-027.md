@@ -1,2 +1,2 @@
-# ပုဒ်မ ၂၇
-ပုဒ်မ ၂၆ ပုဒ်မခွဲ(က) အရ သတ်မှတ်သည့်ကွန်ပျူတာအမျိုးအစားကို ပြည်ပမှတင်သွင်းလိုသူ၊လက်ဝယ်ထားရှိလိုသူ သို့မဟုတ် အသုံးပြုလိုသူသည် ကြိုတင်ခွင့်ပြုချက်ရရှိရန် သတ်မှတ်ချက်များနှင့်အညီ ဆက်သွယ်ရေး၊ စာတိုက်နှင့် ကြေးနန်းဝန်ကြီးဌာနသို့ လျှောက်ထားရမည်။
+# Section 27
+A person desirous of importing, keeping in possession or utilizing the type of computer prescribed in sub-section (a) of section 26 shall apply to the Ministry of Communications, Posts and Telegraphs in accordance with the stipulations to obtain prior sanction.

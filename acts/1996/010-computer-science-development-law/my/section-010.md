@@ -1,7 +1,7 @@
-# ပုဒ်မ ၁၀
-ကွန်ပျူတာပညာရှင်အသင်း အဆင့်ဆင့်ကို အောက်ပါအတိုင်းဖွဲ့စည်းနိုင်သည်-
-(က) မြို့နယ် ကွန်ပျူတာပညာရှင်အသင်း၊
-(ခ) ခရိုင် ကွန်ပျူတာပညာရှင်အသင်း၊
-(ဂ) ပြည်နယ်၊ တိုင်း ကွန်ပျူတာပညာရှင်အသင်း၊
-(ဃ) မြန်မာနိုင်ငံကွန်ပျူတာပညာရှင်အသင်း။
-Page 4 of 11 ကွန်ပျူတာပညာဖွံ့ဖြိုးရေးဥပဒေ
+# Section 10 State/ Divisional 'Computer Enthusiasts' Associations
+The different levels of Computer Scientists' Associations may be formed as follows:-
+(a) Township Computer Scientists' Association:
+The Computer Science Development Law
+(b) District Computer Scientists' Association;
+(c) State/Divisional Computer Scientists' Association;
+(d) Myanmar Computer Scientists' Association;

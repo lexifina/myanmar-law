@@ -1,2 +1,2 @@
-# အခန်း(၂)
-ရည်ရွယ်ချက်များ
+# Chapter II
+Objectives

@@ -1,3 +1,2 @@
-# ပုဒ်မ ၂၃
-အသင်းချုပ်သည် ကိုယ်ပိုင်အမည်၊ ကိုယ်ပိုင်တံဆိပ်ဖြင့် ဆောင်ရွက်ခွင့်၊ စဉ်ဆက်မပြတ်ဆောင်ရွက်ပိုင်ခွင့်၊
-တရားစွဲဆိုနိုင်ခွင့်နှင့် တရားစွဲဆို ခံနိုင်ခွင့်ရှိသည်။
+# Section 23 The federation is a non-governmental organization without profit-making motive
+The federation has the right to use its own name and seal with perpetual succession and the right to sue and to be sued.
