@@ -1,0 +1,2 @@
+# Section 37
+If an exhibit relating to any legal proceeding instituted under this Law is not easily produceable before the Court, such exhibit need not be produced before the Co~rt. However, a report or other relevant documentary evidence as to the manner of custody of the same may be submitted. Such submission shall he deemed as if it were a submission of the exhibit before the Court and the relevant
