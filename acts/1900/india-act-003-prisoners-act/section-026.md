@@ -1,0 +1,2 @@
+# Section 26 Recommitment
+When a warrant has been issued under section 25, sub-section (2), the licensee shall be recommitted accordingly, and shall thereupon be liable to be kept in penal servitude for such further term as, with the time during which he may have been imprisoned under the original sentence and the time during which he may have been at large under an unrevoked license, is equal to the term mentioned in the original sentence.
