@@ -1,0 +1,3 @@
+# Section 2
+Notwithstanding anything contained in the Reserve Bank of India Act, 1934, notes of the denominational value of one rupee issued by the Government of India shall be current in British Burma in the same manner and to the same extent and as fully as the silver coin which is “India rupee coin” as defined in paragraph 2 of the India and Burma (Burma Monetary Arrangements) Order, 1937, shall be legal tender in British Burma for the payment of any amount, and shall be deemed to be included in the expression “rupee coin” for all the purposes of the Reserve Bank of India Act, 1934:
+Provided that the Government of India one rupee note shall be deemed not to be a currency note for any of the purposes of the Reserve Bank of
