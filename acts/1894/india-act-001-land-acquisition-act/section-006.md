@@ -1,0 +1,5 @@
+# Section 6 Declaration that land is required for a public purpose
+(1) Subject to the provisions of Part VII of this Act, when the President of the Union is satisfied, after considering the report, if any, made under section 5A, sub-section (2), that any particular land is needed for a public purpose, or for a company, a declaration shall be made to that effect:
+Provided that no such declaration shall be made unless the compensation to be awarded for such property is to be paid by a company, or wholly or partly out of public revenues or some fund controlled or managed by a local authority.
+(2) The declaration shall be published in the Gazette, and shall state the district or other territorial division in which the land is situate, the purpose for which it is needed, its approximate area, and, where a plan shall have been made of the land , the place where such plan may be inspected.
+(3) The said declaration shall be conclusive evidence that the land is needed for a public purpose or for a company, as the case may be; and , after making such declaration, the President of the Union may acquire the land in manner hereinafter appearing.
