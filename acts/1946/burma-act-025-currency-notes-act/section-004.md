@@ -1,0 +1,4 @@
+# Section 4 Prohibition of bills payable to bearer on demand
+(1) No person in Burma other than the Governor shall draw, accept, make or issue any bill of exchange, hundi, promissory note or engagement for the payment of money payable to bearer on demand, or borrow, owe or take up any sum or sums of money on the bills, hundis, or notes payable to bearer on demand of any such person:
+Provided that cheques or drafts, including hundis, payable to bearer on otherwise may be drawn on a person’s account with a banker, shroff , or agent.
+(2) Any person contravening the provisions of sub-section (1) shall be punishable with fine which may extend to the amount of the bill, hundi, note or engagement in respect of which the offence is committed; but no prosecution under this sub-section shall be instituted save with the sanction of the Governor.

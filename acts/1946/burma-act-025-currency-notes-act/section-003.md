@@ -1,0 +1,4 @@
+# Section 3 Management of and liability for the currency
+(1) Subject to the provisions of paragraphs 10 and 14 of Part II of the India and Burma (Burma Monetary Arrangements) Order, 1937, the Governor shall manage the currency of British Burma and shall have the sole right to issue currency notes and bank notes in British Burma, and may, in THE CURRENCY NOTES ACT, 1946.
+exercise of this right, issue India notes overprinted with the inscription “MILITARY ADMINISTRATION OF BURMA LEGAL TENDER IN BURMA ONLY.”
+(2) Notwithstanding anything to the contrary contained in any other law, all Burma notes issued by the Governor under sub-section (1) or issued by or under the authority of the British Military Administration of Burma shall be the liability of the Governor and neither the Bank nor the Government of India shall be liable to pay the value of any such Burma notes except in the capacity of agents of the Governor.
