@@ -1,0 +1,2 @@
+# Section 2 This Act shall come into force on the first day of August, 1947
+The Notifications of the Commerce and Supply Department issued in exercise of the powers conferred by Rule 84 of the Defence of Burma Rules, being No. 13, dated 16th March 1946, and No. 15, dated 14th February 1947, as amended and in force on 31st July 1947, shall be deemed to be validly made and continued in force as prohibitions or restrictions under section 19 of the Sea Customs Act.
