@@ -1,0 +1,2 @@
+# Section 11
+If a person who has obtained a licence violates or is considered to have violated any order, directive or condition issued under this Law in respect of the manufacture, import, export, storage, distribution and sale of pharmaceutical raw material or registered drug, the Board of Authority or the organization which has been delegated for such purpose may revoke temporarily or cancel the licence subject to a time limit.
