@@ -1,0 +1,20 @@
+# Section 2 This Law shall be called the Freshwater Fisheries Law
+The following expressions contained in this Law shall have the meanings given hereunder:-
+(a) Minister means the Minister for the Ministry of Livestock Breeding and Fisheries;
+(b) Department means the Department of Fisheries;
+(c) Director General means the Director General of the Department of Fisheries;
+(d) Officer-in-charge of the Department means the State Divisional, Township Zone or Township Officer-in-charge of the Department of Fisheries;
+(e) Freshwater Fisheries Waters means waters, pond, course, river, stream and lake which is of a permanent or temporary nature and in which fish live and thrive and which is situated within the inland boundary along the sea coast of Myanmar. This expression also includes a lessable fishery, reserved fishery, fisheries waters in which rights of fishery are permitted under a licence, reservoirs, waters in an area belonging to any Government department, inland tidal places, waters on an island, crocodile nets and turtle banks in which crocodile and turtle lay their eggs and brackish waters.
+Furthermore, waters on the inland-side of the straight line drawn from one extreme end of one bank to the extreme end of the other bank of the river mouths and creek mouths contiguous to the sea are freshwater fisheries waters;
+(f) Fish means all aquatic organisms living the whole or a part of their life cycles in the water, their spawns, larvae, frys and seeds. This expression also includes aquatic plants, their seedlings and seeds;
+(g) Fishery means carrying out operations relating to fish for the purpose of systematic management, production on a commercial scale, conservation and for development. This expression also includes Freshwater Fisheries Law operations such as fishing, collecting, aquaculturing, exploring, research, stocking, propagating, processing, transporting, storing and marketing;
+(h) Fishing means catching, collecting, attracting, pursuing, stupefying and killing of fish. This expression also includes works in support of and preparatory to fishing operations;
+(i) Fishing Implement means things and equipment used in fishing;
+(j) Fishing Vessel means any vessel engaged in fishing. This expression also includes vessels carrying out fishing operation and crafts in support of the fishing vessel;
+(k) Leasable Fishery means fisheries waters in which fishing rights are granted under a lease by the Department, subject to stipulations relating to the area, specie, fishing implement, period and fishing method etcetera;
+(l) Reserved Fishery means fisheries waters in which fishing operations are prohibited from time to time or in which fishing rights are granted subject to stipulations by the Department, in order to provent the extinction of fish and to propagate the same;
+(m) Fisheries Waters in which Fishing Rights are granted under a Licence means fisheries waters in which fishing rights are permitted by issue of fishing implement licence or by floating tenders after specifying the fishing ground or in any other manner in other freshwater fisheries waters, with the exception of places specified by the Department as a leasable fishery or a reserved fishery;
+(n) Lease means a lease issued by the Department for operating a fishery in any leasable fishery;
+(o) Licence means a licence issued by the Department for operating a fishery in any freshwater fisheries waters with the exception of a leasable fishery;
+(p) Refund means fees and duties which should be refunded in respect of the remaining portion of the fishery season, out of the fees and duties paid by the lessor or the tender licensee, if permission to operate a fishery is suspended or revoked in the interest of the State or if the production of fish has suffered reverses due to natural disaster or to any other valid cause, but not for violation of the term of the lease or tender licence;
+(q) Person who has obtained Permission to Operate a Fishery means a person who has obtained a lease, tender licence or fishing implement licence issued by the Department.

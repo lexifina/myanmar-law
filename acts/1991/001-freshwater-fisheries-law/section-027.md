@@ -1,0 +1,2 @@
+# Section 27
+If the Director General, State, Divisional or Township Zone Officer-in-charge finds on investigation that the application made under section 25 is true and correct, he shall pass orders for the amount of refund to be made to the person who has obtained a lease or a person who has been granted a tender licence, entitled thereto, in accordance with the power conferred by the Minister under section 21 sub- section (b).
