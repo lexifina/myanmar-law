@@ -1,0 +1,4 @@
+# Section 76 Manager to furnish inventory and annual accounts
+(1) Every person appointed by the District Court or by the Collector to be manager of the estate of a lunatic shall, within six months from the date of his appointment, deliver in Court or to the Collector, as the case may be, an inventory of the immoveable property belonging to the lunatic and of all such money, or other moveable property, as he may receive on account of the estate, together with a statement of all debts due by or to the same.
+(2) Every such manager shall also furnish to the Court or to the Collector annually, within three months of the close of the year of the era current in the district, an account of the property in his charge, exhibiting the sums received and disbursed on account of the estate and the balance remaining in his hands.
+Proceedings if accuracy of inventory or accounts is impugned

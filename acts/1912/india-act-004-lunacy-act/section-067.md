@@ -1,0 +1,3 @@
+# Section 67 THE LUNACY ACT
+(1) The Court may make orders for the custody of lunatics so found by inquisition and the management of their estates.
+(2) When upon the inquisition it is specially found that the person to whom the inquisition relates is of unsound mind so as to be incapable of managing his affairs, but that he is capable of managing himself and is not dangerous to himself or to others, the Court may make such orders as it thinks fit for the management of the estate of the lunatic, including proper provisions for the maintenance of the lunatic and of such members of his family as are dependent on him for maintenance, but it shall not be necessary to make any order as to the custody of the person of the lunatic.

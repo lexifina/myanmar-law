@@ -1,0 +1,3 @@
+# Section 89 Order of Court and enforcement thereof
+(1) The Court shall inquire into the matter in a summary way, and on being satisfied that such lunatic has an estate applicable to his maintenance, or that any person is legally bound to maintain and has the means of maintaining such lunatic, may make an order for the recovery of the cost of maintenance of such lunatic, together with the costs of the application out of such estate or from such person.
+(2) Such order shall be enforced in the same manner, and shall be of the same force and effect and subject to the same appeal, as a decree made by the said Court in a suit in respect of the property or person therein mentioned.

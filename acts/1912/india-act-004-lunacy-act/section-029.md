@@ -1,0 +1,3 @@
+# Section 29 Monthly inspection by visitors
+Two or more of the visitors, one of whom shall be a medical officer, shall, once at least in every month, together inspect every part of the asylum of which they are visitors, and see and examine, as far as circumstances will permit, every lunatic and boarder therein, and the order and THE LUNACY ACT.
+certificate for the admission of every lunatic admitted since the last visitation of the visitors, and shall enter in a book to be kept for that purpose any remarks which they may deem proper in regard to the management and condition of the asylum and the inmates thereof.

@@ -1,0 +1,2 @@
+# Section 62 Power of District Court to Institute inquisition as to persons alleged to be lunatic
+Whenever any person is possessed of property and is alleged to be a lunatic, the District Court within whose jurisdiction such person is residing may, upon application, by order direct an inquisition for the purpose of ascertaining whether such person is of unsound mind and incapable of managing himself and his affairs.

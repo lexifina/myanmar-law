@@ -1,0 +1,2 @@
+# Section 79 THE LUNACY ACT
+Any relative of a lunatic may, with the leave of the District Court, sue for an account from any manager appointed under this Chapter, or from any such person after is removal from office or trust, or from his legal representative in case of his death, in respect of any estate then or formerly under his care or management or of any sums of money or other property received by him on account of such estate.
