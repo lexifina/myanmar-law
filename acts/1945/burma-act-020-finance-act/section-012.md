@@ -1,0 +1,3 @@
+# Section 12
+Time when and within which proceedings for assessment or refund may be taken.- (1) Notwithstanding anything contained in the Burma Income-tax Act, no proceeding for assessment or refund in respect of the accounting year shall be commenced before the first day of April, 1946, in cases where income chargeable under the head “Salaries” forms part of the total income of the assessee for the previous year.
+(2) In respect of any assessment or refund to be made for the accounting year, the Burma Income-tax Act shall be construed as if in sections 34, 35 and 50 thereof for the words “one year” the words “two years” were substituted.
