@@ -1,0 +1,2 @@
+# Section 8 Amendment of sections 222 and 223
+Sections two hundred and twenty-two and two hundred and twenty three of the said Code shall be construed as if, after the word offence, the following words were inserted (that is to say), “or lawfully committed to custody;” and section two hundred and twenty-two of the said Code shall be construed as if the following words were added thereto (that is to say), “or if the person was lawfully committed to custody.”

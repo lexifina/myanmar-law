@@ -1,0 +1,5 @@
+# Section 5
+After section one hundred and twenty-four of the said Code, the following section shall be inserted:-
+Exciting disaffection.
+“124A. Whoever by words, either spoken or intended to be read, or by signs, or by visible representation, or otherwise, excites, or attempts to excite feelings of disaffection to the Government established by law in British India, shall be punished with transportation for life or for any term, to which fine may be added, or with imprisonment for a term which may extend to three years, to which fine may be added, or with fine.
+“Explanation.- Such a disapprobation of the measures of the Government as is compatible with a disposition to render obedience to the lawful authority of the Government, and to support the lawful authority of the Government against unlawful attempts to subvert or resist that authority, is not disaffection. Therefore, the making of comments on the measures of the Government, with the intention of exciting only this species of disapprobation, is not an offence within this clause.”
