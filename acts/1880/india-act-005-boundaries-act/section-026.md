@@ -1,0 +1,2 @@
+# Section 26 Power to re-erect and repair boundary-marks
+Whenever a Magistrate of the first or second class becomes aware that any mark erected under this Act within the local limits of his jurisdiction has been injured, destroyed or removed, or requires repairs, such Magistrate may cause such mark to be re-erected, restored or repaired, and may recover any expenses incurred in respect of such re-erection, restoration or repair from the owner or occupier who is bound under section 25 to preserve such mark.

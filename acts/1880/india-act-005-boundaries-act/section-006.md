@@ -1,0 +1,2 @@
+# Section 6 Power to issue special notice to procure attendance
+The Demarcation-officer may also cause a special notice to be served on any of the persons mentioned in section 5 requiring such person to attend, personally or by agent, before him on or before a specified date, at such places and for such of the purposes aforesaid as may be stated in such notice; and every person upon whom such special notice may be served shall be legally bound to attend as required by the notice, and so far as he may be able, to do any of the things mentioned therein.

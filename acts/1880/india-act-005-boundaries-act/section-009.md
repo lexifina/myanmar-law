@@ -1,0 +1,3 @@
+# Section 9 Power to summon person to give information or produce document
+The Demarcation-officer may issue a special notice calling upon any person who he has reason to believe can give any information respecting the boundaries of the land, or in whose possession or power any document relating to such boundaries is alleged to be, to attend before him and give such information or produce such document, on a date and at a place to be mentioned in the notice.
+Every person on whom any such notice is served shall be legally bound to attend and to give such information or to produce such document as required by the notice.
