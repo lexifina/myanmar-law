@@ -1,0 +1,19 @@
+# Section 2 This Law shall be called the Traditional Drug Law
+The following expressions contained in this Law shall have the meanings given hereunder:-
+(a) Traditional Drug means a local concoction for use either directly of indirectly, whether internally or externally, in the diagnosis, prevention and treatment of diseases, promotion of health or for any beneficial effect in human beings and animals. This expression also includes a substance determined as a traditional drug by the Ministry of Health by notification from time to time;
+(b) Traditional Medicine means medicine for the physical well-being and longevity of people in accordance with anyone of the four nayas of traditional medicine, namely Desana naya, Bethitsa naya, Netkhata vedanaya and Vissadara naya;
+(c) Board of Authority means the Myanmar Food and Drug Board of Authority constituted under the National Drug Law and incorporated under the provision of section 4 of this Law;
+(d) Essential Traditional Drug means a traditional drug which is determined by the Board of Authority and which is essential for the health care of the majority of the people;
+(e) Traditional Drug Differing from Standards means traditional drug which is concocted not in conformity with the formula mentioned at the time of its registration;
+(f) Deteriorated Traditional Drug means a traditional drug, the expiration date of which has been reached or passed or a traditional drug which has so denatured in any manner that it has become a traditional drug differing from standards;
+(g) Expiration Date means the date mentioned on the label of a traditional drug by the producer of the traditional drug with the approval of the Board of Authority to indicate that such a drug no longer possesses the claimed efficacy, potency, safety and quality;
+(h) Label means the indication in any manner, displayed on the material in which the traditional drug is contained or with which the traditional drug is packed;
+(i) Traditional Pharmaceutical Raw Material means the substance to be used mainly in the manufacture of a traditional drug and which is determined by the Board of Authority;
+(j) Traditional Drug Registration means the registration of the traditional drug which is to be manufactured, with the Board of Authority;
+(k) Licence means a permit granted for the manufacture of the traditional drug;
+(l) Traditional Drug Manufacture means the operations to be carried out in the manufacture of a traditional drug. This expression also includes the performance of all or any one of the operations carried out in processes. It does not, however, include compounding of drugs according to traditional medical practitioner’s prescription for use in his treatment of patients at a hospital, dispensary or pharmacy for indigenous medicinal ingredients or to the prescription of any drug or homely remedy of any person for his own personal use;
+(m) Homely Remedy means a traditional concoction from readily available materials, ingredients, or folk medicine;
+(n) Quality Assurance means the warranty of the manufacturer of the traditional drug that it is effective, genuine and safe in the treatment of one or more diseases it claims to cure;
+(o) Advertising means carrying out measures in any manner to inform the public in order to promote distribution and sale of the traditional drugs;
+(p) Primary Laboratory means a laboratory prescribed by the Board of Authority by notification to analyse samples of the traditional drug;
+(q) Appellate Laboratory means a laboratory specified by the Board of Authority in order that a final and conclusive decision may be made in respect of analysis of the traditional drug after re-analysis of samples, when a problem arises in respect of the analysis report of drugs from primary laboratories or when either party is dissatisfied and files an appeal.
