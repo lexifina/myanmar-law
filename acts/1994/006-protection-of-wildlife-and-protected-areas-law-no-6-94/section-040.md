@@ -1,0 +1,3 @@
+# Section 40
+Wildlife sanc.tuaries which have been declared under the Wi\dlife_Protection Act, 1936 sltall be deemed to be wildlife sanctuaries determined. as a protected area under tlus Law.
+4 1 If an exhibit relating to any legal proceeding instituted under thir. Law is not easily produce before tl1e · Court, such exhibit need not be produced before the Court. However, a report or other relevant documentary evidence as to the manner of custody of the same may be submitted. Such submission shall be deemed as if it were a submission of the exhibit before the Court and the relevant Court may dispose of the same in accordance with law.
