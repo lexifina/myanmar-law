@@ -1,0 +1,2 @@
+# Section 5 Grantee to keep tramways and adjoining part of street in repair
+The Grantee shall, at his own expense, at all times maintain and keep in good condition and repair, in such manner as the Committee from time to time direct, all tramways constructed by him under this Act, and so much of any street as lies between the rails of any such tramway; and, in the case of double lines or turnouts or sidings, the portion of the road between the tramways, and in every case so much of the road as extends eighteen inches beyond the rails of and on each side of any such tramway.
