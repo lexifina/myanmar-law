@@ -1,0 +1,2 @@
+# Section 31
+Whoever imports or keeps in possession or utilizes any type of computer prescribed under sub-section (a) of Section 26, without the prior sanction of the Ministry of Communications, Posts and Telegraphs shall, The Computer Science Development Law on conviction be punished with imprisonment for a term which may extend from a minimum of 7 years to a miximum of 15 years and may also be liable to a line.
