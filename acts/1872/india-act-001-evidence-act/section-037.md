@@ -1,0 +1,2 @@
+# Section 37
+When the Court has น) form an opinion as to the existence of any fact of a public nature, any statement of it, made in a recital contained in any Act of [Parliament of the United Kingdom of Great Britain and Ireland]2, pr in any enactment in force at any time in the Union of Burma or India or Pakistan, or in a notification of the Government appearing in the Gazette, or in any printed paper purporting to be the London Gazette or the Government Gazette of any colony or possession of the [British Crown,] 2 is a relevant fact.

@@ -1,0 +1,2 @@
+# Section 86
+The Court may presume that any document purporting to be a presumption, certified copy of any judicial record of atty country not forming part of [His certified Britannic Majesty’s dominions or theUnion of Burma]1 is genuine and accurate, fOTeign” iwti-if the document purports to be certified in any manner which is certified by clal records any representative of [His Britannic Majesty orthe Union of Burma}1 m or f(Jr such country to be the manner commonly in use in that country for the certifi-cation of copies of judicial records,
