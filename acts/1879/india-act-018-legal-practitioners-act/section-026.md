@@ -1,0 +1,2 @@
+# Section 26 Dismissed practitioners to surrender certificates
+When any pleader is supended or dismissed under this Act, he shall forthwith deliver up his certificate to the Court or officer at the head of the office before or in which he was practising at the time he was so suspended or dismissed, or to any Court or officer to which the High Court or the Financial Comissioner (as the case may be) orders him to deliver the same.

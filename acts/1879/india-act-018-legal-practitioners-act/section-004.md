@@ -1,0 +1,2 @@
+# Section 4
+Notwithstanding anything contained in any enactment in force in British Burma or in the Letters Patent of the High Court or in any rule or order made under or in pursuance of any such enactment or Letters Patent, no woman shall, by reason only of her sex, be disqualified from being admitted or enrolled as a legal practitioner or from practising as such; and any such rule or order which is repugnant to the provisions of this Act shall, to the extent of such repugnancy, be void.

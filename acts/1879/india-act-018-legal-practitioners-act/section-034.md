@@ -1,0 +1,2 @@
+# Section 34 On suspended or dismissed pleader practising during suspension or after dismissal
+Any pleader who, under the provisions of this Act, has been suspended or dismissed, and who, during such suspension or after such dismissal, practises as a pleader in any Court or revenue – office, shall be liable, by order of such Court or the officer at the head of such office, to a fine not exceeding five hundred rupees, and in default of payment to imprisonment in the civil jail for a term which may extend to six months.
