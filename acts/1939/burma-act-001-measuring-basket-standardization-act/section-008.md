@@ -1,0 +1,3 @@
+# Section 8 All transactions to be made with reference to tin hman
+(1) No contract, bargain, sale or dealing shall be made or had for any work, goods, wares or merchandise, or other thing which had been or is to be done, sold, delivered, carried or agreed upon, with reference to paddy to be measured by volume, otherwise than by the tin hman or its subdivisions described in section 2.
+(2) Where an authority has been appointed for a local area under section 4A, no tin hman shall be used in such area in connection with any transaction mentioned in sub-section (1) after the expiry of six months from the date of such appointment unless it has been tested and stamped by such authority in accordance with rules made under section 5.
