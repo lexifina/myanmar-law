@@ -1,0 +1,2 @@
+# Section 4 Bar of Suits relating to Pensions
+Except as hereinafter provided, no Civil Court shall entertain any suit relating to any pension or grant of money or land-revenue conferred or made by the Kachin State Government, whatever may have been the consideration for any such pension or grant, and whatever may have been the nature of the payment, claim or right for which such pension or grant may have been substituted.
