@@ -1,0 +1,2 @@
+# Section 2
+Whenever the Governor shall be of opinion that there are good grounds for making a formal and public inquiry into the truth of any imputation of misbehaviour by any person in the service of the Crown not removable from his appointment without the sanction of the Governor, he shall cause the substance of the imputations to be drawn into distinct articles of charge, and shall order a formal and public inquiry to be made into the truth thereof.
