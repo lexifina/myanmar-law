@@ -1,0 +1,2 @@
+# Section 6
+If a person applies a false trade description to goods, he shall, subject to the provisions of this Act, and unless he proves that he acted without intent to defraud, be punished with imprisonment for a term which may extend to three months, or with fine which may extend to two hundred rupees, and in case of a second or subsequent conviction with imprisonment which may extend to one year, or with line, or with both.
