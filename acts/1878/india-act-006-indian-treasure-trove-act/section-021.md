@@ -1,0 +1,2 @@
+# Section 21
+Penalty on owner abetting offense under section 20.- If the owner of the place in which any treasure is found abets, within the meaning of the Indian Penal Code (Act XLV of 1860), any offense under section 20, the share of such treasure or the money in lieu thereof to which he would otherwise be entitled, shall vest in Her Majesty, and he shall, on conviction before a Magistrate, be punished with imprisonment which may extend to six months, or with fine, or with both.
