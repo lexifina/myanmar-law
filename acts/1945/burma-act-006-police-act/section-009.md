@@ -1,0 +1,3 @@
+# Section 9 THE POLICE ACT, 1945
+Every police-officer appointed under this Act shall make and subscribe an oath according to the form set out in Schedule I to this Act, and shall receive on his appointment a certificate in the form set out in Schedule II under the seal of the Inspector-General, or such other officer as the Inspector-General may appoint in this behalf, by virtue of which the person holding such certificate shall be vested with the powers, functions and privileges of a police-officer.
+Such certificate shall cease to have effect whenever the person named in it ceases for any reason to be a police-officer.

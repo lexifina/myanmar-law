@@ -1,0 +1,10 @@
+# Section 26
+(1) If, in any area in regard to which any proclamation published under section 25 is in force, death or grievous hurt or loss of, or damage to, property has been caused by or has ensued from the misconduct of the inhabitants of such area, or any class or section of them, any person, being an inhabitant of such area, who claims to have suffered injury from such misconduct may make, within one month from the date of the injury or such shorter period as may be prescribed, an application for compensation to the District Magistrate of the district within which such area is situated.
+(2) Thereupon the District Magistrate may, with the sanction of the President of the Union, after such enquiry as he may deem necessary, and whether any additional police-force has or has not been quartered in such area under section 25,-
+(a) declare the persons to whom injury has been caused by or has ensued from such misconduct;
+(b) fix the amount of compensation to be paid to such persons and the manner in which it is to be distributed among them ; and
+(c) assess the proportion in which the same shall be paid by the inhabitants of such area (other than the applicant) who shall not have been exempted from liability to pay under sub-section (3):
+Provided that the District Magistrate shall not make any declaration or assessment under this sub-section unless he is of opinion that such injury as aforesaid has arisen from a riot or unlawful assembly within such area, and that the person who suffered the injury was himself free from blame in respect of the occurrences which led to such injury.
+(3) The President of the Union may, by order in writing, exempt any persons or class or section of such inhabitants from liability to pay any portion of such compensation.
+(4) Every declaration or assessment made or order passed by the District Magistrate under sub-section (2) shall be subject to revision by the President of the Union, but save as aforesaid shall be final.
+(5) No civil suit shall be maintainable in respect of any injury for which compensation has been awarded under this section.

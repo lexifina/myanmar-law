@@ -1,0 +1,2 @@
+# Section 44 Obtaining employment or release by false pretences
+Any person who knowingly makes a false statement or uses a false document for the purpose of obtaining for himself or any other person employment or release from employment as a police-officer shall be punishable with imprisonment for a term which may extend to three months, or with fine not exceeding one hundred rupees, or with both.

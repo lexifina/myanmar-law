@@ -1,0 +1,2 @@
+# Section 36 Penalty for possession of property suspected to be stolen
+Whoever has in his possession or conveys in any manner anything which may reasonably be suspected to be stolen property, as defined in section 410 of the Penal Code, may be taken into custody by any police-officer without a warrant, and shall, if he fails to account satisfactorily for his possession of the same, be punishable with imprisonment for a term which may extend to three months, or with fine, or with both.

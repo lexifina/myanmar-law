@@ -1,0 +1,4 @@
+# Section 28 Special police reserve officers
+(1) The District Magistrate may, on the application of the District Superintendent of Police, appoint so many of the inhabitants of the district as the District Superintendent may require to be special police reserve officers, notwithstanding that a breach of the public peace has not taken place or is not reasonably apprehended :
+Provided that no person shall be appointed as a special police reserve officer against his will.
+(2) Every special police reserve officer may be called out by the District Superintendent of the district in which he resides, for training or for the protection of its inhabitants and the security of property therein, and for the general preservation of the public peace therein ; but no such officer shall be employed for any other purpose without his consent and the District Magistrate’s permission in writing.

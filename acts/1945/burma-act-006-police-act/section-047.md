@@ -1,0 +1,3 @@
+# Section 47 Penalty for contravention of section 34
+Any person committing any act prohibited by section 34 shall be punishable with fine not exceeding fifty rupees or with imprisonment not exceeding eight days; and it shall be lawful for any police-officer to take into custody, without a warrant, any person who within his view commits any of the acts specified in the said section :
+Provided that, notwithstanding anything contained in section 65 of the Penal Code, any person sentenced to fine under this section may be imprisoned in default of payment of such fine for any period not exceeding eight days.
