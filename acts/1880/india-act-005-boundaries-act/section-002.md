@@ -1,0 +1,3 @@
+# Section 2 Power to appoint Demarcation and Boundary-officers; functions of such officers
+The President of the Union may from time to time appoint persons, by name or by virtue of their office, to be Demarcation-officers and Boundary-officers and may suspend or remove any person so appointed.
+Every person so appointed shall, subject to the control of the President of the Union and of any superior officer appointed by him in this behalf, exercise and perform, within such local limits as the President of the Union may from time to time direct, the powers conferred, and the duties imposed, by this Act or the rules made hereunder on such officers respectively.

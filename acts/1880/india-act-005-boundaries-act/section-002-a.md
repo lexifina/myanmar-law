@@ -1,0 +1,6 @@
+# Section 2A Orders passed to be based on occupation
+The enquiries made, the boundaries demarcated, and the orders passed by any Demarcation-officer or Boundary-officer appointed under this Act shall be based upon the actual possession of land without reference to the claim of any person to a right to possess such land:
+Provided that, if in the course of an enquiry the Demarcation-officer is unable to satisfy himself which party is in possession, he shall refer the case for the orders of the Boundary-officer before marking out the boundaries of the land. If, on the report of the Demarcation-officer or in the course of an enquiry made by himself, the Boundary-officer is unable to satisfy himself as to which party is in possession, or if it is shown that possession has been obtained by wrongful dispossession of the lawful occupants of the land within a period of three months previous to the commencement of the enquiry, the Boundary-officer-
+(a) in the first case, shall ascertain by summary enquiry who is the person best entitled to the land and shall put such person in possession;
+(b) in the second case, shall put the person so dispossessed in possession; and shall then fix the boundary accordingly.
+THE BOUNDARIES ACT.

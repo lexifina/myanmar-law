@@ -1,0 +1,2 @@
+# Section 15 Power to enforce attendance of witnesses, etc
+For the purposes of any enquiry under this Act, the Boundary-officer shall, in addition to the powers conferred specially by this Act, have all the powers of a Demarcation-officer and also power to summon and enforce the attendance of witnesses and compel the production of documents, so far as may be, by the same means and in the same manner as is provided in the case of a civil Court by the Code of Civil Procedure.

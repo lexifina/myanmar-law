@@ -1,0 +1,3 @@
+# Section 8 THE BOUNDARIES ACT
+If any demand for compensation is made in respect of the clearance of any line in accordance with the requisition under section 7, the Demarcation-officer shall determine and record the value of any trees, jungle, fences or standing crops which may have been cut down or removed, and shall pay or tender to the owners thereof the amount of compensation which, in his opinion, should be allowed therefor.
+Any dispute arising concerning the sufficiency of the amount so paid or tendered shall be determined by the Deputy Commissioner upon application made to him for that purpose by either of the disputing parties.

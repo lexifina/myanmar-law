@@ -1,0 +1,3 @@
+# Section 12 Order of Boundary-officer
+When the said period of one month has expired and the objections (if any) made within it or subsequently admitted by the Boundary-officer have been enquired into by him, and any further enquiry which he may deem necessary has been made by him, the Boundary-officer shall pass such order as he thinks fit, confirming or modifying the boundaries as determined by the Demarcation-officer.
+If any objection seems to him not to be well-founded, the Boundary-officer may direct that all expenses of the enquiry which have arisen form such objection shall be recovered from the person who made the same.

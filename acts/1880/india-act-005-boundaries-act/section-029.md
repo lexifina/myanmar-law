@@ -1,0 +1,3 @@
+# Section 29 THE BOUNDARIES ACT
+If any owner or occupier of any land, or any other person, being ordered in accordance with the provisions herein contained to perform any act, fails to perform such act within a reasonable time, the officer who gave the order may, after giving notice to such owner, occupier or other person of his intention so to do, cause the act to be performed; and the expenses incurred in such performance shall be payable by such owner, occupier or other person.
+Penalty for failure to discharge duty imposed or for refusing or neglecting to comply with order or notice under Act.

@@ -1,0 +1,2 @@
+# Section 13 Objections subsequently made how dealt with
+When any person, within sixty days from the date of the order passed under section 12, makes any objection to the correctness of the demarcation proceedings, the Boundary-officer may, in his discretion, either refuse to enquire into such objection, or may require the person making the same to deposit, within a reasonable time, the estimated cost of any further enquiry which it may be necessary to make in respect thereof.

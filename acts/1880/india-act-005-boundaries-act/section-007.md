@@ -1,0 +1,3 @@
+# Section 7 Clearing of boundary-lines
+The Demarcation-officer may cause a special notice to be served on any owner or occupier of the said land requiring such owner or occupier to clear any boundary or other line which it may be necessary to clear for the purposes of the demarcation of such land, by cutting down and removing any trees, jungle, fences or standing crops, or to provide labour by furnishing flag-holders, or otherwise to assist in the demarcation of such land; and, if it is necessary to employ hired labour for these or other similar objects incidental to the demarcation, the Demarcation-officer may assess and recover from such owner or occupier the cost of such labour.
+Compensation for injury done by clearance.

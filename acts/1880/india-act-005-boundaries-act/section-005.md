@@ -1,0 +1,3 @@
+# Section 5 Publication of general notice
+The Demarcation-officer shall cause to be published a general notice addressed to all persons owning, occupying or otherwise interested in the said land and the land marching therewith, and to all persons employed on or connected with the management of such land, calling upon them to attend either personally or by agent before him, at such places and at such times as may be stated in such notice, for the purpose of pointing out the boundaries and of rendering such aid as may be necessary in setting up or repairing the boundary-marks, and of affording such other assistance and information as may be needed for the purposes of the demarcation.
+The persons to whom such notice is addressed shall not be legally bound to attend.
