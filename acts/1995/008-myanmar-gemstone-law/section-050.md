@@ -1,0 +1,2 @@
+# Section 50
+If an exhibit involved in any offence prosecuted under this Law is not easily produceable before the Court, such exhibit need not be produced before the Court. However, a report or other relevant documentary evidence as to the manner of custody of the same may be submitted. Such submission shall be deemed as if it were a submission of the exhibit before the Court and the relavant Court may dispose of the same in accordance with Law.
