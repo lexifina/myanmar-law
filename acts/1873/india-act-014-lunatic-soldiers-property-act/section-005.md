@@ -1,0 +1,2 @@
+# Section 5 Stay of proceedings by Committee on payment of expenses and debts by representative
+If any person who would, if such Officer or Soldier were dead, be entitled to take out representation to him (otherwise than as a creditor), or his wife (if any), or any near relative, pays in full the expenses and debts aforesaid, the said Committee shall not further interfere in relation to the property.
