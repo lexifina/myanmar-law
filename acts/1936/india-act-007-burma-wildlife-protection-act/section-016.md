@@ -1,0 +1,4 @@
+# Section 16
+(1) When there is person to believe that an offence has been committed in respect of any animal, such animal or any part or product thereof together with all hunting implements as well as all tools, animals, vehicles, vessels or other conveyances used in the commission of such offence, may be seized by any Forest Officer, Game Warden or Police Officer.
+(2) Every officer seizing any article or thing under this section shall place on such article or thing, or the receptacle if any, in which it is contained, a mark indicating that the same has been so seized, and shall, as soon as may be, make a report of such seizure to the Magistrate having jurisdiction to try the offence on account of which the seizure has been made:
+Provided that when the offender is unknown it shall be sufficient if the officer makes, as soon as may be, a report of the circumstances to his official superior.

@@ -1,0 +1,3 @@
+# Section 13 Penalties, Police Powers and Protect and Seizure of Property
+Whoever commits or attempts to commit an offence under this Act shall be punishable with imprisonment for a term which may extend to six months, or with fine which may extend, where the damage resulting form the offence amounts to more than two hundred and fifty rupees, to double the amount of such damage, and in any case, to five hundred rupees or with both:
+Provided that for the offence of illegal possession under sections 6, 7, 8 and 9 no person shall be prosecuted without the prior sanction of the District Magistrate.

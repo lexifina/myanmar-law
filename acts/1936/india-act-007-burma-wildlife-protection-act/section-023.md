@@ -1,0 +1,2 @@
+# Section 23 Magistrate or ordinarily appealable, and the order passed on such appeal shall be final
+When an order for the confiscation of any article, thing or animal has been passed under section 18 or section 20 and the period limited by section 22 for presenting an appeal from such order has elapsed and no such appeal has been presented or when, on such an appeal being presented, the Appellate Court confirms such order in respect of the whole or a portion of such thing or animal, such thing or animal or portion, as the case may be, shall vest in the
