@@ -1,0 +1,4 @@
+# Section 18 Cancelling and suspension of licence
+Any licence may be cancelled or suspended-
+(a) by the officer by whom the same was granted, or by any authority to which he may be subordinate, or by any District Magistrate within the local limits of whose jurisdiction the holder of such licence may be, when, for reasons to be recorded in writing, such officer, authority or Magistrate deems it necessary for the security of the public peace to cancel or suspend such licence; or
+(b) by any Judge or Magistrate before whom the holder of such licence is convicted of an offence against this Act, or against the rules made under this Act; and the President of the Union may, by notification in the Gazette, cancel or suspend all or any licences throughout the whole or any portion of the Union of Burma.

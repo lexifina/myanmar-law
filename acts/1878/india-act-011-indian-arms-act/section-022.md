@@ -1,0 +1,3 @@
+# Section 22 For knowingly purchasing arms, etc., from unlicensed person
+Whoever knowingly purchases any arms, ammunition or military stores from any person not licensed or authorized under the proviso to section 5 to sell the same; or For delivering arms, etc., to person not authorised to possess them.
+delivers any arms, ammunition or military stores into the possession of any person without previously ascertaining that such person is legally authorized to possess the same, shall be punished with imprisonment for a term which may extend to six months, or with fine which may extend to five hundred rupees, or with both.

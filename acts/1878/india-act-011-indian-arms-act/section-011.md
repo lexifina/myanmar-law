@@ -1,0 +1,2 @@
+# Section 11 Power to establish searching stations
+The President of the Union may, at any places along the boundary-line between the Union of Burma and other territory, and at such distance within such line as he deems expedient, establish searching-posts at which all vessels, carts and baggage-animals, and all boxes, bales and packages in transit, may be stopped and searched for arms, ammunition and military stores by any officer empowered by the President of the Union in this behalf by name or in virtue of his office.
