@@ -1,0 +1,2 @@
+# Section 4
+Notwithstanding anything contained in this Act, the repeal of the said Act shall not affect or render invalid any Rules made under the said Act or any Orders made under the said Act or Rules before the commencement of this Act, in so far as they were made under the provisions of the said Act or Rules specified in the Schedules, except that the said Rules shall continue to be in force subject to the modifications set out against them in column 2 of the Second Schedule.
