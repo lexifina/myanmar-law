@@ -1,0 +1,14 @@
+# the first Schedule to that Act.
+7. Duty on motor spirit.- Notwithstanding anything contained in sub-section (1) of section 3 of the Motor Spirit (Duties) Act or in any other law for the time being in force, for the accounting year the duty on motor spirit shall be levied at the rate of fifteen annas per Imperial gallon.
+8. Duty on sugar.- Notwithstanding anything contained in clauses (i) and (ii) of sub-section (2) of section 3 of the Sugar (Excise Duty) Act, for the accounting year, the duty on khandsart sugar shall be levied at the rate of two rupees per cwt, and the duty on all other sugar except palmyra sugar shall be levied at the rate of three rupees per cwt.
+9. Duty on liquor.- Notwithstanding anything contained in sections 24 and 25 of the Burma Excise Act, for the accounting year the excise duty on beer manufactured in a brewery in Burma, on foreign spirit manufactured in a distillery in Burma including rum issued to Officers Commanding for the use of persons serving in the Regular Forces stationed in Burma for which a special rate is prescribed, and on rectified spirit manufactured in a distillery in Burma and issued to manufacturing chemists in Burma for the purpose of manufacturing tinctures and other spirituous medicinal preparations shall be levied at double the rates prescribed in column 2 of the table in Financial Department Notification No. 78, dated the 18th September 1917, as amended to date.
+THE BURMA FINANCE ACT, 1946.
+10. Duty on matches.- Notwithstanding anything contained in section 3 of the Matches (Excise Duty) Act, 1934, and in clause 42 of the Matches
+(Excise Duty) Order, 1934, for the accounting year the excise duty on matches shall be levied at double the rates prescribed in section 4 of the said Act.
+11. Betting Tax.- (1) Notwithstanding anything contained in sub-section (1) of section 4 of the Betting Tax Act or in any other law for the time being in force, for the accounting year the tax on all sums paid as bets into any totalizator at any race meeting shall be levied at the rate of ten per centum of such sum.
+(2) Notwithstanding anything contained in sub-section (2) of section 4 of the Betting Tax Act or any other law for the time being in force, for the accounting year a tax of ten per centum of the amount of the bet shall be levied upon every bet made with a book-maker at any race meeting.
+It is hereby declared that it is expedient in the public interest that the provisions of clauses 7, 8, 9 and 10 of this Act shall have immediate effect under the Provisional Collection of Taxes Act (Act XVI of 1931).
+In the name of His Majesty I assent to this Act.
+H. E. RANCE, Governor of Burma.
+RANGOON, the twenty-sixth day of September 1946.
+[ ATTACH LIST 1 ] 01 SCHEDULE II. Schedule to be inserted in the Burma Post Office Act
