@@ -1,0 +1,4 @@
+# Section 5
+(/) Where any revenue Courts are governed by the provisions of this Code in those matters of procedure upon which any special enactment applicable io them i« sHe>tt. the President of the Union may. by notification in the Gazette, declare that any portions of those provisions which are not expressly made applicable by this Code shall not apply to those Courts, or shall only apply to them with such modifications as the President of the Union may prescribe-
+(2) “ Revenue Court ” in sub-section (/) means a Court having jurisdiction under any local law to entertain suits or other proceedings relating to the rent, revenue or profits of land used for agricultural purposes, but does not include a civil Court having original jurisdiction under this Code to try such suits or proceedings as being suits or proceedings of a civil nature.
+น
