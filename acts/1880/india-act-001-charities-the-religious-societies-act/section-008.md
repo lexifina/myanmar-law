@@ -1,0 +1,2 @@
+# Section 8 Saving of certain provisions of instruments
+Nothing in sections 6 and7 shall be deemed to affect any provision contained in any instrument for the dissolution of such body, or for the payment or distribution of such property.
