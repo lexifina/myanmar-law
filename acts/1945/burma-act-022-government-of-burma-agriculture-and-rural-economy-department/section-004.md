@@ -1,0 +1,2 @@
+# Section 4 PROCEEDINGS OF LAND COMMISSIONER
+Power to enter on land.- On the publication of the notification appointing him, the Commissioner may enter upon any land within the local limits of his jurisdiction, and make all enquiries and do all other things necessary for determining the right to possession and demarcating the boundaries of the said land in accordance with the provisions of this act.
