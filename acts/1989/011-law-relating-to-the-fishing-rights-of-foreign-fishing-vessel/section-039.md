@@ -1,0 +1,3 @@
+# Section 39
+a. The Master is found guilty of one of the offences prescribed in subsection a or subsection b of section 32 he shall be punished with fine, a minimum of kyats 5,000 to a maximum of kyats 10,000. In default of payment of the fine to a term of imprisonment, a minimum of 3 months to a maximum of 6 months.
+b. If the Master is found guilty of the offence prescribed in subsection c of section 32, he shall be punished with fine, a minimum of kyats 10,000 to a maximum of kyats 50,000. In default of payment of the fine to a term of imprisonment, a minimum of 6 months to a maximum of 1 year.
