@@ -1,0 +1,2 @@
+# Section 8
+Every pleader holding a certificate issued under section 7 may apply to be enrolled in any Court or revenue- office mentioned therein; and, subject to such rules consistent with this Act as the High Court or the Financial Commissioner may, from time to time, make in this behalf, the presiding Judge or officer shall enrol him accordingly: and thereupon he may appear, plead and act in such Court or office and in any Court or revenue-office subordinate thereto.

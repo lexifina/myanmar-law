@@ -1,0 +1,2 @@
+# Section 33 On suspended or dismissed pleader, etc., failing to deliver certificate
+Any pleader failing to deliver up his certificate as required by section 26 shall be liable, by order of the Court, authority or officer to which or to whom, or according to whose orders, the delivery should be made, to a fine not exceeding two hundred rupees, and in default of payment to imprisonment in the civil jail for a term which may extend to three months.

@@ -1,0 +1,3 @@
+# Section 32 On persons illegally practising as pleaders
+Any person who practises in any Court in contravention of the provisions of section to shall be liable, by order of such Court, to a fine not exceeding ten times the amount of the stamp required by this Act for a certificate authorizing him so to practise in such Court and, in default of payment, to imprisonment in the civil jail for a term which may extend to six months.
+He shall also be incapable of maintaining any suit for, or enforcing any lien with respect to any fee or reward for, or with respect to, anything done or any disbursement made by him as pleader, whilst he has been contravening the provisions of the said section.
