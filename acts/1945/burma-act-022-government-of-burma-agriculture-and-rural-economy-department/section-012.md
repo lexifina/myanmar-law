@@ -1,0 +1,2 @@
+# Section 12 Commissioner were a Boundary Officer appointed under the former Act
+Power to summon and enforce attendance of witnesses and to compel production of documents.- For the purpose of any enquiry under this Act, the Commissioner shall have power to summon and enforce the attendance of witnesses and persons interested, to receive and record evidence, and to compel the production of documents, by the same means and (so far as may be) in the same manner as provided in the case of a civil Court by the Code of Civil Procedure.

@@ -1,0 +1,2 @@
+# Section 10
+Costs of enquiry.- The costs of any enquiry or proceeding held before the Commissioner under this Act shall ordinarily be payable by the parties concerned and the Commissioner may pass such orders as he thinks fit for the payment of such costs, and in the event of such costs not being paid on demand, may recover the amount thereof in the same manner as if it were an arrear of land-revenue, and pay the sum so recovered to the person entitled to receive it.

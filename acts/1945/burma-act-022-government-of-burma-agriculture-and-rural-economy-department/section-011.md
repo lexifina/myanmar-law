@@ -1,0 +1,4 @@
+# Section 11 THE LANDS DISPUTES (SUMMARY JURISDICTION) ACT, 1945
+Demarcation of boundaries.- (1) If the boundaries of the land are also in dispute, the Commissioner, after determining the boundaries thereof, shall cause the boundaries to be marked out, and may either himself order the erection of such boundary marks as he may deem necessary or cause them to be erected at the expense of the person in possession of the land or of the person who is restored to possession thereof.
+(2) Subject to the provisions of sub-section (1), all expenses incurred by the Commissioner in erecting boundary marks for any land may be apportioned among the parties in such proportion as the Commissioner may think fit.
+(3) The provisions of sections 24, 25, 26 and 31 of the Boundaries Act shall be applicable to all boundary marks erected under this Act, as if the
