@@ -1,0 +1,3 @@
+# Section 3 Age of majority of persons domiciled in British Burma
+Subject as aforesaid, every minor of whose person or property or both a guardian, other than a guardian for a suit within the meaning of the Code of Civil Procedure, has been or shall be appointed or declared by any Court of Justice before the minor has attained the age of eighteen years shall, notwithstanding anything contained in the Succession Act or in any other enactment, be deemed to have attained his majority when he shall have completed his age of twenty-one years and not before.
+Subject as aforesaid, every other person domiciled in British Burma shall be deemed to have attained his majority when he shall have completed his age of eighteen years and not before.
