@@ -1,0 +1,2 @@
+# Section 10 Restoration Council
+Notwithstanding anything contained in the existing City of Yangon Municipal Act, State Housing and Town and Country Development Board Act and other existing laws, powers in respect of formulation and implementation of civil projects, establishment of new towns and administration of town lands within the limits of the City of Yangon Municipality, shall vest in the Committee.
