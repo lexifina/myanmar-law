@@ -1,0 +1,2 @@
+# Section 77
+Such certified copies may be produced in proof of the contents of the public documents or parts of the public documents of which they purport to be copies.

@@ -1,0 +1,3 @@
+# Section 82
+When any document is produced before any Court, purporting to. be Presumption a document which, by the law in force for the time being in England and Ireland, would be admissible in proof of any particular in any Court of admissible Justice in England or Ireland, without proof of the seal or stamp or signature authenticating it, or of the judicial or official character claimed by the person proof of seal by whom it purports to be signed,_ the Court shaU persume that such seal orUgnitw*.
+stamp or, signature is genuine, and that the person signing It held, at the time when he signed it, the judicial or official character which he claims and the document shall be admissible for the same purpose for which it would be admissible in England or Ireland.
