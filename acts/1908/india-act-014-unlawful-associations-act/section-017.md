@@ -1,0 +1,4 @@
+# Section 17 Penalties
+(1) Whoever is a member of an unlawful association, or takes part in meetings of any such association, or contributes or receives or solicits any contribution for the purpose of any such association, or in any way assists the operations of any such association, shall be punished with imprisonment for a term [which shall not be less than two years and more than three years and shall also be liable to fine].
+(2) Whoever manages or assists in the management of an unlawful association, or promotes or assists in promoting a meeting of any such association, or of any members thereof as such members, shall be punished with imprisonment for a term [which shall not be less than three years and more than five years and shall also be liable to fine].
+(3) * * * * Power to notify and take possession of places used for the purposes of an unlawful association.
