@@ -1,0 +1,4 @@
+# THE OATHS ACT
+THE OATHS ACT [India Act X, 1873.]
+(8th April, 1873.)
+I. PRELIMINARY
