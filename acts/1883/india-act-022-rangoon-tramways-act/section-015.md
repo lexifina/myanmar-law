@@ -1,0 +1,2 @@
+# Section 15 Penalty for obstructing Grantee in the exercise of his powers
+Any person who without lawful excuse (the proof whereof shall lie on him) wilfully obstructs any person acting under the authority of the Grantee in the lawful exercise of his powers in constructing, repairing or renewing a tramway, or injures or destroys any mark made for the purpose of setting out the line of the tramway, shall be punished with fine which may extend to fifty rupees.

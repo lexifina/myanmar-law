@@ -1,0 +1,3 @@
+# Section 23 Provisions as to general Acts
+Nothing in this Act shall exempt the Grantee or any tramway constructed by him under this Act from the provisions of any general enactment relating to tramways now in force or which may hereafter be passed.
+And whereas the agreement set forth in the schedule annexed to this Act was executed by the parties thereto under a belief that all the streets specified in the first article thereof as streets along which the construction of tramways was authorized were situate within the Municipality of Rangoon, and it now appears that some portion of those streets is not so situate; It is hereby enacted as follows:–
