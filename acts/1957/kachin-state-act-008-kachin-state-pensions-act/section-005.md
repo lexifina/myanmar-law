@@ -1,0 +1,2 @@
+# Section 5 Claims to be made to Authorized Officer
+Any person having a claim relating to any such pension or grant may prefer such claim to the Collector of the District or Deputy Commissioner or other officer authorized in this behalf by the Kachin State Government, and such Collector or other officer shall dispose of such claim in accordance with such rules as the Head of the Kachin State may, from time to time, prescribe.

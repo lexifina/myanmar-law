@@ -1,0 +1,2 @@
+# Section 11 Assignments, etc., in anticipation of pensions to be avoided
+All assignments, agreements, orders, sales and securities of every kind made by the person entitled to any pension, pay or allowance mentioned in section 10, in respect of any money not payable at or before the making thereof, on account of any such pension, pay or allowance, or for giving or assigning any future interest therein, are null and void.
