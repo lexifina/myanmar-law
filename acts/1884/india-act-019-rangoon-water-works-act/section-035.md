@@ -1,0 +1,2 @@
+# Section 35 Penalty for obstructing, diverting or wasting water
+If any person unlawfully obstructs the flow of, flushes, draws off, diverts or takes, water from any water-works belonging to, or under the management or control of, the committee, or from any water or streams by which these water-works are supplied, or wastes any water supplied to him under this Act, he shall be punished with fine which may extend to one hundred rupees.
