@@ -1,0 +1,2 @@
+# Section 30
+Any government department and organization or any person desirous of constructing drainage, utilizing river water intake, constructing bridges spanning rivers, connecting underground pipe, connecting underground electric power cable, connecting underground telecom cable or digging in rivers and creeks, bank boundary and waterfront boundary, under the requirement of work, shall in order not to adversely affect the water resources and rivers and creeks, carry out only after obtaining the approval of the Ministry of
