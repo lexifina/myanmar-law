@@ -1,0 +1,2 @@
+# Section 35
+Any person who is operating the Seed Testing Laboratory on the day of coming into force of this Law and desirous of continuing to operate such testing laboratory shalapply for registration certificate and any person who is carrying out any seed business and desirous of continuing to operate such business shall apply for licence within 90 days from the date of coming into force of this Law.
