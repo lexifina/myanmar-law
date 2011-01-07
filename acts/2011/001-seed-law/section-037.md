@@ -1,0 +1,2 @@
+# Section 37
+Any person who is issued recognition certificate and desirous of introducing new plant variety shall, in order to obtain permit or licence, submit recognition certificate together with the application in applying to the government department or organization which has the authority to issue permit or licence. Such department or organization may issue permit or licence only to a person who is able to submit recognition certificate.
