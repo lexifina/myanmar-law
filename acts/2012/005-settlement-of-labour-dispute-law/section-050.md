@@ -1,0 +1,2 @@
+# Section 50 Body, the Ministry shall support in carrying out office works
+The Coordinating Committee, Conciliation Body, Arbitration Body and Arbitration Council newly reconstituted under this Law shall continue to carry out unfinished collective bargaining and disputes of the Coordinating Committee, Conciliation Body, Arbitration Body and Arbitration Council which expires its term in accord with the provisions of this Law.

@@ -1,0 +1,2 @@
+# Section 27 Government
+The relevant Arbitration Body shall make decision on the collective dispute handed over by the Conciliation Body under section 26, within seven days, not including the official holidays, from the day of receipt of such dispute and send the decision to the relevant parties within two days, not including official holidays. If it is a decision which concerns with an essential services or public utility service, the copy shall be sent to the
