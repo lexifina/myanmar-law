@@ -1,0 +1,2 @@
+# Section 7
+In trades that is not forming the Coordinating Committee because of the number of worker is less than 30, if the grievance is requested to the employer, the employer shall negotiate, coordinate and settle with the workers or with their representatives within five days, not including official holidays, from the day of receipt of request, and keep the record of settlement and send it to the relevant Conciliation Body if requested.
