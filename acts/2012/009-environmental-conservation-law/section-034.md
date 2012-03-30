@@ -1,0 +1,2 @@
+# Section 34
+Whoever imports, exports, produces, stores, carries or trades any material prohibited by the Ministry due to its impact on environment shall, on conviction, be punished with imprisonment for a term from a minimum of three years to a maximum of five years, or with fine from a minimum of one hundred thousand kyats to a maximum of two million kyats, or with both. Moreover, he shall incur the expenditure for the treatment and disposal of such material until the process that has no impact on the environment.
