@@ -1,0 +1,3 @@
+# Section 39
+(a) The Ministry shall, if the person obtained the prior permission who was imposed with administrative penalty under section 25 fails to comply with the terms and conditions, inform the relevant Government department, Government organization authorized to issue licence, permit or register for the relevant business, work-site or factory, workshop to enable to take action as may be necessary.
+(b) The Government department, Government organization received information under sub-section (a) may, after making necessary inquiries if it is found that any terms and conditions of environmental conservation contained in the prior permission is not complied with, cancel the issued licence, permit or register or suspend it for a limited period.

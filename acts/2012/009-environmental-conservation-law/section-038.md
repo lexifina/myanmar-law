@@ -1,0 +1,2 @@
+# Section 38
+The relevant Government department, Government organization authorized to issue licence, permit or register for enabling operation of category of business, work-site or factory, workshop which is required to obtain the prior permission shall issue such licence, permit, or register only to the business, work-site or factory, workshop which has obtained the prior permission under this Law.
