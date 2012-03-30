@@ -1,0 +1,2 @@
+# Section 28
+Whoever obstructs the implementation of business on the land having the right to cultivate or utilize vacant, fallow and virgin lands under this law, of the person who has the right to cultivate or utilize vacant, fallow and virgin lands or of the person who carries out under the permission of such person shall, on conviction, be punished with imprisonment for a term not exceeding one year or with fine not exceeding three hundred thousand kyats or with both.
