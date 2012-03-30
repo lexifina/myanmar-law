@@ -1,0 +1,2 @@
+# Section 27
+Whoever trespasses and carried out on the lands having the right to cultivate or utilize vacant, fallow and virgin lands under this law without permission of the person who has the right to cultivate or utilize vacant, fallow and virgin lands or the person who is responsible on his behalf shall, on conviction, be punished with imprisonment for a term not exceeding two years or with fine not exceeding five hundred thousand kyats or with both.
