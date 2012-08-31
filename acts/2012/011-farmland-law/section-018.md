@@ -1,0 +1,2 @@
+# Section 18
+The Central Administrative Body of the Farmland may empower the appropriate Administrative Body of the Farmland so that the value of the farmland is to be a proper and reasonable rate under the local circumstance in registering at the relevant Township department relating to the bilateral agreement executed in the presence of the Ward or Village Tract Administration Body of the Farmland for the matters of sale, mortgage, lease, exchange and gift of the right to use the farmland under the provisions contained in this law.
