@@ -1,0 +1,2 @@
+# Section 56
+If it is found the person who get the right to use other means on the form land, not to be starting to use the farm land as designated within six months of receiving permit certificate or not to be completing work within 37 of farm land law, the township farm land management committee shall submit to central farm land management committee through district and NayPyiTaw Council or region/state farm land management committee for confiscating the concerned farm land.

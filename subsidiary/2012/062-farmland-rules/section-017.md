@@ -1,0 +1,2 @@
+# Section 17
+When proclaiming under rule-16, anyone wishing to get right to work on farm land of the requisitioned farm land and the farm land, reciainned farm land and, the farm land, reciained occasionally by the government, he shall apply to the township department office by getting free the application to work, on farm land (form-1) and filling it completely at the concerned ward/village tract administration office.

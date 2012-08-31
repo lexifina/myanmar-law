@@ -1,0 +1,2 @@
+# Section 79
+The rural development project or urban for the urban development project drown by Nay Pyi Taw Council or region / state government experts and approved by concerned Union ministry and sent to central farm land management committee in advance to establish the housing complex for the increasing population in families in the rural in urban locations the farm land is to be used by other means.

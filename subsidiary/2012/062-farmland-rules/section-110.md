@@ -1,0 +1,2 @@
+# Section 110
+To be able to allocate be boundary of alluvial land without disputes the administration jurisdiction of shall be measured and recorded by modern ( GPS ) Global Positioning System and the land mark Pillars shall be erected within the jurisdiction designated as per township ward or village tract. If any difficulties arise it shall be demarcated along the guiding line measured and described according to permanent land mark formerly designated.

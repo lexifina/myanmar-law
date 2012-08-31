@@ -1,0 +1,2 @@
+# Section 95
+When transforming farm land as modern model mechanized farm by the state or local program, if the boundary and increase / decrease of the said farm land is affected, the Township farm land management committee shall conduct field inspection, Fair and correct decision and re-designation of right to work farm land within (15) days or transforming the farm land so that the plantation adn be completed by the person who get right to work farm land within the agri-season.

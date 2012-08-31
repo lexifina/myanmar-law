@@ -1,0 +1,2 @@
+# Section 91
+When conducting field inspection by district and township farm land management committee, it is found that the person who get the right to use farm land by other means has not started as per designated way within (6) months or the work is not completed within designated period, the separate dossier opened and submitted to the Nay Pyi Taw Council or Region / State farm land management committee together with photos records.

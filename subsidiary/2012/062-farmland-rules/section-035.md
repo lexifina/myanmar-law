@@ -1,0 +1,2 @@
+# Section 35
+Any person who get the right to work on vacant, fallow and virgin land from the vacant, fallow and virgin land central management committee may apply to the central farm land management committee to designate the as farm land from vacant, fallow and virgin land (form-10) with the photos showing the stable working condition after the crop wise plantation and harvest as per the regulation stipulated under vacaunt, fallow and virgin land management law, or vacant, fallow and virgin land worked or used by him.
