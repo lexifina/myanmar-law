@@ -1,0 +1,2 @@
+# Section 46
+If the person holding the right to work on and utilize vacant, fallow and virgin lands wishes to extend the stipulated period for working on or utilizing the land, for reasons such as delays caused by natual hazards or lack of security due to other causes, he /she must submit an application which is endorsed by the Naypyidaw Council or respective Regional or State task force, to the Central Committee.

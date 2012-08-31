@@ -1,0 +1,6 @@
+# Section 9 Township Department Office for necessary action
+The Township Department Office, upon receiving an application submitted in accordance with Section 8, shall –
+(a) record details concerning the application in the Register for Applications for the Rights to Work on and Utilize Vacant, Fallow and Virgin lands (Form - 5).
+(b) open a case file for the application regarding the right to work on and utilize vacant, fallow and virgin lands, and on the date of receiving the application, notify the public that if any individual wishes to object, she/he can raise an objection together with sound evidence regarding the application for the right to work on and utilize vacant, fallow and virgin lands according to the Notification for Objection form (Form – 6).
+(c) The Notification for Objection form (Form – 6) must be placed on the notice boards of the relevant Naypyidaw Department Office or Regional or State Department Office, the District Department Office, the Township Department Office, and the Administrator’s Office of the ward or village tract where the vacant, fallow and virgin lands are located.
+(d) In the notification in accordance with Sub-section (b), it must be stated that objections can be made within 30 days from the date of notification.

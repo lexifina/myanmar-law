@@ -1,0 +1,2 @@
+# Section 49
+Those who were granted the right to work on and utilize land through the authority of the Vacant, Fallow and Virgin Lands Management Central Organization before the enactment of the Vacant, Fallow and Virgin Lands Management Law, must submit a report to the Central Committee regarding the practical implementation of the project, with the date and document number of the document granting the rights to utilize the land, together with supporting documents such as photo records of the actual area of land utilized, and of the remaining areas.

@@ -1,0 +1,9 @@
+# Section 51
+For each case submitted in accordance with Section 50, the Central Committee shall carry out the following:
+Unofficial Translation by UN-Habitat Unofficial Translation by UN-Habitat
+(a) check whether the person holding the right to utilize the land has acted in accordance with the rules set out by the Vacant, Fallow and Virgin Lands Management Law with regard to the utilized vacant, fallow and virgin lands.
+(b) repossess, according to the Vacant, Fallow and Virgin Lands Management Law, vacant, fallow and virgin lands which have not been utilized upon expiration of the prescribed period and put out an official announcement as to the repossession of the land in order to legally inform the original holder of the land utilization rights.
+(c) in the case where the holder of the land utilization rights can provide evidence of having utilized the land within the original prescribed period, a decision regarding the currently unutilized vacant, fallow and virgin lands will be made based on the report and findings of the Naypyidaw Council or Regional or State task force or a special force designated to monitor each project.
+(d) manage, according to relevant rules, the vacant, fallow and virgin lands which have been repossessed due to evident failure in utilizing the land within the permitted period according to prescribed rules, or due to evident violation of the rules.
+(e) if it is found that work has not been carried out within the permitted period according to the prescribed rules or if there has been violation of any rule, the fees deposited as guarantee will be confiscated as state funds and deposited in a designated bank as the department’s earnings, and the right to work on and utilize the land will be revoked.
+(f) if it is reported that 100 percent utilization of the vacant, fallow and virgin lands has been completed within the prescribed period, the case shall be reviewed and submitted by the

@@ -1,0 +1,5 @@
+# Section 52 Regional or State task force or a specially formed task force
+The Central Committee shall –
+(a) if the person who has obtained the rights to work on and utilize vacant, fallow and virgin lands, in implementing his projects, reports that he is affected by a dispute, or obstruction and disturbance or encroachment on the land by local peasants, find out and disclose the true nature of events and take effective legal action.
+(b) if it is reported, together with sound evidence, that the land areas of the vacant, fallow and virgin lands which have been granted the rights to work on and utilize, had long been the cultivated lands of the local peasants currently doing agricultural work, negotiate with the said peasants and take action to ensure that they are not unfairly or unjustly dealt with.
+(c) if there are peasants who had from the past, been given the rights to work on and utilize the land area of the vacant, fallow and virgin lands for which rights to work on and utilize are Unofficial Translation by UN-Habitat Unofficial Translation by UN-Habitat granted, carry out negotiations with the said peasants and take action according to the Vacant,

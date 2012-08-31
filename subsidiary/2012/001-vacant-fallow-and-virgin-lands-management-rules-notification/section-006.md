@@ -1,0 +1,2 @@
+# Section 6
+Upon receiving applications for the rights to work on and utilize vacant, fallow and virgin lands, the Central Committee shall record the relevant details in the Register for Applications for the Rights to Work on and Utilize Vacant, Fallow and Virgin lands (Form -5), and transfer them to the respective Naypyidaw Council or Regional or State task force for inspection and further action.
