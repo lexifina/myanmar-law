@@ -1,0 +1,2 @@
+# Section 26
+Notwithstanding contained in any existing law, the Central Administrative Body of the Farmland shall coordinate as may be necessary in respect of giving compensation not to grieve absolutely for the matters carried out by the person who has the ownership right to use the farmland including the land confiscated for the interests of the State or the public interests and development by building on such land and managing by other means by the relevant.

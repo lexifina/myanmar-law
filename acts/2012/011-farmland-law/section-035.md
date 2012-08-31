@@ -1,0 +1,2 @@
+# Section 35
+Any person who has the right to use the farmland fails to comply with the order passed under Section 19 or the order or decision passed in the dispute of the right to use the farmland under this Law shall, on conviction, be punished with imprisonment for a minimum of six months to a maximum of two years and shall also be liable to fine for a minimum of three hundred thousand kyats to a maximum of five hundred thousand kyats.
