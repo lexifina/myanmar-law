@@ -1,0 +1,2 @@
+# Section 23 Utilize Vacant, Fallow and Virgin Lands (Form – 16)
+The Naypyidaw Council or Regional or State task force shall inform the person whose application to work on or utilize vacant, fallow and virgin lands has been rejected in accordance with Section 19, Sub-section (b), using the form for Notificaton of Rejection of the Application for the Rights to Work on or Utilize Vacant, Fallow and Virgin Lands (Form – 16).

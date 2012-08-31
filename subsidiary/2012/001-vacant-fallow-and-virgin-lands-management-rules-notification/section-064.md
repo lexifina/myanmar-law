@@ -1,0 +1,2 @@
+# Section 64
+The Township Department Office shall, after carrying out an inspection according to Section 63, prepare a complete report with findings and photo records, adding remarks as to whether reimbursement of the guarantee fees is recommended, or whether because of not meeting the stated criteria, reimbursement of the guarantee fees is objected to, and resubmit the application together with the case file through the respective District Department Office to the Naypyidaw

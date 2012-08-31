@@ -1,0 +1,2 @@
+# Section 27 Section 21, to the Central Committee and Regional or State government
+If the person granted rights to work on and utilize 75 per cent of the vacant, fallow and virgin lands approved by the Central Committee in accordance with Section 29, Sub-section (a) and (d) wishes to extend agricultural activities after completing the actual implementation of the project, shall submit an application using the Form for the Rights to Extend Cultivation of Perennial

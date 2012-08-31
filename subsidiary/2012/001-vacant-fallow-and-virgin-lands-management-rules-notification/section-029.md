@@ -1,0 +1,11 @@
+# Section 29
+With a view to developing business opportunities and development of the country’s economy through the utilization of vacant, fallow and virgin lands, with regard to the area of land allowed to work on or utilize vacant, fallow and virgin lands for cultivation of perennial plants, orchard produce, seasonal crops, and industrial seasonal plants and to do other related business projects, the Central Committee can do the following:
+(a) if perennial plants –
+(1) allow an area not exceeding 5000 acres each time.
+(2) if after actual implementation of the project on 75 per cent of the area permitted in accordance with Sub-section (1), an application according to Section 27 is submitted, based on a field visit and endorsement by the task force, a further extension of land not exceeding 5000 acres can be allowed each time, with up to a total of 50,000 acres in successive extensions.
+(3) if the project should be allowed in the interests of the state, and if the person applying for the rights to work on or utilize vacant, fallow and virgin lands submits an application in accordance with Section 27 together with a pledge to carry out actual cultivation according to the prescribed rules, an area exceeding 5000 acres can be allowed at one time with the approval of the Union Government.
+(b) if orchard produce, an area not exceeding 3000 acres can be allowed.
+(c) if seasonal crops or industrial seasonal plants –
+(1) allow an area not exceeding 5000 acres each time.
+(2) if after actual implementation of the project on 75 per cent of the area permitted in accordance with Sub-section (1), an application according to Section 27 is submitted, based on a field visit and endorsement by the task force, a further extension of land not exceeding 5000 acres can be allowed each time, with up to a total of 50,000 acres in successive extensions.
+(3) if the project should be allowed in the interests of the state, and if the person applying for the rights to work on or utilize vacant, fallow and virgin lands submits an application in accordance with Section 27 together with a pledge to carry out actual cultivation Unofficial Translation by UN-Habitat Unofficial Translation by UN-Habitat according to the prescribed rules, an area exceeding 5000 acres can be allowed at one time with the approval of the Union Government.
