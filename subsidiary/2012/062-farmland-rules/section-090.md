@@ -1,0 +1,2 @@
+# Section 90
+Nay Pyi Taw Council or Region / State farm land management committee, regarding the condition of work on farm land used by other means shall make district and township farm land management committee to conduct field inspection, shall submit every (6) months the findings of inspection on using by other means ( farm-16 ) together with photos of findings of inspection on using by other means ( farm-16 ) together with photos of findings of inspection to the central farm land management committee.

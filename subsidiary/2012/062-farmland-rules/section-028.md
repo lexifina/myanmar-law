@@ -1,0 +1,3 @@
+# Section 28
+(a) The township department office shall submit the dossier to township farm land management committee within (7) days of registration after registering in the list of person who get the right to work on farm land by paying the registration fees to the account of the department by the person who get the right to change name within 15 days of receiving the letter of name change by the person who get the right to work on farm land from township farm land management committee.
+(b) When receiving submittal under sub-rule (a), the township farm land management committee shall issue the certificate of right to work on farm land to the application. It shall be reported to the district farm land law management committee of the said completed matter.
