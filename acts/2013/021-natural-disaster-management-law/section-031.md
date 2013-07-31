@@ -1,0 +1,2 @@
+# Section 31
+Whoever fails wilfully to comply with the direction of remove or evacuation from an area or building at risk natural disaster to the public in such place for the purpose of reduction of damage and losses when the natural disaster strikes or it will be a natural disaster and for the purpose of no obstruction to the prevention and reduction activities of the natural disaster shall, on conviction, be punished with imprisonment for a term not exceeding one month or with fine or with both.

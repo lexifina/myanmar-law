@@ -1,0 +1,2 @@
+# Section 11
+The President may, if it is known by the report of the National Committee or by other means that there has been a severe natural disaster which causes extensive loss of life and property and damage to the environment in the whole or part of the State and it is believed that there may be difficulties in a rapid restoration of normality, declare such area as a natural disaster affected area by specifying the period and area.
