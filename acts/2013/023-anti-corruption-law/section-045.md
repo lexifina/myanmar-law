@@ -1,0 +1,2 @@
+# Section 45
+The Commission Office, the work committee, the working team, the Preliminary Scrutinizing Team and the enquiry committee or the relevant government department, any organization that receives the information or complaint under section 44, shall immediately submit such information to the Commission according to the stipulations in order to ensure that such information or complaint is dealt with effectively.

@@ -1,0 +1,3 @@
+# Section 34
+(a) If information is received that any moveable property is in the possession or under the control of any Bank and Financial Institution, including any financial instrument which is to be submitted as evidence in relation to any complaint being investigated, the Commission can issue an order not to sell or transfer the said property or any part of such property, notwithstanding the provisions of any existing law, up to such time the Commission's said order is repealed or revised.
+(b) No action, civil or criminal shall be taken against any Bank and Financial Institution or their representative or staff who are carrying out the order of the Commission under sub-section (a).

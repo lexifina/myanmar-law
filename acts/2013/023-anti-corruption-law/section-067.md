@@ -1,0 +1,2 @@
+# Section 67
+No actions whether civil or criminal shall be taken out against members of the Commission, members of the Preliminary Scrutinizing Team, members of the Investigation Team, the Investigator, members of the working team and staff of the Commission Office, the Commission, Preliminary Scrutinizing Team, the Investigation Team, persons who work on behalf of the Commission Office in implementing the stipulations of this law.

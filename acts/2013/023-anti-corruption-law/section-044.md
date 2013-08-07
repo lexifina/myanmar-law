@@ -1,0 +1,2 @@
+# Section 44
+The person who has suffered as a result of the commission of bribery may submit information and lodge a complaint according to the stipulations, to the Commission or Commission Office or work committee, working team, Preliminary Scrutinizing Team and any enquiry committee formed under this law or relevant government department, any relevant organization in connection with the eradication of bribery.
