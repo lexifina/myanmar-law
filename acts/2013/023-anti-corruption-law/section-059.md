@@ -1,0 +1,2 @@
+# Section 59
+If any person is convicted for committing any offence under this law with the purpose of impairing or defaming any person without sound reason or for submitting information or lodging complaints on illicit enrichment based on false premises or giving or creating false evidence or asking any other person to do so, he/she shall be punished with imprisonment for a term of not more than 5 years and with a fine.
