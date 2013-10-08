@@ -1,8 +1,8 @@
 # Law of Protection of the Farmer Rights and Enhancement of their Benefits
 
-Law of Protection of the Farmer Rights and Enhancement of their Benefits (Pyidaungsu Hluttaw Law No. 32, 2013).
+Pyidaungsu Hluttaw Law No. 32/2013 - Law of Protection of the Farmer Rights and Enhancement of their Benefits (Burmese and English)
 
-Text: English, from the copy held by FAOLEX (FAO): https://faolex.fao.org/docs/pdf/mya143979.pdf (record: https://faolex.fao.org/en/documents/LEX-FAOC143979/law-of-protection-of-the-farmer-rights-and-enhancement-of-th-mmr-2013).
+Text: English, from the copy held by Myanmar Law Library: https://www.myanmar-law-library.org/IMG/pdf/2013-10-08-protection_of_farmers__rights-32-en.pdf (record: https://www.myanmar-law-library.org/law-library/laws-and-regulations/laws/myanmar-laws-1988-until-now/union-solidarity-and-development-party-laws-2012-2016/myanmar-laws-2013/pyidaungsu-hluttaw-law-no-32-2013-law-of-protection-of-the-farmer-rights-and/).
 
 | File | Provision |
 | --- | --- |
