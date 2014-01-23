@@ -1,0 +1,2 @@
+# Section 20
+It shall be deemed that the goods transported from the Free Zone to the domestic or to the Promotion Zone as imported goods from overseas, and the transportation of raw materials from overseas to the Free Zone which are then manufactured in the Free Zone as finished or partly finished products and then transported to the domestic or to the Promotion Zone as importation to the domestic;

@@ -1,0 +1,2 @@
+# Section 92
+The Central Body, the Central Working Body and the Management Committee relating to the Myanmar Special Economic Zone formed by the Myanmar Special Economic Zone Law (The State Peace and Development Council Law No. 8/2011) repealed by this Law shall be accepted as formed by this Law until the formation of the Central Body, the Central Working Body and the Management Committee under this Law.

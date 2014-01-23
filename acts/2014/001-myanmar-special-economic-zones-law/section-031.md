@@ -1,0 +1,2 @@
+# Section 31
+The investor shall complete the investment construction in the stipulated period and operate profitably the investment business. If the investment business is unable to be completed during the stipulated period, the investor shall submit the justification reason to the Management Committee in advance. If delay is found without any justification reason, the Management Committee may revoke the investment permission in accordance with the rules and regulations.
