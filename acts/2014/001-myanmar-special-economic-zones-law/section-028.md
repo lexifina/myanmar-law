@@ -1,0 +1,4 @@
+# Section 28
+(a) The Promotion Zone is the location of the business which is D:¥MSEZ Law¥MSEZ Law Eng reply AG 22-4-2014¥1.Myanmar Special Economic Zone Law 2014.doc based on the domestic market or the market in the Special Economic Zone and it is also the place where the business such as manufacturing business based on the domestic market, housing, departmental store, banking business, insurance business, school, hospital and recreatinal places can be invested.
+(b) The manufacturing business in the Promotion Zone are mainly based on the domestic market , and they can be exported directly from such business and delivered to the Free Zone businesses.
+(c) Other businesses situated in Special Economic Zone where there is no specific stipulation of Free Zone or Promotion Zone which are not the Free Zone business shall be specified as the business invested in the Promotion Zone.
