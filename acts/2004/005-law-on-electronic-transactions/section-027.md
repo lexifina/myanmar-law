@@ -1,0 +1,3 @@
+# Section 27
+(a) Unless otherwise agreed between the originator and the addressee the place of business of the originator shall be deemed to be the dispatching place and the place of business of the addressee shall be deemed to be the receiving place.
+(b) If the originator and the addressee conduct business in more than one place, the principal place of business shall be deemed to be the permanent address. If there is no place of business, their place of permanent residence shall be deemed to be the permanent address, and if it is a corporate body, the place where it has been incorporated and established legally shall be deemed to be the permanent address.
