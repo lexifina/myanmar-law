@@ -1,0 +1,2 @@
+# Section 46 Any offence contained in this Law is cognizable by the Myanmar Police Force
+If an exhibit involved in any offence prosecuted under this Law is not easily producible before the Court, such exhibit needs not be produced before the Court. However, a report with other relevant documentary evidence as to the manner of custody of the same may be submitted. Such submission shall be deemed as if it were a submission of the exhibit before the Court and the relevant Court may dispose of the same in accordance with Law.

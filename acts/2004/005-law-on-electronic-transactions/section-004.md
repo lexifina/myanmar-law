@@ -1,0 +1,3 @@
+# Section 4
+(a) The provisions contained in this Law shall apply to any kind of electronic record and electronic data message used in the context of commercial and non-commercial activities including domestic and international dealings, transactions, arrangements, agreements, contracts and exchanges and storage of information.
+(b) This Law shall apply to any person who commits any offence actionable under this Law within the country or from inside of the country to outside of the country, or from outside of the country to inside of the country by making use of the electronic transactions technology.
