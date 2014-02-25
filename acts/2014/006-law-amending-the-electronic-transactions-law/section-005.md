@@ -1,0 +1,2 @@
+# Section 5
+The expression “on conviction, be punished with imprisonment for a term which may extend to 1 year or with fine or with both” contained in section 36 of the Electronic Transactions Law shall be substituted by the expression “on conviction, be punished with fine which may extend from Kyat one hundred thousand to Kyat three hundred thousand. In default of payment of fine shall be punished with imprisonment for a term which may extend to three months.”
