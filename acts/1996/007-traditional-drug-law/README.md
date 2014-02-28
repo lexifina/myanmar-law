@@ -1,8 +1,8 @@
 # Traditional Drug Law
 
-Traditional Drug Law.
+Traditional Drug Law (Law No. 7/1996 of July 25, 1996, as amended by Law No. 8/2014 of February 28, 2014)
 
-Text: English, from the copy held by FAOLEX (FAO): https://faolex.fao.org/docs/pdf/mya213589.pdf (record: https://faolex.fao.org/en/documents/LEX-FAOC213589/traditional-drug-law-mmr-1996).
+Text: English, from the copy held by WIPO Lex: https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/mm/mm015en.pdf (record: https://www.wipo.int/wipolex/en/legislation/details/20404).
 
 | File | Provision |
 | --- | --- |
