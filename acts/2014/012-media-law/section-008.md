@@ -1,0 +1,4 @@
+# Section 8
+A news media worker –
+(a) has to acquire news by describing his name in accordance with their ethics. However, when issues like public healthcare, concerns which generate negative impact to the public security and environmental conservation, corrosions and misconducts are found to occur in the activities of legislative, the executive and the judiciary, social and economic sector are very important to be investigated and revealed, he can perform investigation with his name hidden according to regulations after getting permission from the relevant editor and submit how you conduct these procedures.
+(b) In a case for which proper actions are taken pursuant to any regulation of this law, equipment and accessories of News Media shall be exempt from being confiscated, sealed or destroyed unless the order of the court of law instructs to do so.
