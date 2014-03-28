@@ -1,0 +1,6 @@
+# Section 13
+BILL OF EXCHANGE as defined by section 2(2) not being a BOND, banknote or currency note-
+(a)where payable otherwise than on demand but not more than one year after date or sight – if the amount of the bill or note does not exceed Kyat 5,000,000 if it exceeds Kyat 5,000,000 and does not exceed Kyat 7,000,000 if it exceeds Kyat 7,000,000 and does not exceed Kyat 9,000,000 if it exceeds Kyat 9,000,000 and does not exceed Kyat 13,000,000 if it exceeds Kyat 13,000,000 and does not exceed Kyat 17,000,000 if it exceeds Kyat 17,000,000 and does not exceed Kyat 21,000,000 if it exceeds Kyat 21,000,000 and does not exceed Kyat 25,000,000 if it exceeds Kyat 25,000,000 and does not exceed Kyat 30,000,000 if it exceeds Kyat 30,000,000 and does not exceed Kyat 50,000,000 if it exceeds Kyat 50,000,000 and does not exceed Kyat 75,000,000 if it exceeds Kyat 75,000,000 and does not exceed Kyat 100,000,000 and for every additional Kyat 10,000,000 or part thereof and excess of Kyat 100,000,000;
+(b) where payable otherwise than on demand but at more than one year after date or sight.
+If drawn Singly if drawn in set of two , for each part of the set if drawn in set of three, for each part of the set The same duty as a Bond (No.15)forthe same amount.
+Description of instrument Proper Stamp - duty
