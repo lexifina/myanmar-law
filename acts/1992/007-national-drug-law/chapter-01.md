@@ -1,2 +1,2 @@
-# CHAPTER 1
+# Chapter I
 Title and Definition

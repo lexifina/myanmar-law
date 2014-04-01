@@ -1,2 +1,2 @@
-# CHAPTER IV
+# Chapter IV
 Functions and Duties

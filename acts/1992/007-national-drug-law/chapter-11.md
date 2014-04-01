@@ -1,2 +1,2 @@
-# CHAPTER XI
+# Chapter XI
 Prohibition

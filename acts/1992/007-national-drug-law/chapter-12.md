@@ -1,2 +1,2 @@
-# CHAPTER XII
+# Chapter XII
 Offences and Penalties

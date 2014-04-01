@@ -1,2 +1,2 @@
-# CHAPTER X
+# Chapter X
 Appeal

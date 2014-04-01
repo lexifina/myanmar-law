@@ -1,2 +1,2 @@
-# CHAPTER VII
+# Chapter VII
 Quality Assurance

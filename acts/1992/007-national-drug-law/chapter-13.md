@@ -1,2 +1,2 @@
-# CHAPTER XIII
+# Chapter XIII
 Miscellaneous

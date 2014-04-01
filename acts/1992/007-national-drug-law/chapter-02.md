@@ -1,2 +1,2 @@
-# CHAPTER II
+# Chapter II
 Aims
