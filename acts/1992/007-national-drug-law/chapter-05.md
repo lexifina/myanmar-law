@@ -1,2 +1,2 @@
-# CHAPTER V
+# Chapter V
 Registration

@@ -1,2 +1,2 @@
-# CHAPTER VIII
+# Chapter VIII
 Labelling and Advertising

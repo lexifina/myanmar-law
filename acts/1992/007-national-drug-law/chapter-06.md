@@ -1,2 +1,2 @@
-# CHAPTER VI
+# Chapter VI
 Application for Licence
