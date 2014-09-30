@@ -1,0 +1,2 @@
+# Section 61
+The Ministry and relevant ministries shall assess and, if needed within the school year, provide finances, and other help to monastery schools, charity schools, special education programs, mobile and emergency schools, village education departments, community-based education programs and basic education level non-formal classes. They shall also help them with techniques, experts, and instructional aides in order for them to teach their subjects and achieve their designated levels and standards.
