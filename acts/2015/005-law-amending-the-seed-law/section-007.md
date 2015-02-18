@@ -1,0 +1,4 @@
+# Section 7
+Section 8 of the Seed Law shall be substituted as follows:
+“8. (a) a person desirous of importing for adaptability test to obtain recognition certificate of new plant variety shall apply to the National National National National Seed Seed Seed Seed-related related related related Committee Committee Committee Committee with complete facts together with seed sample in accord with the stipulations to obtain recommendation for new plant variety that he desires to import.
+(b) The National National National National Seed Seed Seed Seed-related related related related Committee Committee Committee Committee may, in respect of application under sub-section (a), issue recommendation to import of new plant variety after causing the Technical Seed Committee to scrutinize in accord with the stipulations.
