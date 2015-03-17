@@ -1,0 +1,2 @@
+# Section 70
+_If, contrary to the provisions of this, or any other law for the time being in force relating to the Customs, any goods are laden on board of any conveyance in any customs-port and carried coastwise, or if any goods which have been brought coastwise are so unladen in any such port, or if any goods are found on board of any coasting-conveyance without being entered in the manifest or cargo-book or both (as the case may be) of such conveyance,

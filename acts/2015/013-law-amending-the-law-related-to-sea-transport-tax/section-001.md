@@ -1,0 +1,3 @@
+# Section 1
+_If any person fails to comply with the issued rules, regulations, orders, notifications, directives and procedures in respect of this Act, General such goods shall be liable to confiscation or any person concerned in any such offence shall be liable to a penalty not exceeding three times of the customs value of the goods or such person concerned shall, on conviction of any such offence before a Magistrate, be liable to imprisonment for a term not exceeding three years.
+( ဂ ) ဇယားအမှတ်စဉ် ၃ ြေို ကအာြေ်ပါအတိုင်း အစားေိုးရမည်-Offences Section of this Act to which offence has reference Penalties

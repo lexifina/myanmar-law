@@ -1,0 +1,3 @@
+# Section 27
+_If the master of any conveyance laid up by the withdrawal of the officer of Customs shall, before application is made by him for an officer of Customs to superintend the receipt of cargo, cause or suffer to be put on board of such conveyance any goods whatever, in contravention of section 70, such master shall be liable to a penalty not exceeding three times the customs value of the goods, and the goods, if protected by a pass, shall be liable to be re-landed for examination at the expense of the conveyance, and, if not protected by a pass, shall be liable to confiscation.
+(ည) ဇယားအမှတ်စဉ် ၂၈ ြေို ကအာြေ်ပါအတိုင်း အစားေိုးရမည်-Offences Section of this Act to which offence has reference Penalties

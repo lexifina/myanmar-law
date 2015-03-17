@@ -1,0 +1,8 @@
+# Section 37
+_If it be found, when any goods are entered at, or brought to be passed through, a custom-house, either for importation or 86 and 137 such packages, together with the whole of the goods contained therein, shall be liable to confiscation, and Offences Section of this Act to which offence has reference Penalties exportation, that-
+(a) the packages in which they are contained differ widely from the description given in the import declaration or application for passing them, or
+(b) the contents thereof have been wrongly described in such import declaration or application as regards the denominations, characters, or conditions according to which such goods are chargeable with duty, or are being imported or exported, or
+(c) the contents of such packages have been mis-stated in regard to sort, quality, quantity or value, or
+(d) goods not stated in the import declaration or application have been concealed in, or mixed with, the articles specified therein, or have apparently been packed so as to deceive the officers of Customs, and such circumstance every person concerned in any such offence shall be liable to a penalty not exceeding three times the customs value of the goods or every person concerned shall, on conviction of any such offence before a Magistrate, be liable to imprisonment for a term not exceeding three years.
+Offences Section of this Act to which offence has reference Penalties is not accounted for to the satisfaction of the Competent Customs Official,
+( ဎ ) ဇယားအမှတ်စဉ် ၄၀ ြေို ကအာြေ်ပါအတိုင်း အစားေိုးရမည်-Offences Section of this Act to which offence has reference Penalties
