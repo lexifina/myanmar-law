@@ -1,0 +1,3 @@
+# Section 78C
+_If any person, with an intention to cheat, illegally alters, adds, forges (or counterfeits) the documents or destroys the documents connected with the importation or exportation of any goods, required under section 194-A(1), 194-A(1) such person or any person concerned in any such offence shall be liable to a penalty not exceeding three times the customs value of such goods which is altered, destroyed and cheated or such person or any person concerned shall, on conviction before a Magistrate, be liable to imprisonment for a term not exceeding three years.
+Offences Section of this Act to which offence has reference Penalties

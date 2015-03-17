@@ -1,0 +1,2 @@
+# Section 78B
+_If any Competent Customs Official and his staff who have been duly authorized by Section 194-A(2) and Section 194-A(3) are refused to accept without hindrance and to provide necessary assistance, 194-A(2)(3) such person shall be liable to a penalty not exceeding ten million kyats or such person shall, on conviction before a Magistrate, be liable to imprisonment for a term not exceeding three years.
