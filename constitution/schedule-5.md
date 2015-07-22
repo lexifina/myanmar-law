@@ -22,3 +22,23 @@ Taxes Collected by Region or States (Refer to Section 254)
 17. Contributions by development affairs organizations in a Region or State concerned.
 18. Unclaimed cash and property.
 19. Treasure trove.
+20. Tax on Investment that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+21. Tax on Insurance that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+22. Tax on Income that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+23. Commercial taxes that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+24. Customs duties that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+25. Tax on Hotels and lodging houses that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+26. Tax on Tourism that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+27. Tax on Registration of documents that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+28. Tax on Marine fisheries that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+29. Tax on Oils and gas that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+30. Tax on Mineral and Mining that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+31. Tax on Jewelry that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+32. Tax on Others Woods expect Teak and group (1) including Thitya, Ingyin , Pyinkado, Padauk, Thingan-net, Tamalan that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+33. Tax on Industrial activities that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+34. Tax on shipbuilding, repair and maintenance that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+35. Tax on air transport that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+36. Tax on Housing and Buildings that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+37. Tax on Private schools and training that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+38. Tax on Private hospitals and clinics that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union;
+39. Tax on Literature, dramatic arts, music, traditional arts and crafts, cinematographic and videos that have the right to be undertaken in the Region or State in accordance with the law enacted by the Union.
