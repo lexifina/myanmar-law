@@ -1,0 +1,2 @@
+# Section 31 The offences in Sections 21 and 22 are recognized as cognizable offences
+If an exhibit building involved in any offence prosecuted under this Law is not easily produceable before the Court, such exhibit need not be produced before the Court however a report or other relevant documentary evidence as to the manner of custody of the same may be submitted. Such submission shall be deemed as if it were a submission of the exhibit before the Court and the relevant Court shall pass an administrative order in accord with law.
