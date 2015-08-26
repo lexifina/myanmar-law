@@ -1,0 +1,3 @@
+# Section 13 Village-Tract Administrative Office
+(a) If the information is received under Section 12, the Ward or Village-Tract Administrator shall keep the said monument as may be necessary and shall forward the information to the relevant Township The Protection and Preservation of Ancient Monuments Law Administrative Office within 14 days. The Township Administrator shall promptly carry out the necessities and inform the Department within 7 days from the date on which the information is received.
+(b) The Department shall inspect whether it is a real ancient monument or not and keep or cause to protect as may be necessary in accord with the stipulations when the information is received under sub-section (a).
