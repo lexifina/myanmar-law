@@ -1,8 +1,8 @@
-# ရှေးဟောင်းအဆောက်အအုံများ ကာကွယ်ထိန်းသိမ်းရေးဥပဒေ
+# Law on the Preservation and Protection of Ancient Buildings
 
-ရှေးဟောင်းအဆောက်အအုံများ ကာကွယ်ထိန်းသိမ်းရေးဥပဒေ
+Pyidaungsu Hluttaw Law No. 51/2015 - Law on the Preservation and Protection of Ancient Buildings (Burmese)
 
-Text: Burmese, from the copy held by Pyidaungsu Hluttaw: https://data.pyidaungsu.hluttaw.mm/uploads/pdf/DxsSND_51._18-8-2015_second_law_old_building_save_law.pdf (record: https://pyidaungsu.hluttaw.mm/law-details/laws/320).
+Text: Burmese, from the copy held by Myanmar Law Library: https://www.myanmar-law-library.org/IMG/pdf/2015-08-31-law_on_the_preservation_and_protection_of_ancient_buildings-51-bu.pdf (record: https://www.myanmar-law-library.org/law-library/laws-and-regulations/laws/myanmar-laws-1988-until-now/union-solidarity-and-development-party-laws-2012-2016/myanmar-laws-2015/pyidaungsu-hluttaw-law-no-51-2015-law-on-the-preservation-and-protection-of/).
 
 | File | Provision |
 | --- | --- |
