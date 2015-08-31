@@ -1,8 +1,8 @@
-# မြန်မာဗုဒ္ဓဘာသာဝင်မိန်းမများ အထူးထိမ်းမြားခြင်းဆိုင်ရာ ဥပဒေ
+# Buddhist Women Special Marriage Law
 
-မြန်မာဗုဒ္ဓဘာသာဝင်မိန်းမများ အထူးထိမ်းမြားခြင်းဆိုင်ရာ ဥပဒေ
+Pyidaungsu Hluttaw Law No. 50/2015 - Buddhist Women Special Marriage Law (Burmese)
 
-Text: Burmese, from the copy held by Pyidaungsu Hluttaw: https://data.pyidaungsu.hluttaw.mm/uploads/pdf/yJSTwr_13-82015-myanmar-buddha-women-married-law.pdf (record: https://pyidaungsu.hluttaw.mm/law-details/laws/332).
+Text: Burmese, from the copy held by Myanmar Law Library: https://www.myanmar-law-library.org/IMG/pdf/2015-08-31-buddhist_women_special_marriage_act-50-bu.pdf (record: https://www.myanmar-law-library.org/law-library/laws-and-regulations/laws/myanmar-laws-1988-until-now/union-solidarity-and-development-party-laws-2012-2016/myanmar-laws-2015/pyidaungsu-hluttaw-law-no-50-2015-buddhist-women-special-marriage-law-burmese/).
 
 | File | Provision |
 | --- | --- |
