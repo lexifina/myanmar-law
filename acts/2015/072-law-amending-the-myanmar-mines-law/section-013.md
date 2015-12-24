@@ -1,0 +1,4 @@
+# Section 13
+After Section 11 of the Myanmar Mines Law, Section 11 A and Section 11 B shall be inserted as follows:
+“11 A. The Work Site Scrutiny and Allocation Body of the relevant Region or State formed and assigned by the approval of the Ministry, Department or Union Government issued a permit shall, if an entrepreneur who successfully carried out the stages of operation of prospecting, exploration, feasibility study under the permit applies a permit of the operation of mining at the place where he carried out, allow a permit when it is in conformity with the stipulations.
+11 B. The person who does not produce the mineral by himself and purchases through the person who produces mineral with a permit and operates the processing shall apply separately a permit for selling and purchasing.”
