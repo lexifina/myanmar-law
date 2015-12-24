@@ -1,0 +1,3 @@
+# Section 6
+Section 6 of the Myanmar Mines Law shall be substituted as follows:
+“6. A citizen or an organization desirous of carrying out the operation of prospecting, exploration, small scale production or subsistence production, processing or selling and purchasing relating to metallic mineral, industrial mineral or stone with citizen investment, enable to be carried out by the Region or State in accord with rules issued under this Law, shall apply to the Work Site Scrutiny and Allocation Body of the relevant Region or State formed and assigned with the approval of the Union Government in accord with the stipulations to obtain a permit.”

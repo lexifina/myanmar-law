@@ -1,0 +1,3 @@
+# Section 11
+Section 10 of the Myanmar Mines Law shall be substituted as follows:
+“10. The Work Site Scrutiny and Allocation Body of the relevant Region or State formed and assigned by the approval of the Union Government may issue a permit to the citizen or organization after obtaining the approval of the Ministry and scrutinizing the application under Section 6 to issue a permit for the operation of prospecting, exploration, small scale production or subsistence production, processing or selling and purchasing relating to metallic mineral, industrial mineral or stone enable to be carried out within the Region or State.”
