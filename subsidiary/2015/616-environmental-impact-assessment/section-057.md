@@ -1,0 +1,2 @@
+# Section 57
+The investigations shall include all necessary data collection, technical studies, modeling, field surveys, field sampling, laboratory analysis, engineering designs and calculations, and consultations to determine and document that all feasible measures are taken to ensure that all Residual Impacts are within applicable limits and are acceptable to the Ministry and interested and affected persons.

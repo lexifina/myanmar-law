@@ -1,0 +1,5 @@
+# Section 23
+(a) The Project Proponent shall submit the Project Proposal to the Ministry for Screening. In accordance with this Procedure, the submission of the Project Proposal for Screening is the same as the submission of an application for Prior Permission.
+(b) The Ministry will send the Project Proposal to the Department to determine the need for environmental assessment.
+(c) Following the preliminary Screening and verification that the Project Proposal contains all required documents and related materials, subject to Articles 8, 9, 10, 11, 26 and 27 the Department shall make a determination in accordance with Annex 1 ‘Categorization of Economic Activities for Assessment Purposes’, taking into account Article 25 and the additional factors listed in Article 28 in order to designate the Project as one of the following, and then submit their designation to the Ministry:
+i) an EIA Type Project, or ii) an IEE Type Project, or iii) A Non IEE or EIA Type Project, and therefore not required to undertake any environmental assessment.

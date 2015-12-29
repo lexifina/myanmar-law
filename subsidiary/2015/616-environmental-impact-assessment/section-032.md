@@ -1,0 +1,2 @@
+# Section 32 Assessment Procedure Flowchart’
+Prior to commencement of an IEE, the Project Proponent shall inform the Department in writing as to the identity of the person(s) and/or organization, if any, who will undertake the IEE and reporting. The Project Proponent may carry out the IEE and reporting by itself or may appoint a registered person or organization according to the Article 18 to do so.

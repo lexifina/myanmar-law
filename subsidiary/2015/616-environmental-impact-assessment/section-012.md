@@ -1,0 +1,2 @@
+# Section 12
+For any preliminary activities to be carried out by or on behalf of a Project Proponent before the Ministry has determined whether the Project is obliged to carry out an IEE or EIA, the Ministry shall have the right to establish and impose requirements with respect to those preliminary activities, which the Project Proponent shall be obliged to comply with as a prior condition to engaging in those preliminary activities such as to ensure that such preliminary activities do not cause Environmental Impacts.

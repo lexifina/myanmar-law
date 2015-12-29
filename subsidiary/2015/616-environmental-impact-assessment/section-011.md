@@ -1,0 +1,2 @@
+# Section 11
+Any expansion in respect of a Project implemented after the issuance of the Rules and which does not require an IEE or EIA (as the case may be), but such expansion would cause that Project to require an IEE or EIA (as the case may be), then the Department shall determine whether an IEE or EIA (as the case may be) of that Project shall be required and/or whether an updated, revised EMP shall be required, and then report to the Ministry.

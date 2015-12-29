@@ -1,0 +1,3 @@
+# Section 10
+IEE or EIA Type Projects funded with external aid which have been approved by the Parliament prior to the issuance of the Rules and which must be implemented within a predetermined period of time, and IEE or EIA Type Projects implemented by any ministry or government organization by itself or cooperatively or jointly with other organization, shall:
+a) if construction has already commenced prior to the issuance of the Rules, comply with Article 8 or shall, b) if construction has not yet commenced prior to the issuance of the Rules, be required to carry out an IEE or EIA as this Procedure may require and within the timeframe prescribed by the Department, and shall obtain the relevant ECC prior to the submission of such Project to the Cabinet.

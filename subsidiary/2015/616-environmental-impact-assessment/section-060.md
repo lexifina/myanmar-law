@@ -1,0 +1,2 @@
+# Section 60
+The EIA shall consider the views, concerns, and perceptions of stakeholders, communities and individuals that could be affected by the Project or who otherwise have an interest in the Project. The EIA shall include the results of consultations with the public, affected populations and other stakeholders on the environmental and social issues. The concerns raised during such consultations shall be considered in assessing impacts, designing mitigation measures, and in the development of management and monitoring plans.

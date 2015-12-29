@@ -1,0 +1,2 @@
+# Section 121
+Where, in the opinion of the Ministry, the Project Proponent is not in compliance with, or is likely not to comply with, its environmental and social obligations, the Ministry may take such enforcement actions as the Ministry thinks appropriate as are set out in any applicable law, including without limitation the right to suspend the Project operation, and the right of the Ministry to employ any qualified third party to correct such non-compliance at the Project Proponent's sole expense.

@@ -1,0 +1,4 @@
+# Section 34 Department
+The Project Proponent shall undertake the following public consultation process in regard to an IEE Type Project:
+a) Immediately upon commencement of the IEE, disclose relevant information about the proposed Project to the public and civil society through the Project or Project Proponent’s website(s) and local media, including by means of the prominent posting of legible sign boards at the Project site which are visible to the public, and comply with technical guidelines issued by the Ministry; and b) arrange the required complement of consultation meetings as advised by the Ministry, with local communities, potential PAPs, local authorities, community based organizations, and civil society, and provide appropriate and timely explanations in press conferences and media interviews.
+IEE Report Requirements
