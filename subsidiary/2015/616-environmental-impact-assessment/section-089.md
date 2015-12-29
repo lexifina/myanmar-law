@@ -1,0 +1,2 @@
+# Section 89
+The Project Proponent shall be required to carry out and submit for the Ministry's approval a new assessment (IEE or EIA, as the case may be) if substantial Project commencement has not occurred within two (2) years after obtaining the ECC, unless the Project Proponent has applied in writing providing reasons why it has not been able to commence substantial implementation of the Project, indicating what further period of time is needed before substantial commencement of the Project can take place, and the Ministry has in its discretion granted an extension.

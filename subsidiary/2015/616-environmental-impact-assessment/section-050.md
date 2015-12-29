@@ -1,0 +1,3 @@
+# Section 50
+As part of the Scoping, the Project Proponent shall ensure that the following public consultation and participation process is carried out:
+a) disclose information about the proposed Project to the public and civil society through posting on the Project or Project Proponent’s website(s) and local media, including by means of the prominent posting of legible sign boards and advertising boards at the Project site which are visible to the public; and b) arrange the required complement of consultation meetings as advised by the Ministry, with local communities, potential PAPs, local authorities, community based organizations, and civil society, and provide appropriate and timely explanations in press conferences and media interviews.

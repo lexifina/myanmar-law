@@ -1,0 +1,3 @@
+# Section 110
+Within ten (10) days of completing a monitoring report as contemplated in Article 108 and Article 109 in accordance with the EMP schedule, the Project Proponent shall make such report (except as may relate to National Security concerns) publicly available on the Project’s website, at public meeting places (e.g. libraries, community halls) and at the Project offices. Any organization or person may request a digital copy of a monitoring report and the Project shall, within ten (10) days of receiving such request, submit a digital copy via email or as may otherwise be agreed upon with the requestor.
+Monitoring and Inspection by the Ministry, Relevant Government Departments and Organizations

@@ -1,0 +1,2 @@
+# Section 114
+In carrying out any inspection, the Ministry may take photographs and make other audio and video recordings of any type, take soil, sediment, water, and air samples, and examine computers, copy documents including digital files, interview persons, and carry out any other investigation which the Ministry believes to be necessary or appropriate. The Ministry, as it deems necessary, may carry out such inspection in coordination with any other ministries.

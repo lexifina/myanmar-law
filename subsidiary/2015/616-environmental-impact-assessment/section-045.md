@@ -1,0 +1,2 @@
+# Section 45 The EIA process is outlined in the diagram in Annex 2
+The Project Proponent must appoint a registered Third Person or Organization to carry out the EIA investigation and reporting. Prior to commencement of the EIA, the Project Proponent shall inform the Department in writing as to the identity of the duly registered person(s) and/or organization it has selected to undertake the EIA investigation and reporting.

@@ -1,0 +1,2 @@
+# Section 26
+Notwithstanding any categorization set forth in Annex 1 ‘Categorization of Economic Activities for Assessment Purposes’, the Ministry reserves the right to change the type of the Project as necessary, if the Ministry determines that special circumstances so warrant to require a Project that would otherwise be required to complete and submit an IEE or an EIA or to exempt a Project from completing any

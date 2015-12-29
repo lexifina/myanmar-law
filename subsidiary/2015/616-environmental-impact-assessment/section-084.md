@@ -1,0 +1,3 @@
+# Section 84 Ministry in accordance with this Procedure
+All Projects and activities, whether categorized in Annex 1 ‘Categorization of Economic Activities for Assessment Purposes’ as requiring an IEE, an EIA, nor neither: (i) are obliged to obtain all required authorizations, permits, licenses and approvals and to comply with all applicable laws, regulations, procedures, ministerial directives, zoning, planning requirements, and other governmental requirements, and
+(ii) shall remain subject to any environmental and/or social conditions which the Ministry may impose as a condition to the commencement or continuation of construction or operation of that Project or activity.

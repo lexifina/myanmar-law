@@ -1,0 +1,3 @@
+# Section 113
+For purposes of monitoring and inspection, the Project Proponent:
+a) shall grant to the Ministry and/or its representatives, at any time during normal working hours, access to the Project’s offices and to the Project site and any other location at which the Project activities or activities related to the Project are performed; and b) from time to time as and when the Ministry may reasonably require, shall grant the Ministry access to the Project’s offices and to the Project site and any other location at which the Project activities or activities related to the Project are performed.

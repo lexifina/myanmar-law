@@ -1,0 +1,2 @@
+# Section 95
+In case of major changes in size, scope, location, layout, technology, risk associated with foreseeable Adverse Impacts, production methods or pollution prevention/ mitigation measures of the Project, or an expansion or second phase development is proposed, the Project Proponent shall notify the Ministry and provide supporting documentation of such changes within the timeframe as may be prescribed.

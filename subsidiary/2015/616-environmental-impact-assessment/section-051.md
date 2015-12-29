@@ -1,0 +1,3 @@
+# Section 51
+The Project Proponent shall prepare a Scoping Report either in the Myanmar language, or in the English language with an accompanying, accurate summary in the Myanmar language, with the following content:
+a) Executive Summary b) Context of the Project c) Overview of the Policy, Legal and Institutional Framework d) Project Description and Alternatives e) Description of the Environment together with maps in proper scale indicating all relevant features, images, aerial photos and satellite images f) Key Potential Environmental Impacts and Mitigation Measures g) Public Consultation and Disclosure h) Conclusions and Recommendations

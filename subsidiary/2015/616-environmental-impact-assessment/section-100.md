@@ -1,0 +1,2 @@
+# Section 100 Department in accordance with Ministry guidance for its review and approval
+The Project Proponent shall incorporate all relevant environmental commitments and requirements set forth in the EIA Report, Construction Phase EMP and/or Operational Phase EMP as the case may be, and in the ECC, applicable Emission Limit Values and Environmental Quality Standards, into detailed designs, construction contract specifications, and contracts on Project operations related to any part of the Project.

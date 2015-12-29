@@ -1,0 +1,3 @@
+# Section 102
+The Project Proponent shall bear full legal and financial responsibility for:
+a) all of the Project Proponent's actions and omissions and those of its contractors, subcontractors, officers, employees, agents, representatives, and consultants employed, hired, or authorized by the Project acting for or on behalf of the Project, in carrying out work on the Project; and b) PAPs until they have achieved socio-economic stability at a level not lower than that in effect prior to the commencement of the Project, and shall support programs for livelihood restoration and resettlement in consultation with the PAPs, related government agencies, and organizations and other concerned persons for all Adverse Impacts.

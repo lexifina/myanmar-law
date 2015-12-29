@@ -1,0 +1,2 @@
+# Section 7
+Projects that involve Involuntary Resettlement or which may potentially have an Adverse Impact on Indigenous People shall comply with specific procedures separately issued by the responsible ministries. Prior to the issuance of any such specific procedures, all such Projects shall adhere to international good practice (as accepted by international financial institutions including the World Bank Group and

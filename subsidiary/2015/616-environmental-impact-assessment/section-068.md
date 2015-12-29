@@ -1,0 +1,2 @@
+# Section 68
+If it is determined by the Ministry that the EIA Report does not satisfy requirements, then the Project Proponent shall be called upon by the Department to undertake the necessary amendments as directed by the Ministry. The Ministry shall deliver its final decision within ninety (90) working days of receipt of the EIA Report. In case of Complex Projects, or if the Ministry requires the EIA Report to be amended, then the timeline will be extended accordingly.

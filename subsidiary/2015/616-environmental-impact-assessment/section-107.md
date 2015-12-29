@@ -1,0 +1,2 @@
+# Section 107
+The Project Proponent shall notify and identify in writing to the Ministry any breaches of its obligations or other performance failures or violations of the ECC and the EMP as soon as reasonably possible and in any event, in respect of any breach which would have a serious impact or where the urgent attention of the Ministry is or may be required, within not later than twenty-four (24) hours, and in all other cases within seven (7) days of the Project Proponent becoming aware of such incident.
