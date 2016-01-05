@@ -1,0 +1,7 @@
+# Section 15
+(1) If the owner or master of a ship willfully evades or attempts to evade the payment of any light-dues, expenses or costs payable in respect of the ship under this Part of this Act, such person shall, on the maximum of five times the amount of the sum payable, under the order passed by the Master reasonable ground of willful commission, be liable to pay a fine from a minimum of three times to an Attendant or any officer with the approval of the Chief Executive Officer of the Myanmar Port Authority.
+(2) The person who dissatisfies with such order passed under sub-section (1) may appeal to the Ministry of Transport within 60 days from the date of such order.” ၁၃။
+မြန်ြာနိုင်ငံြီးမြတိုက်အက်ဥြဒေ ြုေ်ြ ၂၀၊ ြုေ်ြခွဲ(၁) ကို ဒအာက်ြါအတိုင်း အစားေိုးရြည်-“(1) The Master Attendant, at any time, and any officer of Lighthouse Division, if authorized in this behalf by a general or special order in writing of the Myanmar Port Authority may enter upon and inspect any local lighthouse and make such inquiries in respect there of or of the management there of as he thinks fit.” ၁၄။
+မြန်ြာနိုင်ငံြီးမြတိုက် အက်ဥြဒေ ြုေ်ြ ၂၁၊ ြုေ်ြခွဲ(၄)၊ ြုေ်ြ ၂၂ ၏ ဒခါင်းစဉ်၊ ဒေးဒခါင်းစဉ် နှင့် ြုေ်ြ ၂၂ တို့တွင် ြါရှိဒသာ “Government” ဆိုသည့်စကားရြ်ကို “Myanmar Port Authority” ဆိုသည့်စကားရြ်မြင့် အစားေိုးရြည်။
+၁၅။
+မြန်ြာနိုင်ငံြီးမြတိုက်အက်ဥြဒေ ြုေ်ြ ၂၂ ၏ ဒနာက်တွင် ြုေ်ြ ၂၃၊ ြုေ်ြ ၂၄ နှင့် ြုေ်ြ ၂၅ တို့ အမြစ် ဒအာက်ြါအတိုင်း မြည့်စွက်ရြည်-“Limitation of Lighthouse Area
