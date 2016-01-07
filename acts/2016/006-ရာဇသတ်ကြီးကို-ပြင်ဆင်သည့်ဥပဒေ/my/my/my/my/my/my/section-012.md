@@ -1,0 +1,2 @@
+# ပုဒ်မ ၁၂
+ရာဇသတ်ကြီးပုဒ်မ ၁၂၄-က တွင် ပါရှိသော “with transportation for life or any shorter term, to which fine may be added, or with imprisonment which may extend to three years, to which fine may be added, or with fine” ဆိုသည့် စကားရပ်ကို “with imprisonment for a term of twenty years, to which fine may be added, or with imprisonment which may extend to seven years, to which fine may be added, or with fine” ဆိုသည့် စကားရပ်ဖြင့် အစားထိုးရမည်။
