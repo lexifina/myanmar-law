@@ -1,0 +1,2 @@
+# ပုဒ်မ ၁၈
+ရာဇသတ်ကြီးပုဒ်မ ၁၃၇ တွင် ပါရှိသော “the Army, Navy or Air Force”ဆိုသည့် စကားရပ်ကို “the Defence Services” ဆိုသည့် စကားရပ်ဖြင့်လည်းကောင်း၊ ပုဒ်မ ၁၃၉ တွင်ပါရှိသော “the Myanmar Army Act, the Myanmar Naval Volunteer Reserve (Discipline) Act or the Myanmar Air Force (Discipline) Act, 1947,” ဆိုသည့်စကားရပ်တို့ကို “the Defence Services Act,1959” ဆိုသည့်စကားရပ်ဖြင့်လည်းကောင်း အသီးသီးအစားထိုးရမည်။
