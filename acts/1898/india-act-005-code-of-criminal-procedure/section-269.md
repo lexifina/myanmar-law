@@ -1,0 +1,4 @@
+# Section 269 President may order trials before Court of Session to be by jury
+(1) The President of the Union may, by order in the Gazette, direct that the trial of all offences, or of any particular class of offences, before any Court of Session, shall be by jury in any district, and may revoke or alter such order.
+(2) The President of the Union, by like order, may also declare that, in the case of any district in which the trial of any offence is to be by jury, the trial of such offences shall, if the Judge on application made to him or of his own motion so directs, be by jurors summoned from a special jury list, and may revoke or alter such order.
+(3) When the accused is charged at the same trial with several offences of which some are and some are not triable by jury, he shall be tried by jury for such of those offences as are triable by jury, and by the Court of Session [* * * * ] for such of them as are not triable by jury.

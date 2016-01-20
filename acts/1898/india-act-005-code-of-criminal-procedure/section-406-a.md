@@ -1,0 +1,2 @@
+# Section 406A Appeal from order made under section 488 or 489
+Any person aggrieved by an order made under section 488, directing him to pay maintenance on account of his wife or child, or rejecting an application for maintenance for a wife or child, or by order made under section 489, rejecting or allowing an application for alteration of a maintenance allowance, may appeal against such order to the Court of Session.

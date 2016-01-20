@@ -1,0 +1,4 @@
+# Section 197 Prosecution of Judges and public servants
+(1) When any person who is a Judge within the meaning of section 19 of the Penal Code, or when any Magistrate, or when any public servant who is not removable from his office save by or with the sanction of the President of the Union [or some higher authority], is accused of any offence alleged to have been committed by him while acting or purporting to act in the discharge of his official duty, no Court shall take cognizance of such offence except with the previous sanction of the President of the Union.
+Power of President as to prosecution.
+(2) The President of the Union may determine the person by whom, the manner in which, the offence or offences for which, the prosecution of such Judge, Magistrate or public servant is to be conducted, and may specify the Court before which the trial is to be held.

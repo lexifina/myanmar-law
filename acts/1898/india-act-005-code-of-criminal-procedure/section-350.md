@@ -1,0 +1,8 @@
+# Section 350
+(1) Whenever any Magistrate, after having heard and recorded the whole or any part of the evidence in an inquiry or a trial, ceases to exercise jurisdiction therein, and is succeeded by another Magistrate who has and who exercises such jurisdiction, the Magistrate so succeeding may act on the evidence so recorded by his predecessor, or partly recorded by his predecessor and partly recorded by himself; or he may re-summon the witnesses and recommence the inquiry or trial:
+Provided as follows:-
+{ a) in any trial the accused may, when the second Magistrate commences his proceedings, demand that the witnesses or any of them be re-summoned and re-heard;
+{b) the Supreme Court of the Union or a High Court of the Region or a High Court of the State or, in cases tried by Magistrate subordinate to the District Magistrate, the District Magistrate may, whether there be an appeal or not, set aside any conviction passed on evidence not wholly recorded by the Magistrates before whom the conviction was held, if such Court or District Magistrate is of opinion that the accused has been materially prejudiced thereby, and may order a new inquiry or trial.
+(2) Nothing in this section applies to cases in which proceedings have been stayed under section 346 or in which proceedings have been submitted to a superior Magistrate under section 349.
+{3) When a case is transferred under the provisions of this Code from one Magistrate to another, the former shall be deemed to cease to exercise jurisdiction therein and to be succeeded by the latter within the meaning of sub-section (1).
+<Amendment 20.01.2016>

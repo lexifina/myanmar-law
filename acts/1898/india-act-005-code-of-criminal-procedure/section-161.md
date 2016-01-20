@@ -1,0 +1,3 @@
+# Section 161 Examination of witnesses by police
+(1) Any police-officer making an investigation under this Chapter, or any police- officer not below such rank as the President of the Union may, by general or special order, prescribe in this behalf, acting on the requisition of such officer, may examine orally any person supposed to be acquainted with the facts and circumstances of the case.
+(2) Such person shall be bound to answer all questions relating to such case put to him by such officer, other than questions the answers to which would have a tendency to expose him to a criminal charge or to a penalty or forfeiture.

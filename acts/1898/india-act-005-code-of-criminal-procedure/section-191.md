@@ -1,0 +1,2 @@
+# Section 191 Transfer or commitment on application of accused
+When a Magistrate takes cognizance of an offence under sub-section (1), clause (c), of the preceding section, the accused shall, before any evidence is taken, be informed that he is entitled to have the case tried by another Court, and if the accused, or any of the accused if there be more than one, objects to being tried by such Magistrate, the case shall, instead of being tried by such Magistrate, be committed to the Court of Session or transferred to another Magistrate.

@@ -1,0 +1,6 @@
+# Section 435 Power to call for records of inferior Courts
+(1) The Supreme Court of the Union or a High Court of the Region or a High Court of the State or any District Court, may call for and examine the record of any proceeding before any inferior criminal Court situate within the local limits of its or his jurisdiction for the purpose of satisfying itself or himself as to the correctness, legality or propriety of any finding, sentence or order recorded or passed, and as to the regularity of any proceedings of such inferior Court and may, when calling for such record, direct that the execution of any sentence be suspended and, if the accused is in confinement, that he be released on bail or on his own bond pending the examination of the record.
+(2) If any Sub-divisional Magistrate acting under sub-section (1) considers that any such finding, sentence or order is illegal or improper, or that any such proceedings are irregular, he shall forward the record, with such remarks thereon as he thinks fit, to the District Magistrate.
+(3) * * * *
+(4) If an application under this section has been made either to the Sessions Judge or District Magistrate, no further application shall be entertained by the other of them.
+<Amendment 20.01.2016>

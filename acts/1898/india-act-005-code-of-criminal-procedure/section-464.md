@@ -1,0 +1,5 @@
+# Section 464 Procedure in case of accused being lunatic
+(1) When a Magistrate holding an inquiry or a trial has reason to believe that the accued is of unsound mind and consequently incapable of making his defence, the Magistrate shall inquire into the fact of such unsoundness, and shall cause such person to be examined by the Civil Surgeon of the district or such other medical officer as the President of the Union directs, and thereupon shall examine such surgeon or other officer as a witness, and shall reduce the examination to writing.
+(lA) Pending such examination and inquiry, the Magistrate may deal with the accused in accordance with the provisions of section 466.
+(2) If such Magistrate is of opinion that the accused is of unsound mind and consequently incapable of making his defence, he shall record a finding to that effect and shall postpone further proceedings in the case.
+Procedure in case of person committed before Court of Session or a High Court of the Region or a High Court of the State being lunatic.

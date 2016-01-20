@@ -1,0 +1,4 @@
+# Section 425 Order by High Court on appeal to be certified to lower Court
+(1) Whenever a case is decided on appeal by the Supreme Court of the Union or a High Court of the Region or a High Court of the State under this Chapter, it shall certify its judgement or order to the Court by which the finding, sentence or order appealed against was recorded or passed. If the finding, sentence or order was recorded or passed by a Magistrate other than the District Magistrate the certificate shall be sent through the District Magistrate.
+(2) The Court to which the Supreme Court of the Union or a High Court of the Region or a High Court of the State certifies its Judgment or order shall thereupon make such orders as are conformable to the judgment or order of the Supreme Court of the Union or a High Court of the Region or a High Court of the State, and, if necessary, the record shall be amended in accordance therewith.
+<Amendment 20.01.2016>

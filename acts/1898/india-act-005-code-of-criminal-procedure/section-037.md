@@ -1,0 +1,2 @@
+# Section 37 Additional powers conferrable on Magistrates
+In addition to his ordinary powers, any Sub-divisional Magistrate or any Magistrate of the first, second or third class may be invested by the President of the Union or the District Magistrate, as the case may be, with any powers specified in the fourth schedule as powers with which he may be invested by the President of the Union or the District Magistrate.

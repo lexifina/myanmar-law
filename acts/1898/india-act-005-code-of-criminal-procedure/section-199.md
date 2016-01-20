@@ -1,0 +1,3 @@
+# Section 199 Prosecution for adultery or enticing a married woman
+No Court shall take cognizance of an offence under section 497 or section 498 of the Penal Code, except upon a complaint made by the husband of the woman, or, in his absence, made with the leave of the Court by some person who had care of such woman on his behalf at the time when such offence was committed:
+Provided that, where such husband is under the age of eighteen years, or is an idiot or lunatic, or is from sickness or infirmity unable to make a complaint, some other person may, with the leave of the Court, make a complaint on his behalf.

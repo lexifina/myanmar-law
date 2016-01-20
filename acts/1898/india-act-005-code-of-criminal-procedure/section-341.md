@@ -1,0 +1,3 @@
+# Section 341 Procedure where accused does not understand proceedings
+If the accused, though not insane, cannot be made to understand the proceedings, the Court may proceed with the inquiry or trial; and, in the case of a Court other than a High Court of the Region or a High Court of the State, if such inquiry results in a commitment, or if such trial results in a conviction, the proceedings shall be forwarded to a High Court of the Region or a High Court of the State with a report of the circumstances of the case, and a High Court of the Region or a High Court of the State shall pass thereon such order as it thinks fit.
+<Amendment 20.01.2016> Power to examine the accused

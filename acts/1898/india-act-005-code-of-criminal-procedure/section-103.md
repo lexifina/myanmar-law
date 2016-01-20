@@ -1,0 +1,8 @@
+# Section 103 Search to be made in presence of witnesses
+(1) Before making a search under this Chapter, the officer or other person about to make it shall require two or more persons to attend and witness the search and may issue an order in writing to any inhabitant of the locality in which the place to be searched is situate so to do.
+(2) The search shall be made in their presence, and a list of all things seized in the course of such search and of the places in which they are respectively found shall be prepared by such officer or other person and signed by such witnesses, but no person witnessing a search under this section shall be required to attend the Court as a witness of the search unless specially summoned by it.
+Occupier of place searched may attend.
+(3) The occupier of the place searched, or some person on his behalf, shall be permitted to attend during the search, and, if present, shall be required to sign the list prepared under sub-section (2) in token of the correctness thereof, and a copy of the said list shall be delivered to such occupier or person by the officer or other person making the search.
+(4) When any person is searched under section 102, sub-section (3), a list of all things taken possession of shall be prepared, and a copy thereof shall be delivered to such person at his request.
+(5) Any person who, without reasonable cause, refuses or neglects to attend and witness a search under this section, when called upon to do so by an order in writing delivered or tendered to him, shall be deemed to have committed an offence under section 187 of the Penal Code.
+E.-Miscellaneous

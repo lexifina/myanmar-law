@@ -1,2 +1,1 @@
 # CHAPTER I
-Sections

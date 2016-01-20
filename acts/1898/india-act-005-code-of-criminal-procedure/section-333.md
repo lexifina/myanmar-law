@@ -1,0 +1,2 @@
+# Section 333 Power of Attorney-General to stay prosecution
+At any stage of any trial before the High Court under this Code, before the return of the verdict, the Attorney-General may, if he thinks fit, inform the Court on behalf of [the Government] that he will not further prosecute the defendant upon the charge; and thereupon all proceedings on such charge against the defendant shall be stayed, and he shall be discharged of and from the same. But such discharge shall not amount to an acquittal unless the presiding Judge otherwise directs.
