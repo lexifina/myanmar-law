@@ -1,0 +1,3 @@
+# Section 508A Execution of foreign commissions
+The provisions of sub-section (3) of section 503, and so much of sections 505 and 507 as relates to the execution of a commission and its return by the Magistrate to whom the commission is directed shall apply in respect of commissions issued by any Court, Judge or Magistrate exercising jurisdiction in any such country or place outside the Union of Myanmar as the Government may, by notification, specify in this behalf, and having authority under the law in force in that country or place to issue commissions for the examination of witnesses in relation to criminal matters, as they apply to commissions issued under sub-section (1) of section 503 or section 506.
+Deposition of medical witness.

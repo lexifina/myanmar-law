@@ -1,0 +1,2 @@
+# Section 40 Powers of officers appointed
+Whenever any person holding an office in the service of the Government who has been invested with any powers under this Code throughout any local area is appointed to an equal or higher office of the same nature within a like local area, he shall, unless the President of the Union otherwise directs, or has otherwise directed, exercise the same powers in the local area in which he is so appointed.

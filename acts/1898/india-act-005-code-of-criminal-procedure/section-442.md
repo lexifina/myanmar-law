@@ -1,0 +1,3 @@
+# Section 442 High Court's order to be certified to lower Court or Magistrate
+When a case is revised under this Chapter by the Supreme Court of the Union or a High Court of the Region or a High Court of the State or a Court of the Self-Administered Division or a Court of the Self-Administered Zone or a District Court, it shall, in manner hereinbefore provided by section 425, certify its decision or order to the Court by which the finding, sentence or order revised was recorded or passed, and the Court or Magistrate to which the decision or order is so certified shall thereupon make such orders as are conformable to the decision so certified; and, if necessary, the record shall be amended in accordance therewith.
+<Amendment 20.01.2016>

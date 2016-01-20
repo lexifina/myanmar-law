@@ -1,0 +1,4 @@
+# Section 77 Warrants to whom directed
+(1) A warrant of arrest shall ordinarily be directed to one or more police-officers; but the Court issuing such a warrant may, if its immediate execution is necessary and no police-officer is immediately available, direct it to any other person or persons; and such person or persons shall execute the same.
+Warrants to serveral persons.
+(2) When a warrant is directed to more officers or persons than one, it may be executed by all, or by any one or more, of them.

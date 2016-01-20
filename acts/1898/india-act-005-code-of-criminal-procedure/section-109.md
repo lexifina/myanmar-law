@@ -1,0 +1,4 @@
+# Section 109 Security for good behaviour from vagrants and suspected persons
+Whenever a District Magistrate, Sub-divisional Magistrate or Magistrate of the first class receives information-
+(a) that any person is taking precautions to conceal his presence within the local limits of such Magistrate's jurisdiction, and that there is reason to believe that such person is taking such precautions with a view to committing any offence, or
+(b) that there is within such limits a person who has no ostensible means of subsistence, or who cannot give a satisfactory account of himself, such Magistrate may, in manner hereinafter provided, require such person to show cause why he should not be ordered to execute a bond, with sureties, for his good behaviour for such period, not exceeding one year, as the Magistrate thinks fit to fix.

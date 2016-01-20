@@ -1,0 +1,5 @@
+# Section 211 List of witnesses for defence on trial
+(1) When the charge has been read and explained to him, the accused shall be required to state forthwith whether he desires to give evidence on his own behalf and whether he desires to call witnesses, and the Magistrate shall warn him in the manner required by sub-section (1) of section 342.
+(2) If the accused states that he desires to call witnesses, he shall be required at once to give in, orally or in writing, a list of the persons, and their occupations and addresses, whom he wishes to be summoned to give evidence on his trial.
+Further list.
+(3) The Magistrate may, in his discretion, allow the accused to give in any further list of witnesses at a subsequent time; and nothing in this section shall be deemed to preclude the accused from giving, at any time before his trial, to the Clerk of the Court a further list of persons whom he wishes to be summoned to give evidence on such trial: provided that nothing in this sub-section shall entitle the accused to require that any person named in such subsequent list shall be summoned and examined at such trial.

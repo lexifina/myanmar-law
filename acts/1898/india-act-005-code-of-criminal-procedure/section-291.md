@@ -1,0 +1,2 @@
+# Section 291 Right of accused as to examination and summoning of witnesses
+The accused shall be allowed to examine any witness not previously named by him, if such witness is in attendance; but he shall not, except as provided in sections 211 and [228], be entitled of right to have any witness summoned, other than the witnesses named in the list delivered to the Magistrate by whom he was committed for trial.

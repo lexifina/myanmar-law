@@ -1,0 +1,3 @@
+# Section 198 Prosecution for breach of contract, defamation and offences against marriage
+No Court shall take cognizance of an offence falling under Chapter XIX or Chapter XXI of the Penal Code, or under sections 493 to 496 (both inclusive) of the same Code, except upon a complaint made by some person aggrieved by such offence:
+Provided that, where the person so aggrieved is a woman who, according to the customs and manners of the country, ought not to be compelled to appear in public, or where such person is under the age of eighteen years or is an idiot or lunatic, or is from sickness or infirmity unable to make a complaint, some other person may, with the leave of the Court, make a complaint on his or her behalf.

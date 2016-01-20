@@ -1,0 +1,3 @@
+# Section 188 Liability of citizens of the Union for offences committed out of the Union of Myanmar
+When a citizen of the Union commits an offence at any place without and beyond the limits of the Union of Myanmar, he may be dealt with in respect of such offence as if it had been committed at any place within the Union of Myanmar at which he may be found:
+Provided that any proceedings taken against any person under this section which would be a bar to subsequent proceedings against such person for the same offence if such offence had been committed in the Union of Myanmar shall be a bar to further proceedings against him under the Myanmar Extradition Act in respect of the same offence in any territory beyond the limits of the Union of Myanmar.

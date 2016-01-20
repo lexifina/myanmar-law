@@ -1,4 +1,4 @@
-# Section 14 District Magistrate
+# Section 14 Special Magistrates
 (1) The President of the Union may confer upon any person all or any of the powers conferred or conferrable by or under this Code on a Magistrate of the first, second or third class in respect to particular cases or to a particular class or particular classes of cases, or in regard to cases generally in any local area.
 (2) Such Magistrates shall be called Special Magistrates, and shall be appointed for such term as the President of the Union may by general or special order direct.
 (3) The President of the Union may delegate, with such limitations as he thinks fit, to any [District Magistrate] the powers conferred by sub-section (1).

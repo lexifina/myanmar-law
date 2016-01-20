@@ -1,0 +1,4 @@
+# Section 532 When irregular commitments may be validated
+(1) If any Magistrate or other authority purporting to exercise powers duly conferred, which were not so conferred, commits an accused person for trial before a Court of Session or a High Court of the Region or a High Court of the State, the Court to which the commitment is made may, after perusal of the proceedings, accept the commitment if it considers that the accused has not been injured thereby, unless during the inquiry and before the order of commitment objection was made on behalf either of the accused or of the prosecution to the jurisdiction of such Magistrate or other authority.
+(2) If such Court considers that the accused was injured, or if such objection was so made, it shall quash the commitment and direct a fresh inquiry by a competent Magistrate.
+<Amendment 20.01.2016>

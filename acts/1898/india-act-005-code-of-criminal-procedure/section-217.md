@@ -1,0 +1,4 @@
+# Section 217 Bond of complainants and witnesses
+(1) Complainants and witnesses for the prosecution and defence, whose attendance before the Court of Session or High Court is necessary and who appear before the Magistrate, shall execute before him bonds binding themselves to be in attendance when called upon at the Court of Session or High Court to prosecute or to give evidence, as the case may be.
+Detention in custody in case of refusal to attend or to execute bond.
+(2) If any complainant or witness refuses to attend before the Court of Sessions or High Court or execute the bond above directed, the Magistrate may detain him in custody until he executes such bond, or until his attendance at the Court of Session or High Court is required, when the Magistrate shall send him in custody to the Court of Session or High Court, as the case may be.

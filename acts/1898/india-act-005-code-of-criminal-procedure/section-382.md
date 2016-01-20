@@ -1,0 +1,3 @@
+# Section 382 Postponement of capital sentence or pregnant woman
+If a woman sentenced to death is found to be pregnant, the Supreme Court of the Union shall order the execution of the sentence to be postponed, and may, if it thinks fit, commute the sentence to transportation for life or imprisonment for life or imprisonment for a term of unlimited period or imprisonment for a term of twenty years as provided in the relevant Law.
+<Amendment 20.01.2016> Execution of sentences of transportation or imprisonment for life or imprisonment for a term of unlimited period or imprisonment for a term of twenty years as provided in the relevant Law or imprisonment in other cases.

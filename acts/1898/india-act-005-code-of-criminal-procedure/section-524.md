@@ -1,0 +1,3 @@
+# Section 524 Procedure where no claimant appears within six months
+(1) If no person within such period establishes his claim to such property, and if the person in whose possession such property was found is unable to show that it was legally acquired by him, such property shall be at the disposal of the Government, and may be sold under the orders of the District Magistrate or Sub-divisional Magistrate, or of a Magistrate of the first class empowered by the President of the Union in this behalf.
+(2) In the case of every order passed under this section, an appeal shall lie to the Court to which appeals against sentences of the Court passing such order would lie.

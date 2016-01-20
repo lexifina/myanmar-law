@@ -1,0 +1,2 @@
+# Section 290 Defence
+The accused or his pleader may then open his case, stating the facts or law on which he intends to rely, and making such comments as he thinks necessary on the evidence for the prosecution. The accused shall then give evidence, if he desires to give evidence, on his own behalf, and after his examination, cross-examination and re-examination (if any) he shall examine his witnesses (if any), and after their cross-examination and re-examination (if any) he may sum up his case.

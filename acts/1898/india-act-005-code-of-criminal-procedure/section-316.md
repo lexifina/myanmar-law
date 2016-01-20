@@ -1,0 +1,2 @@
+# Section 316 Summoning jurors outside the place of sitting of the High Court
+Whenever the High Court has given notice of its intention to hold sittings at any place outside Yangon for the exercise of its original criminal jurisdiction, the Court of Session at such place shall, subject to any direction which may be given by the High Court, summon a sufficient number of jurors from its own list, in the manner hereinafter prescribed for summoning jurors to the Court of Session.

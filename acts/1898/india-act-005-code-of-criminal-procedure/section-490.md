@@ -1,0 +1,2 @@
+# Section 490 Enforcement or order of maintenance
+A copy of the order of maintenance shall be given without payment to the person in whose favour it is made, or to his guardian, if any, or to the person to whom the allowance is to be paid; and such order may be enforced by any Magistrate in any place where the person against whom it is made may be, on such Magistrate being satisfied as to identity of the parties and the non-payment of the allowance due.

@@ -1,0 +1,3 @@
+# Section 293 View by jury
+(1) Whenever the Court thinks that the jury [* * * *] should view the place in which the offence charged is alleged to have been committed, or any other place in which any other transaction material to the trial is alleged to have occurred, the Court shall make an order to that effect, and the jury [* * * * ] shall be conducted in a body, under the care of an officer of the Court, to such place, which shall be shown to them by a person appointed by the Court.
+(2) Such officer shall not, except with the permission of the Court, suffer any other person to speak to, or hold any communication with, any of the jury [* * * * ], and, unless the Court otherwise directs, they shall, when the view is finished, be immediately conducted back into Court.

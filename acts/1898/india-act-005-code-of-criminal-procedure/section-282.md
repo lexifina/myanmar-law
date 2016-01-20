@@ -1,0 +1,3 @@
+# Section 282 Procedure when juror cases of attend, etc
+(1) If, in the course of a trial by jury at any time before the return of the verdict, any juror, from any sufficient cause, is prevented from attending throughout the trial, or if any juror absents himself and it is not practicable to enforce his attendance, or if it appears that any juror is unable to understand the language in which the evidence is given or, when such evidence is interpreted, the language in which it is interpreted, a new juror shall be added, or the jury shall be discharged and a new jury chosen.
+(2) In each of such cases the trial shall commence anew.

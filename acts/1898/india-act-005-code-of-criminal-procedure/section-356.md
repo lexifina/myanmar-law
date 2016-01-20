@@ -1,0 +1,2 @@
+# Section 356 Record in other cases
+In all other trials before Courts of Session and Magistrates, and in all inquiries under Chapters XII and XVIII, the evidence of each witness shall be taken down in writing in open Court, in the language of the Court [* * * * ], by the Judge or Magistrate or from his dictation and under his personal direction and superintendence, and shall be signed by the Judge or Magistrate.

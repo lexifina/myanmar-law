@@ -1,0 +1,3 @@
+# Section 351 Detention of offenders attending Court
+(1) Any person attending a criminal Court, although not under arrest or upon a summons, may be detained by such Court for the purpose of inquiry into or trial of any offence of which such Court can take cognizance and which, from the evidence, may appear to have been committed, and may be proceeded against as though he had been arrested or summoned.
+{2)When the detention takes place in the course of an inquiry under Chapter XVIII or after a trial has been begun, the proceedings in respect of such person shall be commenced afresh, and the witnesses re-heard.

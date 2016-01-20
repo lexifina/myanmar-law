@@ -1,0 +1,4 @@
+# Section 436 Power to order inquiry
+On examining any record under section 435 or otherwise, the Supreme Court of the Union or a High Court of the Region or a High Court of the State or the District Judge may direct the District Court by himself or by any of the Magistrates subordinate to him to make, and the District Court may himself make or direct any subordinate Magistrate to make, further inquiry into any complaint which has been dismissed under section 203 or sub-section (3) of section 204, or into the case of any person accused of an offence who has been discharged;
+Provided that no Court shall make any direction under this section for inquiry into the case of any person who has been discharged unless such person has had an opportunity of showing cause why such direction should not be made.
+<Amendment 20.01.2016>

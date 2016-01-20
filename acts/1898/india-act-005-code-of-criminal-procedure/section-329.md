@@ -1,0 +1,2 @@
+# Section 329 When Government or Railway servant may be excused
+When any person summoned to serve as a juror [* * * *] is in the service of the Government or of a Railway Administration the Court to serve in which he is so summoned may excuse his attendance if it appears on the representation of the head of the office in which he is employed that he cannot serve as a juror [* * * * ] without inconvenience to the public.

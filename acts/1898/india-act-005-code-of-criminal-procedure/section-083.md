@@ -1,0 +1,3 @@
+# Section 83 Warrant forwarded for execution outside jurisdiction
+(1) When a warrant is to be executed outside the local limits of the jurisdiction of the Court issuing the same, such Court may, instead of directing such warrant to a police-officer, forward the same by post or otherwise to any Magistrate or District Superintendent of Police within the local limits of whose jurisdiction it is to be executed.
+(2) The Magistrate or District Superintendent to whom such warrant is so forwarded shall endorse his name thereon and, if practicable, cause it to be executed in manner hereinbefore provided within the local limits of his jurisdiction.

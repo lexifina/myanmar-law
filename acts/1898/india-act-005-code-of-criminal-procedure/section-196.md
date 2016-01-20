@@ -1,0 +1,2 @@
+# Section 196 Prosecution for offences against the State and for offences relating to elections
+No Court shall take cognizance of any offence punishable under Chapter VI or VIB or IXA of the Penal Code {except section 127, section 171F, so far as it relates to the offence of personation, and section 171J), or punishable under section 108A, or section 153A, or section 294A of the same Code, unless upon complaint made by order of or under authority from the President of the Union or some officer empowered by the President of the Union in this behalf.

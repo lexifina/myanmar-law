@@ -1,0 +1,2 @@
+# Section 350A Changes in constitution of Benches
+No order or judgment of a Bench of Magistrates shall be invalid by reason only of a change having occurred at any stage of the inquiry or trial in the number of Magistrates sitting on the Bench, if the Bench by which such order or judgment is passed is duly constituted under section 15 and the rules made under section 16 and the Magistrates constistuting the same have been present on the Bench throughout the proceedings.
