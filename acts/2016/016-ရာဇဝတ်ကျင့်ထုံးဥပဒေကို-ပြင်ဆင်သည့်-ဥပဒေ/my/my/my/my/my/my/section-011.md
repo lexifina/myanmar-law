@@ -1,0 +1,3 @@
+# ပုဒ်မ ၁၁
+ရာဇဝတ်ကျင့်ထုံးဥပဒေ ပုဒ်မ ၁၂၃၊ ပုဒ်မခွဲ (၃-ခ) တွင်ပါရှိသော “Additional Sessions Judge” ဆိုသည့်စကားရပ်ကို “Additional District Judge”ဆိုသည့် စကားရပ်ဖြင့် လည်းကောင်း၊
+“Assistant Sessions Judge” ဆိုသည့်စကားရပ်ကို “Deputy District Judge” ဆိုသည့် စကားရပ်ဖြင့် လည်းကောင်း၊ ပုဒ်မ ၄၁၀ ၌ ပါရှိသော “Additional Sessions Judge” ဆိုသည့် စကားရပ်ကို “Additional District Judge or Deputy District Judge” ဆိုသည့်စကားရပ်ဖြင့် လည်းကောင်း၊ ပုဒ်မ ၅၅၉၊ ပုဒ်မခွဲ (၃) ၌ပါရှိသော “Additional or Assistant Sessions Judge” ဆိုသည့် စကားရပ်ကို “Additional District Judge or Deputy District Judge”ဆိုသည့် စကားရပ်ဖြင့်လည်းကောင်း အသီးသီးအစားထိုးရမည်။
