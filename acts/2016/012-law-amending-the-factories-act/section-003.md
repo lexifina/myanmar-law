@@ -1,0 +1,13 @@
+# Section 3 Development Board”
+In section 2 of the Factories Act, 1951:
+(a) the expression “a person who has not attained fifteen years of age” in subsection (a) shall be substituted by the expression “a person who has attained fourteen years of age but not sixteen years of age permitted for employment by a registered medical practitioner”;
+(b) the expression “a person who has attained fifteen years of age but not eighteen years of age” in subsection (b) shall be substituted by the expression “a person who has attained sixteen years of age but not eighteen years of age”;
+(c) the expression “letter printing” in clause (dd) of subsection (k) shall be substituted by the expression “printing process” and after that expression, the expression “copy business” shall be inserted;
+The Law Amending the Factories Act, 1951
+(d) after the expression “vessel” in clause (ee) of subsection (k),the expression “any other kind of vehicles” shall be inserted;
+(e) after clause (ee) of subsection (k), clause (ff) and clause (gg) shall be inserted as follows:
+“(ff) construction, reconstruction, repair, refitting, finishing or managing to reuse of electrical and electronic technological appliances;
+(gg) testing, manufacturing, mixing, packaging, and transferring of chemicals and its related business”;
+(f) the expression “but does not include any person solely employed in a clerical capacity in any room or place where no manufacturing process is being carried out” in subsection (l) shall be substituted by the expression “In this expression, supervisor, security, driver, cleaner, cook, postman, gardener and general worker employed in a place whether or not where manufacturing process is concerned are also included”.
+(g) subsection (m) shall be substituted as follows:
+“(m) Factory means any premises and any building therein, on which five or more workers are working, or were working on any day of the preceding twelve months, and in any part of which a manufacturing process is being carried on with the aid of power or is ordinarily so carried on. And it includes premises and any building therein, on which ten or more workers are working, or were working on any day of the preceding twelve months, and in any part of which a manufacturing process is being carried on without the aid of power or is ordinarily so carried on. Moreover, it also includes motorcar repair service, motorcar painting service, and press and oil mill employing more than one worker. If necessary, Ministry of Labour, Employment and Social Security may stipulate other work site as a factory by issuing a notification. A mine under the Myanmar Mines Law is, however, not included.
