@@ -1,0 +1,2 @@
+# Section 5
+The Registration Board shall direct the Department to carry out the analysis of pesticide or active ingredient submitted with the application under sub-section (a) of Section 14 for determining whether or not the percentage of active ingredient meets the potency according to the instruction and to carry out bio-efficacy trial in the cultivation field whether or not the pesticide is effective in suppressing the pest.
