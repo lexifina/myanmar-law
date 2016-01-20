@@ -1,0 +1,2 @@
+# ပုဒ်မ ၂၈
+ရာဇဝတ်ကျင့်ထုံးဥပဒေ ပုဒ်မ ၄၃၉၊ ပုဒ်မခွဲ(၁)၊ ပုဒ်မခွဲ(၄)နှင့် ပုဒ်မ ၄၄၂ တို့တွင် ပါရှိသော “the High Court, the State or Divisional Court ” ဆိုသည့်စကားရပ်ကို “the Supreme Court of the Union or a High Court of the Region or a High Court of the State or a Court of the Self-Administered Division or a Court of the Self-Administered Zone or a District Court” ဆိုသည့်စကားရပ်ဖြင့် အသီးသီးအစားထိုးရမည်။
