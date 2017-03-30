@@ -1,0 +1,2 @@
+# Section 71
+Within 15 Working Days of receipt of the Endorsement application subject to rule 70, the Commission or relevant State or Regional Committee may reject it if it is considered to be incomplete, ineligible for approval or on other relevant grounds. If an application for an Endorsement is rejected the Commission or relevant State or Regional Committee will give the Investor notice of the rejection and an explanation of the grounds of rejection within a further [5] Working Days. If the Endorsement application is not rejected it will be deemed to be accepted.

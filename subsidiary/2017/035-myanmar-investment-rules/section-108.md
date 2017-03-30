@@ -1,0 +1,3 @@
+# Section 108
+Unless prior Approval is granted by the Commission, if the machinery, equipment, instruments, machinery components, spare parts and construction materials covered by the Tax Incentive comprising a customs duty exemption under section 77(a) and(d) are used for any other purpose than the construction or implementation of the Investment, the Investor is required to pay all applicable customs duties which would have been payable but for being granted the Tax Incentive comprising the customs duty exemption. The Commission may impose any administrative penalties prescribed under section 85 of the Law on the Investor.
+Unofficial Translation

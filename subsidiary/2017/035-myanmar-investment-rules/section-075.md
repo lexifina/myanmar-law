@@ -1,0 +1,2 @@
+# Section 75
+Endorsement applications will lapse if the information requested from the Investor by the Commission or relevant State or Regional Committee is not provided within [20] Working Days from the date that it was requested, or such extended timeframe as may be approved by the Commission. If the Endorsement application lapses an Investor who wishes to apply for Unofficial Translation Land Authorizations or Tax Incentive will need to re-submit the Endorsement application and pay the correct Application Fee.

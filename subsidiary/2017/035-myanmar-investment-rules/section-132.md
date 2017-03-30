@@ -1,0 +1,3 @@
+# Section 132 Authorisation
+If the type of land which does not locate in a designed zone, does not match with the primary objective of the proposed Investment, the recommendations of the relevant State or Region Authority shall be obtained. The relevant Region or State Authority deems that it is appropriate to carry out the proposed Investment on such land, it may grant the Investor Land Rights Authorization even though the type of land does not match with the primary objective of the proposed Investment. Such grant shall not be regarded as the exemption from the obligations of the relevant laws.
+Unofficial Translation

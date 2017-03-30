@@ -1,0 +1,2 @@
+# Section 159
+Pursuant but without limitation to section 25(j) of the Law, the Commission may engage an independent contractor, advisor or other third party service provider to assist it in performing its duties and functions under the Law and these Rules. This rule does not permit the Commission to delegate any of its powers or authorities to such an independent contractor, advisor or other third party service provider.

@@ -1,0 +1,2 @@
+# Section 27
+Without limiting any other power or rule, the Commission may prescribe minimum investment criteria to be satisfied before an Investment is eligible to receive a Tax Incentive and may prescribe a maximum value of Tax Incentives that may be granted to any Investment, Promoted Sector or generally in any period. The eligibility criteria could include a minimum cash investment that must be made as a proportion of the total investment amount.

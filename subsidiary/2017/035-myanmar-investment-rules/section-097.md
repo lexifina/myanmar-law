@@ -1,0 +1,2 @@
+# Section 97
+Tax Incentives comprising customs duty exemptions or relief under section 77(b) of the Law may only be granted if at least 80% of the income expected to be earned from the Investment is in foreign currency from exports, and may be granted on a pro-rata basis based on the percentage of income in excess of this amount expected to be earned from the Investment in foreign currency from exports.

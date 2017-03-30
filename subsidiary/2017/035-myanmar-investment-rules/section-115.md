@@ -1,0 +1,2 @@
+# Section 115 Tax Incentive granted to the Investor
+The Commission may revoke an Approval if in the Commission’s reasonable opinion, the Approval has been obtained through fraud or other misleading conduct or the Investment has not been carried out substantially in accordance with the Application. Without limiting the application of other laws, the Investor whose Approval has been revoked must repay all Tax Incentive granted to it.

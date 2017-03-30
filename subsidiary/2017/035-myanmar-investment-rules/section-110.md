@@ -1,0 +1,2 @@
+# Section 110
+If a Tax Incentive comprising a custom duty exemption is granted under section 77(b) of the Law and the percentage of income actually earned in foreign currency from exports in an assessment period is less than the expectation stated in the Tax Incentive Application, the customs duty exemption will be reduced to a pro-rata exemption based on the actual earnings from exports in that period, and the Investor will be required to repay any excess customs duties which were incorrectly exempted under the Tax Incentive Approval.
