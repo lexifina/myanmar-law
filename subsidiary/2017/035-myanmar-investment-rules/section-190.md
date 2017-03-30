@@ -1,0 +1,2 @@
+# Section 190
+An Investor to whom section 65(q) of the Law applies shall Submit confirmation of its compliance with the applicable requirements of the Environmental Conservation Law, rules and environmental impact assessment procedures to undertake, obtain and implement an initial environmental examination, assessment, certificate and management plan as those requirements are met. The approval of the Commission for continuation of the Investment shall base on its compliance.

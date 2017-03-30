@@ -1,0 +1,2 @@
+# Section 222
+The Commission may remove an Investor, Associate or other named person from the blacklist referred to in section 85(a)(v) if the Commission believes it is in the interests of the Union to do so and the Investor, Associate or other named person (as applicable) has demonstrated to the reasonable satisfaction of the Commission that a further contravention and any other significant breach of the Law is unlikely to occur.

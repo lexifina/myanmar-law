@@ -1,0 +1,2 @@
+# Section 6
+For the purpose of section 36(d) of the Law, an Investment is taken to use state-owned land and buildings if an Authority has the land, building or relevant land rights and is authorised to transfer or deal in such land, building or rights in the capacity of an owner or occupier. It does not include land use rights arising from the grant, alteration or other administration of land rights pursuant to a statutory land administration process within the responsibility of the

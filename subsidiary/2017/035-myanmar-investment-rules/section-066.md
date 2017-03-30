@@ -1,0 +1,2 @@
+# Section 66
+For the purposes of rule 64 (g), in assessing whether the Investor is of good character and business reputation the Commission may consider (without limitation) whether the Investor or any Associate with an involvement or interest in the Investment has committed an offence or other contravention of the law of the Union or another jurisdiction, including any environmental, labour, tax, anti-bribery and corruption or human rights law.

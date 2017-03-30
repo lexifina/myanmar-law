@@ -1,0 +1,2 @@
+# Section 86
+The Commission Office may require the Investor to provide more information relevant to the Tax Incentive Application at any stage of the assessment process. The Investor must provide within [20] Working Days from the date that it was requested, or such extended timeframe as may be approved by the Commission. If the Investor fails to submit the information within such timeline, the Commission may reject the Tax Incentive application.

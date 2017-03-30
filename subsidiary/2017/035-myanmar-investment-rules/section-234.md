@@ -1,0 +1,2 @@
+# Section 234
+The Law and these Rules do not apply to Investments made under the Special Economic Zone Law, or to Investors in respect of such Investments. However, if an Investor who has or is enjoying the Tax Incentives under the Permit or Endorsement of the Commission is desirous to move its Investment into the Special Economic Zone, the Tax Incentives that have already been enjoyed by the Investor must be set off.

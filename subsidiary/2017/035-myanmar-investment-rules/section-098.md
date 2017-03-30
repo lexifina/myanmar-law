@@ -1,0 +1,2 @@
+# Section 98
+Tax Incentives comprising a reimbursement of customs duty under section 77(c) of the Law will be calculated by the Commission on a pro-rata basis of the entire custom duties paid by the Investor based on the proportion of income from the Investment earned in foreign currency from exports. The reimbursement can be applied for at the end of an assessment year for the custom duties paid in the assessment year. The reimbursement may be in the form of a customs duties credit which can be offset against future customs duties to be paid by the Investor.

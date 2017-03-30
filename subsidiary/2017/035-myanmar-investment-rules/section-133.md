@@ -1,0 +1,2 @@
+# Section 133
+Where the land ownership is revealed with regard to the land to be used for Investment, if the land title is not owned by the Investor or the current owner, the Investor can submit the sound ownership documents. The Commission shall accept the submission of such land ownership documents if it reasonably believes that they are true. If the land to be used for Investment is under the process of land grant application, the evidence shall be submitted.
