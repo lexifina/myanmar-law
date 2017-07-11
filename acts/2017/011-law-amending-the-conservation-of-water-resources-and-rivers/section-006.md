@@ -1,0 +1,12 @@
+# Section 6
+In section 6 of the Conservation of Water Resources and Rivers Law:
+(a) Sub-section (a), sub-section (c) and sub-section (g) shall be substituted as follows:
+“(a) granting permission after examining on the application of river utilization permit for the construction of bank protection structure, the construction of waterway training structure, switchback, dockyard, wet dockyard and water-tight dockyard, building of jetty, landing road and landing stage, vessel landing by drainage, drainage, and for other works other than agricultural and husbandry works in the river-creek boundary, bank boundary and waterfront boundary.
+(c) giving recommendation to the relevant government department and organization after examining on the application for construction and repairing of buildings and bridges in the river-creek boundary, bank boundary and waterfront boundary.
+(g) giving recommendation to the relevant government department and organization after examining as to whether or not the waterways of the rivers-creeks, river-creek boundary, bank boundary and waterfront boundary can be affected adversely, on the application to grant permit for sand excavating, sand suction, sand dredging, rivers shingle suction and creek shingle production for commercial purposes in the river-creek boundary, bank boundary and waterfront boundary.”
+(b) After sub-section (g), sub-section (g-1) shall be inserted as follows:
+“(g-1) giving recommendation to the relevant government department and organization after examining as to whether or not the waterways of the rivers-creeks, river-creek boundary, bank boundary and waterfront boundary can be affected adversely, on the application to grant permit for gold panning, gold mineral dredging or extracting resources, and implementation of water related works by various means.”
+(c) The expression “in rivers and creeks” contained in sub-section (h) shall be deleted.
+(d) After sub-section (h), sub-section (i) and sub-section (j) shall be inserted as follows:
+“(i) granting permission after examining on the application for land utilization permit to carry out fish, prawn, crab, soft-shell crab and other husbandry works for commercial purposes in the river-creek boundary, bank boundary and waterfront boundary.
+(j) managing the land area, with the direction of the Ministry, obtained from expanding and land reclamation in the rivers and creeks due to conservation works of water resources and rivers along the river-creek boundary, bank boundary and waterfront boundary.”
