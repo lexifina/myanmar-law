@@ -1,0 +1,2 @@
+# Section 35
+Whoever attempts to violate any prohibitions of sections 30, 31 or 32 or any rules issued under this Law shall, on conviction, be punished with imprisonment not exceeding three years or with a fine or with both. If an offender is a foreigner or a person who relates to the interests of a foreign country, he shall pay a fine determined by the court with foreign currency in accordance with prescribed foreign currency exchange rate.

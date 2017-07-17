@@ -1,0 +1,2 @@
+# Section 34
+Whoever abets in violation of any prohibitions of sections 30, 31 or 32 or any rules issued under this law shall, on conviction, be punished with a fine as prescribed in original offence. If an offender is a foreigner or a person who relates to the interests of foreign country, he shall pay a fine determined by the court with foreign currency in accordance with prescribed currency exchange rate.
