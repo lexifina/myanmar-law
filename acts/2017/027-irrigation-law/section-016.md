@@ -1,0 +1,2 @@
+# Section 16
+If the persons using water courses encounter the lack of places to dispose sediment and cost a lot due to the facts that there are a lot of water courses adjacent to each other, running for a long distance and very close to each other, they may report it to the District Canal Officer. The District Canal Officer shall inspect on such report and may decide to join or substitute and improve the water courses.
