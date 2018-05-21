@@ -1,0 +1,6 @@
+# Section 23
+(a) The Director General may, with the approval of the Ministry, issue a permit for the export of wild animals or wild plants permitted for breeding or for cultivating commercially or any parts, derivatives or products thereof;
+(b) The Director General may, with the approval of the Ministry, endorse for import, export or re‐export of animals or plants regulated for international trade or any parts, derivatives or products thereof;
+(c) The applicant who asks the endorsement under sub section (a) and (b) shall pay the fee for inspection, permit fee or other costs as prescribed by the Forest Department;
+(d) The Forest Officer assigned by the Director General may permit the removal of wild animals and wild plants allowed for hunting, collecting, commercial breeding or farming or any parts, derivatives or products thereof, beyond the respective township boundaries;
+(e) Government Departments or Government Organizations which have authorization for issuing permits or licenses shall issue such licenses or permits to those who received the endorsement prescribed in sub‐section (b) of section 23 to import, export or re‐export the animals and plants regulated for international trade or any parts, derivates or products thereof.

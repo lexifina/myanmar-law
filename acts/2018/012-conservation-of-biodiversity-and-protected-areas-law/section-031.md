@@ -1,0 +1,7 @@
+# Section 31
+(a) A person who possessed as a souvenir or wore as a traditional custom any part of a completely protected wild animal, prior to the Protection of Wildlife and Protected Areas Law (The State Law and Order Restoration Council Law No. 6/94), shall register at the relevant Township Forest Department in the manner prescribed by the Ministry.
+(b) With the exception of a person who inherits under a traditional custom from a person registered under sub‐section (a), a person who has received in any manner, shall register at the relevant Township Forest Department in the manner prescribed by the Ministry.
+(c) For the purpose of research of a completely protected wild animal, in‐country or foreign government department, a government organization or a non‐governmental organization or an individual, which has been permitted to capture or possess such animal for the purposes of research under sub‐section (a) of section 21, after this Law enters into force, desires to possess any part thereof to conduct research or to keep as a souvenir, shall register at the Ministry in the manner prescribed.
+(d) A person who has received permission to breed wild animals or to cultivate wild plants in accordance with sub‐section (b) of Section 22, shall register at the Forestry Department in the prescribed manner.
+(e) A person who has registered under sub‐section (d) shall pay the prescribed registration fee.
+(f) Inspection fee, registration fee and other such fees that may incur for registering under sub‐section (d) should be prescribed by the Forest Department.
