@@ -1,0 +1,2 @@
+# Section 45
+Any forest staff who, by misusing the power conferred on him under this Law, vexatiously and wrongfully seizes any forest produce shall be punished with imprisonment for a term not exceeding 1 year or with fine which may extend from a minimum of 30,000 kyats to a maximum of 100,000 kyats or with both and may pay as damages to the person whose property has been wrongfully seized, the whole or any portion of the fine imposed.

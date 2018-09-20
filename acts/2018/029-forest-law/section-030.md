@@ -1,0 +1,2 @@
+# Section 30
+A private entrepreneur who is desirous of establishing a sawpit, chainsaw, sawmill, tongue-and-groove mill, plywood mill, veneer mill or a wood-based industry and a wood-based furniture industry or other wood-based industries prescribed by notification of the Ministry with the exception of wood-based small industries and furniture industries has the right to establish the same only after obtaining a permit from the Forest Officer empowered for this purpose.
