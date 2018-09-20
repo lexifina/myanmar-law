@@ -1,2 +1,2 @@
 # Section 229
-In the exercise of its powers under section 100 of the Law the Commission may update any monetary amount or other quantitative measure expressed in these Rules.
+In the exercise of powers of the Commission under section 100 of the Law, it may, by notification, amend and prescribe the monetary amount or other quantitative measure prescribed in these rules from time to time.

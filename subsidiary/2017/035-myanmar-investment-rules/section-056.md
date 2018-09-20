@@ -1,2 +1,2 @@
 # Section 56
-The Commission may require that an Investor or its authorised representative attend meetings of the Proposal Assessment Team or the Commission at which the Proposal is being considered. If required, experts from government departments and entities relevant to the nature of the Investment will be invited to attend.
+The Commission shall have an investor or its authorized representative attend the meetings of the proposal assessment team or the Commission. If required, experts from government departments and government organizations in relation to the nature of the business shall be invited to attend the meeting.

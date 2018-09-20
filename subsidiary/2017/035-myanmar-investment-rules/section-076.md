@@ -1,2 +1,2 @@
 # Section 76
-The Commission will consult with other Authorities as necessary or desirable in the conduct of the assessment of an Endorsement application, and all such Authorities shall be required to make relevant personnel and other resources available.
+The Commission may consult with government departments or government organizations in assessing an endorsement application, and request government department or government organizations to provide relevant personnel or other resource to complete the assessment process of endorsement application within the timeframe.

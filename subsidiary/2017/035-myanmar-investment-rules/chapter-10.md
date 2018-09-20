@@ -1,2 +1,2 @@
 # Chapter X
-Matters relating to Permit, Endorsement, Tax Incentive and Land Rights Authorisation
+Matters relating to Permit, Endorsement, Tax Exemption or Relief, or Land Use Right

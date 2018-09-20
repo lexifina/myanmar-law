@@ -1,2 +1,3 @@
-# Section 40
-Without limiting any of its other powers, the Commission may consult with any Authority in considering a Submission, and in relation to any Application may consult with and obtain information which it considers relevant to its determination from other stakeholders and persons affected by the determination. The Commission may, at its sole discretion, decide whether or not to consider such information.
+# Section 40 Law
+The Commission may consult with government department and government organization in considering a submission without limitation of its other powers. It may consult with other stakeholders and persons affected by the determination in relation to any proposal, and obtain information for its determination.
+Provided that, it may, at its discretion, decide whether to consider such information.

@@ -1,2 +1,2 @@
 # Section 81
-If any Investor who has been issued a Permit or an Endorsement or who is in the process of applying for a Permit or Endorsement who make additional Investment in the Union apply for a Tax Incentive, such Tax Incentive shall only b applicable to such additional Investment.
+If an investor who has obtained a permit or an endorsement, or who still applies for a permit or an endorsement, desires to make an additional capital investment within the Union, tax exemption or relief shall only be applicable to such additional capital investment.

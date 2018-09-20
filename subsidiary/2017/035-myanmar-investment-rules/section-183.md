@@ -1,3 +1,2 @@
 # Section 183
-In performing its duties the Investment Monitoring Committee may require an Authority to provide information on any measure or decision in accordance with section 48(a) of the Law.
-The request for information shall be made in writing to the relevant Authority and the relevant
+The Investment Monitoring Division may request in writing and receive the information relating to performances or decisions made under subsection (a) of section 48 of the Law from relevant government departments and government organizations. The respective government departments and government organizations shall reply in writing within 15 working days.

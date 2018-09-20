@@ -1,2 +1,2 @@
 # Chapter XXI
-Transfer of funds
+Transfer of Funds

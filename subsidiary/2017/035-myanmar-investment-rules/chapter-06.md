@@ -1,2 +1,3 @@
 # Chapter VI
-Proposal Submission and Assessment
+Submission and Assessment of Proposal
+(The Myanmar Investment Rules)

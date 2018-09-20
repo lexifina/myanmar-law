@@ -1,2 +1,3 @@
 # Section 194
-The Commission will give its Approval if it is satisfied that these requirements under rule 193 are met or if it is otherwise satisfied that the transfer is not contrary to the interests of the
+Where the application is met with the requirements in rule 193 or the transfer does not impact the interests of the Union, the Commission may give its approval.
+(The Myanmar Investment Rules)

@@ -1,11 +1,10 @@
 # Section 178
-When recommending to the Commission that an administrative penalty be imposed on an Investor under section 85 of the Law, the Investment Monitoring Division shall provide to the Commission a report on:
-Unofficial Translation
-(a) the act or absence of the Investor which constituted the breach of the Law or the conditions of the Approval;
-(b) the steps taken by the Investor Assistance Committee to investigate the breach of the Law or the conditions of the Approval;
-(c) whether the Investor has been informed of the breach of the Law or the conditions of the Approval;
-(d) whether any request has been made to the Investor to remedy the breach of the Law or the conditions of the Approval;
-(e) whether the Investor has previously breached the Law or the conditions of the Approval and if an administrative penalty was issued;
-(f) any actions taken by the Investor to remedy the breach of the Law;
-(g) an explanation that the recommended administrative penalty is proportionate to the breach in the circumstances; and
-(h) a confirmation whether the administrative penalty is consistent with other administrative penalties issued in similar circumstances.
+In recommending whether or not any investor should be imposed the administrative penalties according to section 85 of the Law to the Commission, the Investment Monitoring Division shall submit the report, including with the following facts:
+(a) the act or omission of any investor, which causes to breach the law or terms and conditions of the permit;
+(b) the steps taken by the Investment Monitoring Division to investigate the breach of law or terms and conditions of the permit;
+(c) whether or not to notify the investor about the breach of law;
+(d) whether or not the investor has been requested to remedy the breach of law or terms and conditions of the permit;
+(e) whether or not the investor previously breached the law or terms and conditions of the permit or had previously been imposed administrative penalties;
+(f) whether or not the investor makes any performance upon the request to be remedied the breach of law;
+(g) the explanation of recommended administrative penalty that is proportionate to the circumstances of the breach; and
+(h) confirmation of the imposed administrative penalty that is consistent with the other imposed administrative penalty on the other similar circumstances.

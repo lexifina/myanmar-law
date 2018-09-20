@@ -1,2 +1,2 @@
 # Section 122
-Land Rights Authorization applications will lapse if the information requested from the Investor under rule 121 is not provided within [20] Working Days from the date that it was requested, or such extended timeframe as may be approved by the Commission. If the application lapses an Investor who wishes to continue making the Investment will need to re-submit the application.
+The land use application may be rejected if the investor does not provide the information requested under rule 121 within 20 working days from the requested date, or timeframe approved by the Commission. If the application is rejected, the investor who desires to obtain the land use right, he shall resubmit the land use application.

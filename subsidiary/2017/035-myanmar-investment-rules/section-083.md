@@ -1,3 +1,2 @@
 # Section 83
-Tax Incentive application comprising the income tax exemption under section 75 (a) of the Law must state the Zone in which the Investor proposes that more than 65% of the value of the Investment will be invested or carried out, calculated in accordance with rule 96 and other relevant information.
-Unofficial Translation
+In applying the income tax exemption under subsection (a) of section 75 of the Law, the application for tax exemption or relief shall state the zone in which the investor has being invested or carried out or the investor has being invested or carried out more than 65% of the value of the investment calculated in accordance with rule 96. If necessary, the investor shall give other information.

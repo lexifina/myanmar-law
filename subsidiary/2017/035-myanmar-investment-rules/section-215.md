@@ -1,2 +1,2 @@
 # Section 215
-The Commission may provide differential service fees or relief from services fees based on the type and size of Investment.
+The Commission may stipulate differential service fees or relief from service fees according to the type and size of investment based on just and fair provisions.

@@ -1,21 +1,21 @@
 # Section 196
-An Investor who has been issued a Permit or Tax Incentive Approval must within 3 months of the end of the financial year submit an annual report in the prescribed form to the Commission in the prescribed form which gives details of:
-(a) its progress in implementing the Investment;
-(b) any material variations to the Investment as implemented from the description presented in the Application, including, as relevant:
-(i) the amount of the Investment and any changes in capital invested;
-(ii) any change in shareholders or parties with an interest in the investor;
-(iii) the employment performance of the Investment;
-(iv) the impact of the Investment on the environment and local community; and
-(v) the land used in the Investment and changes to land or land uses;
-(c) how the Investor and the Investment are supporting the relevant objectives of the Law, as set out in section 3 of the Law;
-(d) the Investor’s compliance with the conditions of the Approval and any instances of non-compliance, including non-compliance with other applicable laws;
-(e) the material operating licences, permits and approvals obtained by the Investor since the Approval or date of the previous annual report; and
-(f) in the case of an Investor with a Permit, how it has demonstrated its commitment to carry out the Investment in a responsible and sustainable manner;
-(g) in the case of an Investor with a Tax Incentive Approval:
-(vi) the estimated value of the Tax Incentives that the Investor has claimed or benefited from in the year and a breakdown of these by type of incentive;
-(vii) any recalculation and reimbursement of Tax Incentives required due to the operation of these Rules or confirmation that no such recalculation and reimbursement is required;
-(viii) confirmation of the applicable Zone of the Investment if the Investor benefits from an exemption in accordance with section 75 of the Law;
-(ix) the export earnings of the Investment;
-(h) the audited financial statements of the Investor; and
-(i) such other matters as may be prescribed by the Commission.
-Unofficial Translation
+The investor obtained a permit or tax exemption or relief shall, within 3 months of the end of the financial year, submit an annual report, including the following matters in details with prescribed form to the Commission:
+(a) the progress in implementing the investment;
+(b) the following material variations for the investment in implementation of the description in the application:
+(i) whether or not change of the amount of the investment and capital investment;
+(ii) whether or not change of the investors and shareholders or beneficiaries in the investment;
+(iii) appointment of employment for the investment;
+(iv) impact of the investment on the environment and local community; and
+(v) whether or not change of the land use right and land or use of land in the investment;
+(c) how the investor and the investment are supporting the objectives of the section 3 of the Law;
+(d) the compliance with the terms and conditions of the permit by the investor and reason for omission, if omitted to comply with;
+(e) the business licenses, permits and approvals obtained by the investor from the date of approval or submission of previous annual report;
+(f) how the investment being carried out with the responsible and sustainable commitment;
+(g) in the case of investor obtained tax exemption or relief:
+(i) within one year, the estimated value of the tax exemption or relief claimed or value of the tax exemption or relief which has been enjoyed by him and classification of types of tax exemption or relief;
+(ii) the recalculation and reimbursement of tax exemption or relief under these rules or confirmation that no such recalculation and reimbursement is required;
+(iii) the confirmation of the applicable zone of the investment if the investor enjoyed the exemption under section 75 of the Law; and
+(iv) the export earning of the investment;
+(h) the audited financial statements of the investor; and
+(i) other requirements prescribed by the Commission.
+(The Myanmar Investment Rules)

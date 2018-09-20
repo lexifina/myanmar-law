@@ -1,2 +1,2 @@
 # Section 216
-Any administrative penalties imposed under section 85 of the Law must be proportionate to the breach in the circumstances, and shall be consistent with administrative penalties imposed on other Investors in similar circumstances.
+Any administrative penalties imposed under section 85 of the Law shall be proportionate to the circumstances of the breach and shall be consistent with administrative penalties imposed on other investors in similar circumstances.

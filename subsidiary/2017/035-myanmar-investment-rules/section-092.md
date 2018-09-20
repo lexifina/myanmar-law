@@ -1,5 +1,5 @@
 # Section 92
-In assessing the Tax Incentive application the Commission:
-(a) must consider all criteria and determine which of the criteria in rules 91 (f) to (i) are most relevant to the Investor and the Investment (with the criteria in rules 91 (a) to (f) being mandatory criteria);
-(b) must determine whether the mandatory criteria are met and the relevant non-mandatory criteria are substantially met; and
-(c) must consider the impact on the State’ budget due to the applied tax exemptions and reliefs.
+In such assessing, the Commission shall:
+(a) take all criteria into consideration and determine that the investor and the proposed investment shall be met mandatorily with the criteria in of rule 91 (a) to (f) and with the most relevant criteria out of rule 91 (g) to (j);
+(b) determine whether or not to meet the mandatory criteria and to fulfill the revelant non-mandatory criteria; and
+(c) consider the effect on the receipt of the Union budget dye to the applied tax exemptions and reliefs;

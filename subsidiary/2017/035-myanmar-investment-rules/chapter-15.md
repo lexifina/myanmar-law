@@ -1,2 +1,2 @@
 # Chapter XV
-Use of third party service providers
+Use of the Third Party Service Provider

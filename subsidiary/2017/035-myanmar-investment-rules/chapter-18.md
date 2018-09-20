@@ -1,2 +1,2 @@
 # Chapter XVIII
-Investor Disputes
+Disputes of Investors

@@ -1,2 +1,2 @@
 # Chapter VIII
-Submitting Tax Incentive Applications and Screening
+Submission and Assessment of Tax Exemption or Relief Application

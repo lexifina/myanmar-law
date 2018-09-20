@@ -1,3 +1,3 @@
 # Section 70
-The Endorsement application submitted under rule 68shall be screened for eligibility and completeness at the Commission Office or the relevant State or Regional Committee Office. If determined that the application is eligible and complete the application for Endorsement shall be submitted for review and determination of the Commission or State or Regional Committee.
+The endorsement application submitted under rule 68 shall be assessed whether or not to be eligibility and completeness at the Commission Office or the relevant Region or State Committee Office. If the endorsement application is complete with the stipulations, the endorsement application shall submitted for review and approval of the Commission, Region or State Committee.
 Endorsement Application Assessment Procedure

@@ -1,2 +1,2 @@
 # Section 30
-Once the Investment Screening application has been submitted and the correct application fee paid, it shall be assessed by the Commission.
+The Commission shall assess the application after a person, who desires to invest, submits the investment screening application and pay the stipulated application fee.

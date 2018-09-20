@@ -1,2 +1,2 @@
 # Section 177
-Applications for amending Approvals and for additional related Approvals must follow the procedures and be subject to the criteria as specified in the Law and these Rules.
+The investor shall submit the application according to the criteria and procedure prescribed in the Law and these rules when he desires to amend the permit or obtain the additional approval.

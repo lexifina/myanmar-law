@@ -1,2 +1,2 @@
 # Section 210
-The Commission will give its Approval if it is satisfied that the transfer is not contrary to the interests of the Union according to rule 209. In considering the Investor’s Submission the
+The Commission shall issue its approval if the transfer under the matters in rule 209 does not impact the interests of the Union. In considering the submission of the investor, the Commission may consult and share information with other relevant government department and government organization.

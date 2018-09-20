@@ -1,3 +1,3 @@
 # Section 63
-The Commission may issue further guidelines on the Permit application and assessment procedure.
+The Commission may further issue guidelines on the procedure of the permit application and assessment.
 Proposal Assessment Criteria

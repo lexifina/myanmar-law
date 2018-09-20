@@ -1,6 +1,5 @@
-# Section 184 Authority shall respond in writing within [15] Working Days
-The Investment Monitoring Division may, by notice in writing, request an Investor to provide such information or certifications as it believes is reasonably necessary for the purpose of:
-(a) monitoring whether compliance with the Law and the conditions of any Approval;
-Unofficial Translation
-(b) confirming that the information provided in a Submission, including information contained in any accompanying documents, is correct; and
-(c) compiling statistical information relating to investment in the Union.
+# Section 184
+If the Investment Monitoring Division thinks necessary for the following purposes, it may request the investor to provide information or evidences by sending notice:
+(a) to monitor whether or not to comply with the conditions in law and permit;
+(b) to confirm the information mentioned in submissions and attached documents; and
+(c) to collect statistical information relating to investment which is carried out within the Union.

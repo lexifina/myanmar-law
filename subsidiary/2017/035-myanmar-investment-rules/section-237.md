@@ -1,2 +1,2 @@
-# Section 237 Foreign Investment Law or Myanmar Citizens Investment Law
-Notwithstanding rule 236, if an Investor who has commenced implementation or operation of their Investment prior to these Rules coming into effect makes any changes to their Investment and any such changes considered separately from the original Investment would require the Investor to submit a Proposal, then the Investor shall submit a Proposal to the Commission
+# Section 237
+Notwithstanding anything contained in rule 236, if the investor, who has already commenced implementation of the construction or investment before these rules coming into effect, makes any changes to investment and such change which are separately from the original investment and involves in the investment required to obtain permit, the investor shall submit proposal to obtain permit before making such changes to investment.

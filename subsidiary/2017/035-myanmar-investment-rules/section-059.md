@@ -1,2 +1,2 @@
 # Section 59
-The Commission can reject the Proposal if the Investor failed to provide more information within the timeline prescribed under rule 58.
+The Commission may reject the proposal if the investor fails to provide the requested information within the time prescribed under rule 58.

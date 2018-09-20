@@ -1,2 +1,3 @@
 # Section 13
-Without limiting the application of any other law, an Investment which is not subject to a notification referred to in rule 12 will not be considered to be a Prohibited Investment under the Law.
+Without limiting other law, an investment activity which is not included in a notification referred to in rule 12 shall not be stipulated as a prohibited investment activity under the Law.
+(The Myanmar Investment Rules)

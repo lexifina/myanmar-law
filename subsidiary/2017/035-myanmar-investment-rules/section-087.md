@@ -1,2 +1,2 @@
 # Section 87
-If the Commission decides to approve the Tax Incentive Application after screening it within 30 days after the date of acceptance, it shall issue the Tax Incentive within 10 Working Days after the date of decision. The copy of Tax Incentive shall be delivered to the relevant Union
+If the Commission decides to approve it, after assessing the tax exemption or relief within 30 days from the date of receipt, it shall issue the tax exemption or relief within 10 working days. The copy of tax exemption or relief shall also be delivered to the relevant Union Ministries and Region or State

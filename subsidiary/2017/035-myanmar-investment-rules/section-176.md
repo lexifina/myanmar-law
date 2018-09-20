@@ -1,2 +1,2 @@
 # Section 176
-The Investment Monitoring Division’s role in inspecting Investor and Investment to ensuring that the Investor complies with its obligations under the Law and any Approval that it has received.
+It is the role of the Investment Monitoring Division to inspect the investor and investment to ensure that he complies with the duties in the permit obtained in accordance with the Law.

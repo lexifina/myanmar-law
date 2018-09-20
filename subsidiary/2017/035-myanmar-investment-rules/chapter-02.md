@@ -1,2 +1,2 @@
 # Chapter II
-Types of Investment Investments where a Permit is required
+Types of Investment Activity Types of Investment Activity Required a Permit

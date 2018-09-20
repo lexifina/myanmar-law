@@ -1,4 +1,4 @@
 # Section 147
-After the Investor has received a Tax Incentive, the Investor shall retain all accounts, receipts, records, books, other documents, computer records and other trading electronic records shall be kept and maintained for:
+After received a tax exemption or relief, the investor shall maintain all accounts, receipts, records, books, other documents, computer records and other trading electronic records for:
 (a) 7 years; or
-(b) the period required by any other applicable law, following the assessment year in which the Investor benefited from the Tax Incentive.
+(b) the period stipulated by any other applicable law, or longer period out of above two periods from the following year of assessment year in which the investor had enjoyed the tax exemption or relief.

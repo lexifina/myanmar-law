@@ -1,2 +1,2 @@
 # Chapter XI
-Criteria for Applicants who Apply for Tax Incentives
+Criteria for the Tax Exemption or Relief Applicant

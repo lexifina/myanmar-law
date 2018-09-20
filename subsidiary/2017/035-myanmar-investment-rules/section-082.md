@@ -1,2 +1,2 @@
 # Section 82
-Applications for a Tax Incentive may be submitted together with a Proposal or application for an Endorsement. Applications for a Tax Incentives under section 77 and 78of the Law may also be submitted subsequently to the Permit or Endorsement Application. The Application must specify precise Tax Incentives applied for.
+Tax exemption or relief application may be submitted with a proposal or an endorsement application, Tax exemption or relief under sections 77 and 78 of the Law may be submitted as an additional. The investor shall accurately specify tax exemption or relief to be enjoyed in its application.

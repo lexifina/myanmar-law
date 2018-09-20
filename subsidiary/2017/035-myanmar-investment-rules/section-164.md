@@ -1,3 +1,2 @@
-# Section 164 Other Departments determined by the Commission from time to time
-The Secretary will appoint a Deputy Director General to oversee the operations of the One Stop Service and may issue such other orders and guidance as may be necessary for its efficient operation.
-Unofficial Translation
+# Section 164
+The Secretary of the Commission shall assign a Deputy Director General to administer at the One Stop Service Centre. The Secretary of the Commission shall issue the orders and directives of the measures of the One Stop Service Centre.

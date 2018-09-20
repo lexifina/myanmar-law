@@ -1,2 +1,3 @@
 # Section 105
-The Investor shall import the materials for expansion of the volume of Investment subject to section 77 (d) of the Law within 2 years from the date of exemptions or reliefs. If not, it shall lapse.
+The investor shall import the materials for expansion of the volume of investment according to subsection (d) of section 77 of the Law within two years from the date of receipt of tax exemption or relief. If investor shall not import the materials within such duration, such exemption or relief shall be voluntarily void.
+(The Myanmar Investment Rules)

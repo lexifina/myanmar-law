@@ -1,3 +1,2 @@
 # Section 204
-Save as expressly provided in these or any subsequent Rules or notifications, the obligations of the Investor apply only to the extent that they are obligations pursuant to the laws of the Union.
-These provisions do not seek to derogate from these laws nor impose additional obligations.
+The responsibilities of the investor under the Law shall apply to the only extent of the laws of the Union except as expressly provided in these rules or subsequent amendment rules or notifications. Additional responsibilities shall not be imposed again on the investor without contrary to other laws of the Union.

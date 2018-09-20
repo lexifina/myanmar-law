@@ -1,2 +1,2 @@
 # Section 77
-The Commission may reject an Endorsement application at any time if it is not considered to be in compliance with law or is otherwise ineligible for approval.
+In assessing the endorsement application, the Commission may reject an endorsement application at any time if it deems to be non-compliance with law or ineligible for endorsement.

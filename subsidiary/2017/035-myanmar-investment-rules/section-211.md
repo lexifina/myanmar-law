@@ -1,2 +1,2 @@
-# Section 211 Commission may consult and share information with any other relevant Authority
-The reference to legal permits under section 60 of the Law shall be interpreted to mean any authorisation issued by an Authority which permits the person to earn income or conduct business within the Union.
+# Section 211
+The legal permit referred to in section 60 of the Law means any approval or authorization issued by relevant government departments and government organizations which permits a person to earn income or carry out business within the Union.

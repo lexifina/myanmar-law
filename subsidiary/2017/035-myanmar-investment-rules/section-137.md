@@ -1,2 +1,2 @@
-# Section 137 Authorization with the agreement of the Investor
-An application for a variation of a Permit, Endorsement, Tax Incentive or Land Rights Authorization or a condition of a Permit, Endorsement, Tax Incentive or Land Rights Authorization may be made by the Investor by written notice to the Commission accompanied by the applicable Application Fee.
+# Section 137
+The investor may submit the application in writing to the commission with the application fee for the variation of the permit, endorsement , tax exemption or relief or land use right or conversion of any conditions of the permit endorsement, tax exemption or relief or land use right.

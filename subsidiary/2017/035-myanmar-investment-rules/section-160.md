@@ -1,8 +1,7 @@
 # Section 160
-A One Stop Service will be carried out by comprising the relevant departments to:
-(a) provide guidance to Investors on the implementation of their Investments;
-(b) accept on behalf of Authorities who have assigned officers to the One Stop Service Centre applications and submissions as may be required under an applicable law;
-(c) accept requests for information as may be made under section 48(a) of the Law on any measures or decisions taken by any Authority;
-(d) assist the Investor Assistance Committee to resolve grievances and provide assistance to Investors; and
-(e) assist the Investment Monitoring Committee.
-Unofficial Translation
+In respect of the following matters, One Stop Services shall be carried out by comprising the relevant departments:
+(a) providing guideline to the investors in implementing their investments;
+(b) in implementing the investment, acceptance of the application required to be submitted under the applicable law on behalf of the government departments or government organizations;
+(c) acceptance the request for information of any measures or decisions which may be made by government department and government organization under the subsection (a) of section 48;
+(d) assistance to the Investment Assistance Committee to resolve grievances and providing assistance to investors; and
+(e) assistance to the Investment Monitoring Division.

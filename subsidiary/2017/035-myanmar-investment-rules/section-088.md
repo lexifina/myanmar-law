@@ -1,1 +1,2 @@
-# Section 88 Ministries and relevant State or Regional Governments
+# Section 88 Governments
+The Commission may grant tax exemption or relief to the investor or its subsidiary involved in investment.

@@ -1,2 +1,2 @@
-# Section 15 Any person may not carry out an investment which is a Prohibited Investment
-For the purpose of section 41(a) of the Law, hazardous and poisonous waste means all substances listed as being prohibited under the laws in force as prohibited from being imported, exported, stored, traded, manufactured or otherwise produced within the Union. The production or use of such substances in connection with an Investment is prohibited, subject to any express statutory exception or dispensation or approval under the laws.
+# Section 15 Any person shall not carry out a prohibited investment activity
+Hazardous or poisonous waste in subsection (a) of section 41 of the Law means all substances prohibited under the existing laws to be imported, exported, stored, traded, manufactured or otherwise produced within the Union. The production or use of such substances is the businesses prohibited other than the express exemption, exception, or permit under the Law.

@@ -1,3 +1,4 @@
 # Section 93
-(a) The Commission may Approve or refuse some or all of the Tax Incentives applied for by the Investor, and may grant a Tax Incentive in whole or in part subject to conditions.
-(b) If the Commission approves Tax Incentive to the Investor according to section 77 (a) and 77(d) of the Law, it shall notify and approve the Investment Construction Period or
+(a) The Commission may grant or refuse all or some tax exemption or reliefs applied by the investor. It may grant the tax exemption or relief in whole or in part, stipulating the regulations, including the conditions for the performance relating to the investment between the investor and an associate person.
+(b) If the Commission grants the tax exemption or relief to the investor according to subsections (a) and
+(d) of section 77 of the Law, it shall approve and notify the investment construction period or investment preparatory period to be enjoyed.

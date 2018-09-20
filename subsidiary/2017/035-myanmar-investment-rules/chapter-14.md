@@ -1,2 +1,2 @@
 # Chapter XIV
-State or Regional Committee
+Region or State Committee

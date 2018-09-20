@@ -1,5 +1,5 @@
 # Section 200
-An Investor who has been issued a Land Rights Authorisation shall:
-(a) entering into a land or building lease agreement covered by the Land Rights Authorisation, submit details of such to the Commission;
-(b) extending the term of a land or building lease agreement covered by the Land Rights Authorisation, submit details of such to the Commission; and
-(c) obtaining an approval of a change of land use covered by the Land Rights Authorisation, submit a copy of the relevant document to the Commission.
+The investor who obtains the land use right:
+(a) shall conclude the land or building lease agreements related to the land use right and submit the details to the Commission;
+(b) shall submit the details to the Commission, if the period of land or building lease agreements related to the land use right is extended; and
+(c) shall obtain the approval of relevant government departments and government organizations for change of land use related to the land use right and shall submit a copy of the respective documents to the Commission.

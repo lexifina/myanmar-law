@@ -1,2 +1,2 @@
 # Chapter VII
-Endorsement Application
+Submission and Assessment of Endorsement Application

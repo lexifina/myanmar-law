@@ -1,2 +1,2 @@
 # Section 112
-If the Investor authorises a person or company to import the materials on behalf for the Investment that holds a Permit or Endorsement and is desirous to enjoy the tax exemptions and reliefs subject to section 77(a) and (d) of the Law, it shall notify the Commission of the name of the relevant company or person for approval.
+If the investor authorizes, without importing themselves for the intended materials, a person or company to import the materials for the investment that obtained a permit or an endorsement according to subsection (a) and (d) of section 77 of the Law, the investor shall state such person or company and obtain the approval after submitting to the Commission.

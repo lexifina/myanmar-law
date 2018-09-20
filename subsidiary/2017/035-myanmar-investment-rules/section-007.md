@@ -1,6 +1,6 @@
-# Section 7 Authority
-The Investor is not required to apply for a Permit under section 36(d) of the Law if:
-(a) the Investor is leasing or licensing the land or building for a term of 5 years or less; or
-(b) the Investor sub-leases or licences such state-owned land or buildings from a person who:
-(1) has previously obtained the right to use the state-owned land or buildings from an Authority in accordance with the laws of the Union (including this Law); and
-(2) is authorised to sub-lease or sub-licence the state-owned land or buildings in accordance with the rights granted from the Authority.
+# Section 7
+The investor does not require applying for a permit under subsection (d) of section 36 of the Law in the following circumstances:
+(a) leasing or receiving a license for the land or building for a term of 5 years or less;
+(b) sub-leasing such state-owned land or building by the investor from any of the following persons in a manner permitted under lease agreement, agreement or other agreement:
+(i) a person who has previously obtained the right to use the state-owned land or buildings from the government department and government organization in accordance with the laws of the Union, including the Law; and
+(ii) a person authorized to sub-lease or sub-license the state-owned land or building in accordance with the approval of the government department and government organization.

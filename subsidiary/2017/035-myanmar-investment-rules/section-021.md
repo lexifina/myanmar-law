@@ -1,2 +1,2 @@
 # Section 21
-Investment activities specified under section 42(b) of the Law may be carried out by Myanmar
+Myanmar citizen investors may carry out investment activity stipulated under subsection (b) of section 42 of the Law.

@@ -1,9 +1,9 @@
 # Section 99
-(a) The Commission may grant a Tax Incentive comprising the exemption or relief from income tax if the following additional conditions are met:
-(i) the profits reinvested are from earnings received by the Investor in the assessment year in which the income tax exemption under section 78(a) is being claimed;
-(ii) the re-investment has occurred in the assessment year following the assessment year in which the income tax exemption under section 78(a) is being claimed; and
-(iii) all income tax and other taxes due in respect of the assessment year in which the income tax exemption under section 78(a) is being claimed have been duly paid.
-(b) reinvestment is made subject to section 78 (a) of the Law, the payment of operating expenses for capital items is not considered.
-(c) tax exemptions or relief may be granted under section 78(a) to an Investor if it re-invests the profit from the Investment during the Investment Construction Period.
-(d) In considering whether to grant an exemption under section 78(a) the Commission must also have regard to the Investor’s compliance with the Law and the conditions of its Permit and/or Tax Incentive Authorisation, including its performance in and impact of any previous reinvestments made with the benefit of an exemption.
-(e) No further exemption or relief may be granted under section 78 (a) of the Law to an Investor if it has failed to make a reinvestment in the relevant years in accordance with its application for and receipt of a previous exemption under section 78(a).
+(a) The Commission may grant a tax exemption or relief from income tax, in respect of reinvestment, if the following criteria are met with:
+(i) the profits reinvested are earnings received by the investor in the assessment year in which the income tax exemption under subsection (a) of section 78 of the Law was claimed;
+(ii) the re-investment of said profit has occurred in the assessment year following the assessment year in which the income tax exemption under subsection (a) of section 78 of the Law was claimed; and
+(iii) being duly paid for income tax and other taxes other in the assessment year in which the income tax under subsection (a) of section 78 of the Law was claimed.
+(b) In making reinvestment according to subsection (a) of section 78 of the Law relating to income tax exemption, the payment of operating expenses shall not be calculated.
+(c) Tax exemption or relief to be enjoyed under subsection (a) of section 78 of the Law shall not be enjoyed if the profit from the investment is reinvested during the investment construction period or investment preparatory period.
+(d) In granting an exemption or relief under subsection (a) of section 78 of the Law, the Commission shall consider whether the investor complies to the law and the conditions of the permit or endorsement or tax exemption or relief or not, including the effects and benefits of tax exemption or reliefs for reinvestment.
+(e) No investor shall enjoy further exemption or relief to be enjoyed under subsection (a) of section 78 of the Law to an investor, if the investor fails to make an reinvestment in the relevant year in which investor applies to enjoy tax exemptions or reliefs and enjoys previous tax exemptions or reliefs under subsection (a) of section 78 of the Law.

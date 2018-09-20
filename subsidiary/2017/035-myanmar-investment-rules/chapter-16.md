@@ -1,2 +1,2 @@
 # Chapter XVI
-Providing One Stop Service
+One Stop Service
