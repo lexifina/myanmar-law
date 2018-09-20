@@ -1,0 +1,7 @@
+# Section 33
+(a) A Forest Officer empowered by the Director-General may, in respect of forest produce seized, pass any order relating to the following administrative action to the person who has the same (such forest produce) in his possession:-
+(i) in case of seizure of teak timber not exceeding 1 ton or timber from a reserved tree other than teak timber not exceeding 1 ton, causing payment to be made of a penalty from a minimum of 100,000 kyats to a maximum of 500,000 kyats and confiscating the timber;
+(ii) in case of seizure of timber other than timber from teak or reserved tree not exceeding 1 ton, causing payment to be made of a penalty from a minimum of 100,000 kyats to a maximum of 500,000 kyats and double the local value of the timber and releasing the timber;
+(iii) in case of seizure of other forest produce the local value of which does not exceed 100,000 kyats other than timber, causing payment to be made of a penalty not exceeding 300,000 kyats and the local value of such forest produce and releasing the same;
+(iv) in a case of seizure of immovable forest produce, causing payment to be made of a penalty not exceeding 300,000 kyats and double the local value of such produce and releasing the same;
+(b)No legal proceeding shall be instituted under this Law against a person who abides by the order passed under sub-section (a). Legal proceeding shall only be instituted under this Law against a person who fails to abide by the same.
