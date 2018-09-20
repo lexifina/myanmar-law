@@ -1,2 +1,2 @@
 # Chapter XII
-Commission Reporting
+Report of the Commission

@@ -1,5 +1,5 @@
 # Section 151
-The Commission shall form State or Regional Committee with the approval of the Government and will consist of up to 7 members and shall have odd number:
-(a) the Chief Minister of the State or Region, who will be appointed as the Chairman;
-(b) the head of the State or Regional Committee Office, who will be appointed as the State or Regional Secretary; and
-(c) further members appointed by the Chairman of the State or Regional Committee , who shall be suitably qualified persons from State or Regional Ministries or other Authorities, and provided that the State or Regional Committee shall always have an odd number of members.
+The Commission shall form Region or State Committee consisting of up to 7 members with odd number, with the approval of the government;
+(a) the Chief Minister of the Region or State, who will be appointed as the chairman;
+(b) the head of the Region or State Committee office, who will be appointed as the secretary; and
+(c) other appropriate qualified person from the region or state minister or other government department or government organization to be appointed by the Chairman of Region or State Committee as member.

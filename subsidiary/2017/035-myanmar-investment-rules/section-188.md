@@ -1,2 +1,2 @@
 # Section 188
-Reasonable notice of such inspection subject to rule 187 shall be given, which may be immediately prior to an inspection if the Commission reasonably believes that a serious contravention of the Law has occurred.
+If it is reasonable grounds that the investor violates the law, the Commission shall send the notice to such investor for inspection prior to the inspection in accordance with rule 187.

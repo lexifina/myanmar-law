@@ -1,2 +1,3 @@
 # Chapter XX
-Investor Responsibilities
+Responsibilities of Investor
+(The Myanmar Investment Rules)

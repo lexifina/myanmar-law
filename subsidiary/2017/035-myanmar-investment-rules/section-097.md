@@ -1,2 +1,3 @@
 # Section 97
-Tax Incentives comprising customs duty exemptions or relief under section 77(b) of the Law may only be granted if at least 80% of the income expected to be earned from the Investment is in foreign currency from exports, and may be granted on a pro-rata basis based on the percentage of income in excess of this amount expected to be earned from the Investment in foreign currency from exports.
+Customs duty exemption or relief under subsection (b) of section 77 of the Law shall be granted only if at least 80% of the income expected to be earned from the investment is in foreign currency from exports. It
+(The Myanmar Investment Rules) may be granted on a pro-rata basis on income in excess of this amount expected to be earned in foreign currency from exports of that investment.

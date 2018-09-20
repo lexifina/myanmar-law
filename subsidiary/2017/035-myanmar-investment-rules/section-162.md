@@ -1,2 +1,3 @@
 # Section 162
-The department that render One Stop Service may request a governmental department or governmental organisation in writing to provide information requested by the Investor subject to rule 160 (c) and the relevant Authority shall respond in writing within [15] Working Days.
+One stop service team shall request in writing all information requested by the investor under sub rule
+(c) of rule 160 to the relevant government department and government organization. Such government department and government organization shall reply in writing within 15 days.

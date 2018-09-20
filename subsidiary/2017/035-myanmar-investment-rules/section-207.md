@@ -1,3 +1,2 @@
 # Section 207
-Save as expressly provided in these or any subsequent Rules or notifications, the obligations of the Investor under sections 57 and sections 59 to 61 of the Law apply only to the extent that they are obligations pursuant to the other applicable laws of the Union. These provisions do not seek to derogate from these laws nor impose additional obligations.
-Unofficial Translation
+The responsibilities of the investor in sections 57, 59 and 61 of the Law shall apply to the only extent of the laws of the Union except as otherwise expressly provided in these rules, subsequent supplement rules or notifications. These sections do not contrary to other laws nor impose additional obligations on the investor.

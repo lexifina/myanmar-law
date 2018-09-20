@@ -1,3 +1,3 @@
 # Section 205
-Sections 69 and 70 of the Law apply to contracts that require the Investor to obtain a Permit or Endorsement before they can be performed, and not contracts which may be entered into in the ordinary course of the development or operation of an Investment.
-Contracts to which those sections of the Law apply may be entered into subject to receipt of the Permit, Endorsement or Approval of extension or amendment.
+The provisions of the section 69 and 70 of the Law shall only apply to contracts to be initially obtained permit or endorsement before entering into relevant contracts by the investors. Such provisions shall not apply to contracts concluded under the ordinary course of the establishment or operation of the investment. The contracts applied to such sections of the Law shall be concluded in accord with the permit, endorsement or approval for extension or amendment.
+(The Myanmar Investment Rules)

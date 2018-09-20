@@ -1,2 +1,2 @@
 # Section 157
-The Investor may also submit an Endorsement application to the Commission apart from State or Region Committee for any Investments that can be approved by State or Regional
+The investor may also submit and endorsement application to the Commission as well as Region or State Committee for investments that the Region or State Committees can be issued endorsement under rule 155.

@@ -1,5 +1,6 @@
 # Section 170
-An Investor may submit notice of their grievance or dispute to the Investor Assistance Committee who believes in good faith that:
-(a) a decision of governmental department or governmental organisation in respect of their Investment was incorrectly made;
-(b) that an application for a permit, licence, registration or approval was incorrectly refused by governmental department or governmental organisation; or
-(c) that any right, protection or Approval benefiting them under the Law has been frustrated.
+The investor shall deliver the notice to the Investment Assistance Committee if he has a grievance or dispute matters relating to the following facts:
+(a) a decision made incorrectly by the government department and government organization relating to the investment;
+(b) wrongfully refusal on the application to obtain the permit and license, to register or to obtain approval, by the government department and government organization; or
+(The Myanmar Investment Rules)
+(c) causing any legal right, protection or approval void.

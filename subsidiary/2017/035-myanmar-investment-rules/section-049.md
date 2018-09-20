@@ -1,2 +1,2 @@
 # Section 49
-If the Proposal is accepted, the Commission will screen it within 60 days from the date of acceptance and, if it approves, it will issue the Permit within 10 Working Days. The copy of the Permit shall be delivered to the relevant Union Ministries and State and Regional
+The Commission shall assess it within 60 days from the date of receipt of the proposal, and if it determines to allow, it shall issue the permit within 10 working days. The copy of the permit shall be delivered to the relevant Union ministries and relevant Region or State government.

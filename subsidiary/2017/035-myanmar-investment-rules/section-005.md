@@ -1,10 +1,9 @@
 # Section 5
-For the purpose of section 36(c) of the Law, an Investment is taken to have a large potential impact on the environment and the local community if:
-(a) it has been or is likely to be classified as an EIA Type Project;
-(b) the Investment is located under a designated protected or reserved area or major biodiversity area under the laws in force including the Environmental Conservation Law or areas selected and specified to support the eco system and cultural and natural heritage, cultural commemoration and unspoilt natural areas; or
-(c) it includes rights to occupy or use land which:
-(1) has been or is likely to be acquired through expropriation, compulsory acquisition procedure or by agreement in advance of such expropriation or compulsory acquisition procedure in accordance with the laws of the Union and will either cause the relocation of at least 100 individuals permanently residing on such land or comprise an area of more than 100 acres;
-Unofficial Translation
-(2) comprises an area of more than 100 acres and would be likely to cause involuntary restrictions on land use and access to natural resources to any person having a legal right to such land use or access;
-(3) comprises an area of more than 100 acres and which is the subject of a pre-existing bona fide claim or dispute by a person regarding rights to occupy or use such land in a way which would conflict with the proposed Investment; or
-(4) would otherwise adversely impact the legal right of at least 100 individuals occupying such land to continue to occupy such land.
+For the provision of subsection (c) of section 36 of the Law, an investment shall be deemed to have a large impact on the environment and the local community if it conforms to any of the following stipulations:
+(a) being or being likely to be a type of project required Environmental Impact Assessment;
+(b) being the investment business located in designated or proposed a protected area, forest reserved area, Key Biodiversity Area or areas selected and specified to support the ecosystem services and cultural and natural heritage, cultural monuments and unspoiled natural areas proposed or specified under the existing laws, procedures and notifications, including the Environmental Conservation Law;
+(c) the land to be used or leased for investment activity;
+(i) Has been or is likely to be acquired through expropriation by paying compensation, compulsory acquisition procedure or by agreement in advance of such expropriation or compulsory acquisition procedure in accordance with the laws of the Union and will either cause the relocation of at least 100 individuals permanently residing on such land or comprise an area of more than 100 acres.
+(ii) Comprises an area of more than 100 acres and would be likely to cause involuntary restrictions on land use and access to natural resources to any person having a legal right to such land use or access;
+(iii) is likely to cause conflict with the proposed investment activity due to litigation in good faith by a person or disputing over ownership of land in obtaining more than 100 acres of land to occupy or use;
+(iv) may adversely impact at least 100 individuals by continual occupying such land scrutinized by a body which has right to scrutinize in applying to occupy or use land.

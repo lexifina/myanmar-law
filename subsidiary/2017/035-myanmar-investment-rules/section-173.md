@@ -1,4 +1,4 @@
 # Section 173
-In accordance with section 83 of the Law, no court or arbitral proceedings in respect of a dispute in relation to an Investment may be brought by the Investor unless:
-(a) a notice under rule 170 has been provided; and
-(b) the steps to be taken under these Rules and any applicable notification for the settlement of the dispute amicably.
+The investor may file investment dispute occurred between the Union and investor under section 83 of the Law in any court or arbitration tribunal after conducting the following matters:
+(a) sending the notice under rule 170; and
+(b) performing the processes prescribed in the rule and notification to settle the disputes amicably.

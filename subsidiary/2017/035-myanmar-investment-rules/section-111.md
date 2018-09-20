@@ -1,2 +1,2 @@
 # Section 111
-If Tax Incentive is granted with the depreciation rate less than the stipulated period under section 78 (b) of the Law, such depreciation rate shall be used starting from the commencement year of commercial operation.
+If investor enjoys tax exemption or relief with the depreciation rate less than the stipulated period under subsection (b) of section 78 of the Law, he shall use such depreciation rate from the commencing year of commercial operation.

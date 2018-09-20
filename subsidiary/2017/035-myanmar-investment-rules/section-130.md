@@ -1,2 +1,2 @@
 # Section 130
-Where the subject of the Land Rights Authorization requires the completion of a change of use or similar statutory procedure to allow it to be used as contemplated in the Investment, the
+The investor shall implement the change process in accordance with the law for the change of the land use when necessary to alter the land use right to be consistent with the investment or to perform completely the similar legal process.

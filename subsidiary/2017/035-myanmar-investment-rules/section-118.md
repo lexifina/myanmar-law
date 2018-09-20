@@ -1,4 +1,5 @@
 # Section 118
-The Commission:
-(a) may delegate State or Regional Committee to assess Land Rights Authorization applications; and
-(b) may delegate its power to any officer whose position is at least Director level at the Commission Office or State or Regional Committee formed for such purpose or
+the Commission may:
+(a) assign the Region or State Committee to assess the land use application; and
+(b) delegate its powers to any officer whose position is at least director level at the Commission office or Region or State Committee office formed for such purpose or commission officers to assess the land use application.
+(The Myanmar Investment Rules)

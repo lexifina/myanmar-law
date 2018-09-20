@@ -1,2 +1,2 @@
-# Section 228 Restricted Investment must only apply to Foreign Investors
-Any monetary amount in USD referred in these Rules shall be calculated according to the exchange rate of the Central Bank of Myanmar incurred at that time.
+# Section 228
+In the calculation of monetary amount described as USD in these rules with Myanmar kyat, it shall be calculated according to the set exchange rate of the Central Bank of Myanmar at that time.

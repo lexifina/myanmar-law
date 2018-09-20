@@ -1,5 +1,5 @@
 # Section 43
-When submitting the Proposal, the following persons must apply:
-(a) the Investor;
-(b) the authorized representative of the Investor; or Unofficial Translation
-(c) a Subsidiary involved in the Investment.
+The following persons shall apply for the proposal:
+(a) a person who desires to invest;
+(b) the representative authorized by a person who desires to invest; or
+(c) a subsidiary involved in the business of which a person desires to invest.

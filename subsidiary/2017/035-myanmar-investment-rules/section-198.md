@@ -1,2 +1,2 @@
 # Section 198
-The Investor must include any sub-lease or mortgage of a Land Rights Authorization or share transfer or business transfer subject to section 72 of the Law in its operating report.
+The investor shall describe information relating to sublease or mortgage of right to use land, transfer of share or business under section 72 of the Law in business report.

@@ -1,3 +1,3 @@
-# Section 132 Authorisation
-If the type of land which does not locate in a designed zone, does not match with the primary objective of the proposed Investment, the recommendations of the relevant State or Region Authority shall be obtained. The relevant Region or State Authority deems that it is appropriate to carry out the proposed Investment on such land, it may grant the Investor Land Rights Authorization even though the type of land does not match with the primary objective of the proposed Investment. Such grant shall not be regarded as the exemption from the obligations of the relevant laws.
-Unofficial Translation
+# Section 132
+If the primary objectives of the land not located in the stipulated zone is inconsistent with the types of the proposed investment, the Commission shall request the recommendation of relevant Region or State Government. If the relevant Region or State Government thinks that the proposed business is fit to operate on the land and permit to do, the Commission may allow the investor to use the land notwithstanding the objective of the land. Such permission shall not be deemed to exempt the responsibility under the applicable law.
+(The Myanmar Investment Rules)

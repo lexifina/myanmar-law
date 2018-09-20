@@ -1,5 +1,5 @@
 # Section 44
-The Proposal shall be submitted via the Ministry for any Investment subject to the Permit under section 36 of the Law if the governmental department or governmental organisation:
-(a) holds a significant ownership interest in the Investor;
-(b) has granted or intends to grant the Investor a concession which forms the basis of the Investment; or
-(c) is otherwise required or authorised by law to do so.
+In submitting the proposal, if an investment involved in any of the following conditions among investment activities to be obtained the permit in section 36 of the Law, the proposal shall be submitted through the relevant ministry:
+(a) having a significant ownership interest in the investment by government department and government organization;
+(b) having been granted or intending to grant concessions to the investor by government department and government organization; or
+(c) being required or authorized by law to do so by government department and government organization.

@@ -1,3 +1,3 @@
 # Section 78
-The Commission may issue further guidelines on the Endorsement application and assessment procedure.
-Endorsement Application assessment criteria
+The Commission may issue further guidelines for the endorsement application assessment procedure.
+Endorsement Application Assessment Criteria

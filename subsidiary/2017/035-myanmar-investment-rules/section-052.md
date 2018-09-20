@@ -1,4 +1,4 @@
 # Section 52
-The time period for the assessment of the Proposal under rule 49 can be suspended if:
-(a) the Commission requires additional information from the Investor or another party to make its assessment and determination on the Permit and any related Application; or Unofficial Translation
-(b) the Proposal is one which is to be referred to the Pyidaungsu Hluttaw for approval under section 46 of the Law.
+The assessment period of the proposal under rule 49 may be suspended in any of the following conditions:
+(a) being required by the Commission to ask for additional information from the investor or other organizations to make its assessment and determination on the permit and any related application; or
+(b) being required to submit to the Pyidaungsu Hluttaw to obtain its approval under section 46 of the

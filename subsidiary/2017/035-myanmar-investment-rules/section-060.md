@@ -1,2 +1,2 @@
 # Section 60
-If the Proposal lapses an Investor who still wishes to make the Investment will need to re-submit the Proposal and pay the correct application fee.
+If the investor desires to obtain the permit for the proposed investment, although the proposal is void, he shall resubmit the proposal and pay the prescribed application fees.

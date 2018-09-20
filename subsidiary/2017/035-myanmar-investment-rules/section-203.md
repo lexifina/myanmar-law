@@ -1,2 +1,2 @@
 # Section 203
-The Investor shall fully assist while negotiating with the Authority for settling the grievances of the local community that have been effected due to Investments.
+The investor shall fully assist the negotiating processes with the relevant government departments and government organizations for the affected persons due to investment plans.

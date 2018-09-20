@@ -1,3 +1,3 @@
 # Section 90
-The Commission may issue necessary guidelines for the Tax Incentive application and assessment procedures.
-Tax Incentive assessment criteria
+The Commission may issue guidelines on submission and assessment of tax exemption or relief application procedure.
+Tax Exemption or Relief Assessment Criteria

@@ -1,3 +1,3 @@
 # Section 102
-The Commission may prescribe additional limits or criteria concerning the amount of or procedure for applying or administering the Tax Incentive including the consideration for the right to deduct research and development expenses form assessable income exceeding 10%.
-Other matters relevant to Tax Incentive Applications and Approvals
+The Commission may make any further decision for any limitations or stipulations of the amount of or process for applying or administering the tax exemption or relief, including the consideration for the research and development expenses in excess of 10% of assessable income, if the Commission thinks necessary for the interest of the Union.
+Other Matters Relating to the Issuance of Tax Exemption or Relief

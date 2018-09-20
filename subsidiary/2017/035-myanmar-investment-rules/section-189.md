@@ -1,2 +1,2 @@
 # Section 189
-The Investor must, after obtaining the Permit, submit the status of performing environmental and social impact assessment to the Commission during the course of doing business.
+After obtaining the permit, the investor who requires environmental and social impact assessments shall submit the required performances on environmental and social impact assessments to the Commission along the course of operating business.

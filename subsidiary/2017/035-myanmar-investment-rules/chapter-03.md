@@ -1,2 +1,2 @@
 # Chapter III
-Promoted Investment Sectors
+Investment Promoted Sectors

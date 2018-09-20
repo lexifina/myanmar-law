@@ -1,3 +1,3 @@
 # Section 46
-A Land Rights Authorisation and / or Tax Incentive application may be submitted concurrently with the Proposal.
+If a person who desires to obtain the right to use land, or tax exemption or relief, applications for them may be submitted together with the proposal.
 Proposal Assessment Procedure

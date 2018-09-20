@@ -1,3 +1,3 @@
 # Section 125
-The Commission may issue necessary guidelines for Land Right Authorization application and assessment procedures.
-Land Rights Authorisation assessment criteria
+The Commission may issue necessary guidelines for land use application and assessment process.
+Land Use Right Assessment Criteria

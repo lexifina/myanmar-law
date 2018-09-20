@@ -1,2 +1,2 @@
-# Section 195 Union
-In considering the Investor’s Submission the Commission may consult and share information with any other relevant Authority.
+# Section 195
+In considering the submission of investor, the Commission may consult and share information with relevant government departments and government organizations.

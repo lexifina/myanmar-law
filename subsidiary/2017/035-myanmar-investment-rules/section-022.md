@@ -1,3 +1,3 @@
-# Section 22 Citizen Investors
-For the purpose of section 42(c) of the Law, subject to any express exception in the relevant notification, the minimum direct shareholding or interest of a Myanmar Citizen Investor in the joint venture is 20%.
-Restricted Investment Notice
+# Section 22
+Myanmar citizen investor shall contribute 20% of the minimum direct shareholding or interest proportion in the joint venture other than businesses expressly excepted by notification under subsection (c) of section 42 of the Law.
+(The Myanmar Investment Rules) Notice for Restricted Investment Activities

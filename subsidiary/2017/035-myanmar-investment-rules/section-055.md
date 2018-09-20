@@ -1,2 +1,3 @@
-# Section 55
-The time period for the assessment of the Proposal under rule 49 may be extended if the Secretary of the Commission determines that the complexity or novelty of the Proposal or other circumstances mean that it is beneficial to the interests of the Union to make an extension. The time period may be extended more than once under this rule and the Investor will be notified of the extension.
+# Section 55 Pyidaungsu Hluttaw, it shall end the period of suspension and resume the timeframe
+If the Secretary of the Commission assumed-that it is beneficial to the interests of the Union to make an extension in the circumstances relating to the complexity or novelty of the proposal, he may extend the
+(The Myanmar Investment Rules) proposal assessment period under rule 49. The time of extension may be extended more than once under this rule and the extension shall be informed to the investor.

@@ -1,2 +1,2 @@
 # Chapter XVII
-Investor Assistance Committee
+Investment Assistance Committee

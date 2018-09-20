@@ -1,4 +1,5 @@
 # Section 227
-Any Investor who at the date of commencement of these Rules:
-(a) holds an Investment to which section 42 of the Law applies; and Unofficial Translation
-(b) does not hold a valid authorisation or approval in respect of that Investment (including of the type referred to in section 93 of the Law), must during the Transition Period take the necessary steps to ensure compliance with the Law and these Rules; provided that the requirement to send the notice subject to rule 22 for a
+At the date commencing effect of the rules:
+(The Myanmar Investment Rules)
+(a) the investor who is operating the investment involved in section 42 of the Law; and
+(b) the investor, who does not obtain legal permit in respect of an investment, including the types of investment referred in section 93 of the Law, shall take appropriate steps during the transition period to ensure the compliance with the Law and these rules. Provided that, if the investor requires for sending the notice for the restricted investment activity under rule 23, the notice shall be sent only if the investor is the foreign investor.

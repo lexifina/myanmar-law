@@ -1,2 +1,2 @@
 # Section 224
-In accordance with section 93 of the Law, any permit issued to an Investor under a previous investment law shall remain effective until the permit expires. The Investor shall be entitled to continue carrying out the Investment and enjoy the benefits in accord with the terms of the
+The permit issued to the investor under the previous Investment Laws shall continue to be effective until the permit expires in accordance with the provisions of the section 93 of the Law. The investor shall be entitled to continue carrying out the investment and enjoys the benefits of the investment in accord with the terms and conditions of the permit.

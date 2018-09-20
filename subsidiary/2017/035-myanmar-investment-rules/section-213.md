@@ -1,2 +1,3 @@
-# Section 213 Workmen Compensation Insurance
-This rule does not limit the obligation of the Investor to take out any other insurance policy required under any other applicable law.
+# Section 213
+This rule shall not limit the responsibilities of the investor who shall insure any other insurance due to insurance policy required under other applicable law.
+Stipulation of Service Fees

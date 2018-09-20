@@ -1,2 +1,2 @@
 # Section 39
-If an Investor has not yet been legally established, the party responsible for establishing the Investor may submit the Application on behalf of the Investor. The establishment of the Investor will be a condition of being issued the Approval and will not alter any of the obligations of the Investor under the Law.
+If the investor has not yet legally established the enterprise, the person responsible for establishing such enterprise may submit the proposal as an investor. The establishment as the enterprise under the law is a condition of being issued the permit and shall not alter any of the obligations of the investor under the

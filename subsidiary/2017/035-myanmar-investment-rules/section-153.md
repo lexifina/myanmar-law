@@ -1,2 +1,2 @@
-# Section 153 States or Regions
-State or Regional Committee shall comply with the Law, rules and procedures issued under rule 152 when assessing Investments in its State or Region.
+# Section 153
+In assessing the investment within the Region or State, the Region or State Committee shall perform in accordance with the Law, rule and procedures issued under rule 152.

@@ -1,12 +1,12 @@
 # Section 36
-Every Submission must:
-(a) be in writing;
-(b) be in Myanmar language or in both Myanmar and English language;
-(c) where it is a Proposal, include a summary of the proposed Investment in Myanmar language or both in Myanmar and English language;
-(d) be signed by an applicant;
-(e) be completed on the prescribed form where applicable;
-(f) contain the information as specified by the Commission;
-(g) contain information which is true and complete in all respects and not misleading;
-(h) be lodged with the Commission Office or relevant State or Regional Committee Office;
-and
-(i) be lodged with the relevant Submission fee.
+Every submission shall be carried out in accord with the following stipulations:
+(a) it shall be in writing;
+(b) it shall be in Myanmar or, if desired, it may be both in Myanmar and English;
+(c) Where it is a proposal, a summary of the proposed investment shall be in Myanmar or, if desired, it may be both in Myanmar and English;
+(d) it shall be signed by a relevant applicant;
+(e) the stipulated form shall be completed;
+(f) it shall contain the information prescribed by the Commission;
+(g) it shall contain the information which is true and complete and shall not be disclosed fraudulently;
+(h) it shall be submitted to the Commission Office or relevant Region or State Committee Office; and
+(The Myanmar Investment Rules)
+(i) the relevant application fee shall be paid.

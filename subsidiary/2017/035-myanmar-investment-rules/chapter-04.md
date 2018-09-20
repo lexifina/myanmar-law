@@ -1,2 +1,2 @@
 # Chapter IV
-Investment Screening Applications and Guidance Issuance
+Submission of Investment Screening Application and Issuance of Guidance

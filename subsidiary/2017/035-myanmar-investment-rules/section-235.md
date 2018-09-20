@@ -1,3 +1,2 @@
 # Section 235
-If the Investor or Investment has already enjoyed tax exemptions or reliefs under the Law, it shall not be entitled to enjoy them again under this Law.
-Unofficial Translation
+If the investor investment has already enjoyed tax exemptions or reliefs under this Law, tax exemptions or reliefs shall not be entitled again under this Law.

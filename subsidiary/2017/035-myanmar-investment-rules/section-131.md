@@ -1,2 +1,2 @@
-# Section 131 Investor shall be able to implement the change of use procedure in accord with the law
-Where land for which the Investor is applying for a Land Rights Authorisation is located in a designated zone, such as industrial zone, hotel zone or trading zone, the Commission is not required to obtain any recommendation or approval in order to issue the Land Rights
+# Section 131
+The Commission or Region or State Committee may, without obtaining any recommendation or approval, directly permit the land use right to the investor, when the investor applies the right to use land located in the relevant business zone, such as the industrial zone, hotel zone and trading zone to operate the relevant business.

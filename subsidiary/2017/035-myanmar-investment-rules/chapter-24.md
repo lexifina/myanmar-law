@@ -1,2 +1,3 @@
 # Chapter XXIV
-Administrative penalties
+Administrative Penalties
+(The Myanmar Investment Rules)

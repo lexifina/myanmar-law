@@ -1,2 +1,2 @@
 # Section 127
-In assessing the Land Rights Authorisation application in accordance with rule126the
+When assessing the land use application in accordance with rule 126, the Commission shall determine whether is met with the criteria or not.

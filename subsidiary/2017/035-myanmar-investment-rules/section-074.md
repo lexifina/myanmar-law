@@ -1,2 +1,2 @@
-# Section 74 Investor or its Subsidiary
-The Commission or relevant State or Regional Committee may require the Investor to provide more information relevant to the Endorsement application at any stage of the process.
+# Section 74
+The Commission or relevant Region or state Committee may request more information relating to the endorsement application at any stage of the assessment process of endorsement application to the investor.

@@ -1,2 +1,2 @@
 # Section 181
-The Investment Monitoring Division may request support One Stop Service departments including support in carrying out site inspections. The relevant Authority shall provide the necessary information and support.
+The Investment Monitoring Division may request necessary supports, including on-site inspections from government departments, government organizations and One Stop Service departments. The respective government departments and government organizations shall provide necessary information and supports.

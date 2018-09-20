@@ -1,4 +1,4 @@
 # Section 41
-(a) Subject to sub-section (b), an Investor must submit a Proposal to the Commission if the Investment requires a Permit under section 36 of the Law and make investment only after obtaining the Permit.
-(b) If an Investor makes Investment in other Investor or business entity that holds the Permit, it shall not require to obtain the Permit according to sub-section (a) except for any Investment covered by rule 237.
-(c) The Investor must deposit the application fees for Proposal determined by the
+(a) Where a proposed investment subject to sub rule (b) is involved in the investment in section 36 of the Law, an investor shall submit a proposal to the Commission to obtain permit and invest only after obtaining a permit.
+(b) If another investor or business organization, who holds the permit, desires to make the proposed investment, it shall not require further obtaining the permit under subsection (a) except any investment involved in rule 237.
+(c) The investor shall pay the application fees for the proposal, prescribed by the Commission.

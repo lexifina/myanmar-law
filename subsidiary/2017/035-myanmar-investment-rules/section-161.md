@@ -1,5 +1,6 @@
 # Section 161
-Any application or other submission made for One Stop Service will be considered duly submitted if all the conditions specified in the relevant application or other submission process have been satisfied. The relevant Authority may decide not to accept, or may subsequently reject, any application or other submission:
-(a) which requires the payment of a fee or the granting of other type of security to the relevant Authority;
-(b) if the applicable application or submission requirements have not been met; or
-(c) if officers from the relevant Authority authorised to assess the application or submission have not been appointed.
+If any application submitted for One Stop Service is consistent with all the conditions of the relevant application or other submission process, it shall be deemed as to be duly submitted. The relevant
+(The Myanmar Investment Rules) government department and government organization may determine not to accept or reject the following applications or other applications for one stop service:
+(a) the application or submission which requires the payment of the fees or other type of security to the relevant government department and government organization;
+(b) the application or submission that is inconsistent with or have not been met the requirements; or
+(c) no appointment of any officer of the government department and government organization to assess the application or submission yet.

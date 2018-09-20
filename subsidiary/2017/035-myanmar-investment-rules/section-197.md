@@ -1,2 +1,2 @@
 # Section 197
-The Investor must, during the operation period under the Permit of the Commission, submit its operating report quarterly in the prescribed form.
+The investor shall, during the operation period under the permit of the Commission, submit business report quarterly in the form prescribed by the Commission.

@@ -1,2 +1,2 @@
 # Chapter IX
-Land Rights Authorisation Application
+Submission and Assessment of Land Use Application

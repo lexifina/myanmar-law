@@ -1,7 +1,7 @@
 # Section 171
-The notices submitted under rule 170 must be:
-(a) in writing;
-(b) in Myanmar language or both in Myanmar and English language.
-(c) signed by the applicant;
-(d) lodged with the application fees; and
-(e) attached with the required documents.
+The notices sent under rule 170 shall be submitted as follows:
+(a) it shall be in writing;
+(b) it shall be written in Myanmar or both Myanmar and English if desired;
+(c) it shall be signed by the applicant;
+(d) the applicant shall pay the service fees for relevant application; and
+(e) it shall be attached together with the required documents.

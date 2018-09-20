@@ -1,8 +1,8 @@
 # Section 126
-The Commission must assess every application for a Land Rights Authorisation and determine whether to issue a Land Rights Authorisation after considering the objectives, principles, rights and responsibilities in the Law and the following criteria:
-(a) the Investor is acting, and the Investment will be made, in accordance with the laws of the Union;
-(b) the application for Land Rights Authorisation is in accordance with the Law;
-(c) the Investor holds or is to be granted a Permit or Endorsement in respect of the Investment;
-(d) the land over which the Investor has applied for a Land Rights Authorisation is able to be used for the purposes contemplated in the Investment under applicable laws, whether presently or following the completion of a change of use or similar statutory procedure;
-and
-(e) if the Investor’s proposed use of the land will or may be likely to require any significant alteration of topography or elevation of the land, whether such alteration is likely to have a material adverse effect on the environment which cannot be reasonably mitigated.
+The Commission shall determine whether to issue the land use right or not after consideration the land use application is consistent with the following criteria, including objectives, principles, rights and responsibilities in the Law:
+(a) acting and making an investment in accordance with the laws of the Union;
+(b) submission of the land use application in accordance with the Law;
+(The Myanmar Investment Rules)
+(c) being obtained or being permitted by the investor a permit or endorsement in respect of the investment;
+(d) on the proposed land being able to be used by the investor for the investment objectives under applicable law at the present time or at the completion of the change of the land use right or similar statutory procedures; and
+(e) requirement to make significantly alteration of topography or elevation of the proposed land or being likely to make alteration of topography or elevation of the proposed land by the investor, and being unable to mitigate properly the impact, arising a material adverse impact on the environment due to such change.

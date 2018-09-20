@@ -1,2 +1,2 @@
 # Section 206
-If the Investor is desirous to appoint a foreigner as senior management, technician expert or consultant according to section 51 (a) of the Law, it shall submit such foreigner’s passport, expertise evidence or degree and profile to the Commission Office for approval.
+If the investor desires to appoint expert foreigner as senior manager, technical and operational expert or advisor according to subsection(a) of the section 51 of the Law, he shall submit the application attached with passport, expertise evidence or degree certificate and summary of biography of such foreigner to the Commission and obtain the approval.

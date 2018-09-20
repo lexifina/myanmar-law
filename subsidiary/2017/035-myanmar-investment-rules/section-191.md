@@ -1,5 +1,4 @@
 # Section 191
-It is a condition of every Permit that the Commission’s prior Approval is required if a transfer
-(or series of transfers) of shares or business referred to in section 72 would result in a person who is not a Related Body Corporate of the Investor acquiring:
-(a) majority ownership or control of the Investor; and
-(b) more than 50% of the assets of the Investor.
+In transfer of shares or business directly or indirectly under section 72 of the Law, if the investor transfers to a person who is not a related body corporate of the investor, prior approval of the Commission shall be taken in the following matters:
+(a) taking and transferring majority ownership or control of the investor; and
+(b) taking and transferring more than 50% of the assets owned by the investor.

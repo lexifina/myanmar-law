@@ -1,2 +1,2 @@
 # Section 149
-A Proposal Assessment Team shall be formed by notification to assist the Commission to review Proposals comprising officers from the Ministry or any other Authority.
+The Commission shall, in assessing the applications, form the Proposal Assessment Team by notification to assist the Commission, which comprises with the officers from the Ministries, relevant government department and government organization and assign duty to the team.

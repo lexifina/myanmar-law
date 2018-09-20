@@ -1,2 +1,2 @@
 # Section 19
-With limiting the application of any other law, an Investment which is not subject to a notification referred to in rule 17 will not be considered to be a Restricted Investment under the
+Notwithstanding any limitation in any other laws, an investment activity not included in the notification referred to in rule 17 shall not be stipulated to be a restricted investment activity under the Law.
