@@ -1,0 +1,2 @@
+# Section 114 Re-assessment of warehoused goods when damaged
+If any goods upon which duties are leviable ad valorem or on a tariff valuation receive damage through unavoidable accident after they have been entered for warehousing and assessed under section 87, and before they are cleared for home consumption, they shall, if the owner so desires, be re-assessed for duty according to their actual value, and a new bond for the same may, at the option of the owner, be executed for the unexpired term of warehousing.

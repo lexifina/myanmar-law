@@ -1,0 +1,7 @@
+# Section 106 Transmission of account of goods to officers at port of destination
+When permission is granted for the removal of any goods from one warehousing port to another under section 105, an account containing the particulars thereof shall be transmitted by the proper officer of the port of removal to the proper officer of the port of destination;
+Bond for due arrival and rewarehousing.
+and the person requiring the removal shall before such removal enter into a bond, with one sufficient surety, in a sum equal at least to the duty chargeable on such goods, for the due arrival and re-warehousing thereof at the port of destination within such time as the Director-General of Customs directs.
+Such bond may be taken by the proper officer either at the port of removal or at the port of destination as best suits the convenience of the owner.
+If such bond is taken at the port of destination, a certificate thereof, signed by the proper officer of such port, shall, at the time of the removal of such goods, be produced to the proper officer at the port of removal ; and such bond shall not be discharged unless such goods are produced to the proper officer, and duly re-warehoused at the port of destination within the time allowed for such removal, or are otherwise accounted for to the satisfaction of such officer ; nor until the full duty due upon any deficiency of such goods, not so accounted for, has been paid.
+<Amendment 09.03.1956, 17.03.2015>

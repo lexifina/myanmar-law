@@ -1,0 +1,2 @@
+# Section 197 No compensation for loss or injury except on proof of neglect or wilful act
+No owner of goods shall be entitled to claim from any officer of Customs compensation for any loss or damage occurring to such goods at any time while they remain or are lawfully detained in any custom-house, or on any custom-house wharf, or under charge of any officer of Customs, unless it be proved that such loss or damage was occasioned by the neglect or wilful act of such officer of Customs.

@@ -1,0 +1,4 @@
+# Section 206 Remission of duty and compensation to owner in certain cases
+If, in any case relating to the removal of goods from a warehouse without payment of duty, the person offending be an officer of Customs not acting in execution of his duty, and be prosecuted to conviction by the owner of such goods, no duty shall be payable in respect of such goods. For any damage so occasioned by such officer, the Director-General of Customs, or the Competent Customs Official with the sanction of the Director-General of Customs, shall make due compensation to such owner :
+Provided that compensation the amount of money prescribed by the Director-General of Customs from time to time shall be paid with the sanction of the Union Ministry of Planning and Finance.
+<Amendment 09.03.1956, 21.09.1959, 17.03.2015, 06.12.2018>

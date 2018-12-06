@@ -1,0 +1,5 @@
+# Section 37 Alteration of import-duty or tariff-valuation
+The rate of duty and the tariff valuation (if any) applicable to any goods imported shall be the rate and valuation in force on the date on which the import declaration thereof is delivered to the Competent Customs Official under section 86 :
+Provided that, if such goods are warehoused under this Act, the rate and valuation (if any) applicable thereto shall be the rate and valuation in force on the date of the actual removal of such goods from the warehouse in the case of goods delivered out of a warehouse for home consumption, and in the case of goods delivered out of a warehouse for removal under bond to be re-warehoused where the duty is paid on such goods without their being re-warehoused, the rate and valuation (if any) in force on the date on which duty is paid.
+Explanation.—A import declaration shall, for the purposes of this section, be deemed to be delivered when it is first presented to the proper officer of Customs.
+<Amendment 17.03.2015>

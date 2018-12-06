@@ -1,0 +1,5 @@
+# Section 79 Power to prohibit plying of unlicensed cargo-boats
+The Director-General of Customs may declare with regard to any customs-port, by notification in the Gazette, that, after a date therein specified, no boat not duly licensed and registered shall be allowed to ply as a cargo-boat for the landing and shipping of merchandise within the limits of such port.
+Issue of licences and registration of cargo-boats.
+In any port with regard to which such notification has been issued, the Director-General of Customs or other officer whom the Director-General of Customs appoints in this behalf may, subject to such rules and on payment of such fees as the Director-General of Customs from time to time prescribes by notification in the Gazette, issue licences for and register cargo-boats. Such officer may also, subject to rules so prescribed, cancel any licence so issued.
+ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ <Amendment 09.03.1956, 17.03.2015> Power to require goods to be weighed or measured on board before landing or after shipment.

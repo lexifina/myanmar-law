@@ -1,0 +1,3 @@
+# Section 21 Goods partially composed of dutiable articles
+Except as otherwise expressly provided by any law for the time being in force, goods whereof any article liable to duty under this Act forms a part or ingredient may be chargeable with the full duty which would be payable on such goods if they were entirely composed of such article, or, if composed of more than ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ one article liable to duty, then with the full duty which would be payable on such goods if they were entirely composed of the article charged with the highest rate of duty.
+<Amendment 21.09.1959>

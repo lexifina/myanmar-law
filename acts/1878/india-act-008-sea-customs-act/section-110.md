@@ -1,0 +1,2 @@
+# Section 110 Clearance of bonded goods for home consumption
+Any owner of goods warehoused may, at any time within three years from the date of the bond executed under section 92 in respect of such goods, clear such goods for home consumption by paying (a) the duty assessed on such goods under section 87, or, where the duty on such goods is altered under the provisions hereinafter contained, such altered duty; and (b) all rent, penalties, interest and other charges payable to the Competent Customs Official in respect of such goods.

@@ -1,0 +1,2 @@
+# Section 89 Clearance for home consumption
+When the owner of any goods entered for home consumption, and (if such goods be liable to duty) assessed under section 87, has paid the import-duty (if any) assessed on such goods and any charges payable under this Act in respect of the same, the Customs officer may make an order clearing the same, and such order shall be sufficient authority for the removal of such goods by the owner.

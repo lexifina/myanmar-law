@@ -1,0 +1,4 @@
+# Section 158
+Before any coasting-conveyance departs from the port of lading, or, when there are more ports of lading than one, the first port of lading, the master shall fill in, sign and deliver to the Competent Customs Official a manifest in duplicate, containing a true specification of all goods to be carried in such conveyance, in such form, and accompanied by such shipping bills or other documents, as may from time to time be prescribed by the Director-General of Customs.
+If the Competent Customs Official sees no objection to the departure of the conveyance, he shall retain the duplicate and return the original manifest, dated and signed by him, together with its accompaniments; and such manifest shall be the ; port-clearance of the conveyance, unless, under the general orders of the Director-General of Customs, a separate port-clearance be prescribed.
+<Amendment 09.03.1956, 17.03.2015>

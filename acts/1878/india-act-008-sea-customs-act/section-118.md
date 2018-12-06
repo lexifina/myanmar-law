@@ -1,0 +1,5 @@
+# Section 118
+If any warehoused goods are removed from the warehouse in contravention of section 102; or if any such goods have not been removed from the warehouse at the expiration of the time during which such goods are permitted by section 103 to remain in such warehouse ; or if any goods in respect of which a bond has been executed under section 92 and which have not been cleared for home consumption or shipment, or removed under this Act, are lost or destroyed otherwise than as provided in section 100 or as mentioned in section 122, or are not accounted for to the satisfaction of the Competent Customs Official ; or if any such goods have been taken under section 100 as samples without payment of duty;
+Collector may demand duty etc.
+the Competent Customs Official may thereupon demand, and the owner of such goods shall forthwith pay, the full amount of duty chargeable on account of such goods, together with all rent, penalties, interest and other charges payable to the Competent Customs Official on account of the same.
+<Amendment 17.03.2015>

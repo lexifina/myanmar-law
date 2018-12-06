@@ -1,0 +1,3 @@
+# Section 34A Abatement of duty on goods on which duty is levied on quantity
+Where the Competent Customs Official is satisfied that any goods on which duties are levied on quantity and not on value, and which are of a kind to which the Union Ministry of Planning and Finance has, by notification in the Gazette, declared that the provisions of this section shall apply, have before delivery of the import declaration deteriorated to the extent of more than one-tenth of their value, he may allow an abatement of duty proportionate to the extent of such deterioration.
+<Amendment 17.03.2015, 06.12.2018>

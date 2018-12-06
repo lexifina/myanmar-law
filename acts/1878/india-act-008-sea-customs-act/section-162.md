@@ -1,0 +1,5 @@
+# Section 162 Discharge of cargo
+When permission has been granted by the Competent Customs Official for the discharge of cargo from any coasting-conveyance-
+(a) if the conveyance has not touched at any intermediate foreign port in the course of her voyage, and has not on board any dutiable goods, the cargo may be forthwith landed and removed by the owner without entry thereof at the custom-house and clearance for home consumption, but subject to such general check and control as the Director-General of Customs may from time to time by rules prescribe ;
+(b) if the conveyance has so touched at any such port or has on board any such goods, such conveyance shall be subject to all the provisions of Chapter VII of this Act relating to conveyances arriving and such goods, and until such goods have been duly discharged all other goods on board shall be subject to the provisions of Chapter IX of this Act relating to goods imported.
+<Amendment 09.03.1956, 17.03.2015> ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ

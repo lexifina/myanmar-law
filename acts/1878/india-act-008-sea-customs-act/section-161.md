@@ -1,0 +1,3 @@
+# Section 161 Power to require bond before port clearance is granted
+The Competent Customs Official may, for sufficient reason, refuse port clearance to any coasting-conveyance declared to be bound to, or about to touch at, any customs-port, unless the owner or master gives a bond, with such security as the Competent Customs Official deems sufficient, for the production to the Competent Customs Official of a certificate from the proper officer of the port to which such conveyance is said to be bound of her arrival at such port within a reasonable time to be prescribed in each case by the Competent Customs Official.
+<Amendment 17.03.2015>
