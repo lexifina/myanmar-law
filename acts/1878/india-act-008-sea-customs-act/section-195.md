@@ -1,0 +1,4 @@
+# Section 195 Power to take samples of goods
+(1) The Competent Customs Official may, on the entry or clearance of any goods or at any time while such goods are being taken out or while necessary functions are being carried out by the custom-house, take samples of such goods, for examination or for ascertaining the value thereof on which duties are payable, or for any other necessary purpose. Every such sample may be restored to him either selling or giving it originally according with his consent.
+(2) The articles intended for home consumption as food or goods which consist of drugs are entitled to take samples in order to inspect under this sub-section. In making laboratory test on such sample goods, the value of sample goods and all expenses shall be borne by the owner.
+<Amendment 17.03.2015>

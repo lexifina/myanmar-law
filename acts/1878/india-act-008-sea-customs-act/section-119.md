@@ -1,0 +1,6 @@
+# Section 119 Procedure on failure to pay duty, etc
+If any owner fails to pay any sum so demanded, the Competent Customs Official may forthwith either proceed upon the bond executed under section 92, or cause such portion as he thinks fit of the goods (if ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ any) in the warehouse on account of which the amount is due to be detained with a view to the recovery of the demand;
+and if the demand be not discharged within ten days from the date such detention (due notice thereof being given to the owner), the goods so detained may be sold by public auction.
+The net proceeds of any sale so made of goods so detained shall be written off upon the bond in discharge thereof to the amount received, and if any surplus be obtained from such sale, beyond the amount of the demand, such surplus shall be paid to the owner of the goods: Provided that application for the same be made within one year from the sale, or that sufficient cause be shown for not making the application within such period.
+No transfer or assignment of the goods shall prevent the Competent Customs Official from proceeding against such goods in the manner above provided for any amount due thereon.
+<Amendment 21.09.1959, 17.03.2015>

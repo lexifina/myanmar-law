@@ -1,0 +1,2 @@
+# Section 145 Spirit for export to be taken direct from distillery to custom-house under pass
+Spirit intended for exportation under bond for the excise-duty shall, except when provision is made by any enactment for the time being in force for its being intermediately deposited in a licensed warehouse, be taken from the distillery direct to the custom-house, under passes to be granted for that purpose by the officers of Excise.

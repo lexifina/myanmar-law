@@ -1,0 +1,4 @@
+# Section 140 Notice of non-shipment or re-landing, and return of duty thereon
+If any goods mentioned in a shipping bill or manifest be not shipped, or be shipped and afterwards re-landed, the owner shall, before the expiration of five clear working days after the conveyance on which such goods were intended to be shipped, or from which they were re-landed, has left the port, give information of such short-shipment or re-landing to the Competent Customs Official.
+Upon an application being made to the Competent Customs Official, any duty levied upon goods not shipped, or upon goods shipped and afterwards re-landed, shall be refunded to the person on whose behalf such duty was paid: Provided that no such refund shall be allowed unless information has been given as above required.
+<Amendment 17.03.2015> Goods re-landed or transhipped from a conveyance returning to port, or putting into another port.

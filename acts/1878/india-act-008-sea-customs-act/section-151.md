@@ -1,0 +1,4 @@
+# Section 151
+Notwithstanding anything in the Tariff Law, if spirit manufactured in the Republic of the Union of Myanmar upon which excise-duty has been paid is exported from one customs- port to another, and the rate of local excise-duty at the port of importation is higher than that already paid upon such spirit, a differential duty shall be charged thereon, at such rate as the Union Ministry of Planning and Finance may, by notification in the Gazette, from time to time prescribe :
+Provided that the Union Minister for Planning and Finance may authorize the import of such spirit without the payment of the differential duty at the port of importation when the spirit is to be delivered into a warehouse appointed by the Union Minister for Planning and Finance in this behalf, and the differential duty is to be paid on the removal of the spirit from a warehouse so appointed.
+<Amendment 21.09.1959, 18.06.1989, 17.03.2015, 06.12.2018>

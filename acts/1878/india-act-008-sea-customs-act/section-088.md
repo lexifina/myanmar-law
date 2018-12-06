@@ -1,0 +1,9 @@
+# Section 88
+If any goods are not entered and cleared for home consumption or warehoused within two months from the date of entry of the conveyance, such goods may, after due notice to the owner, if his address can be ascertained, be sold by public auction, and the proceeds thereof shall be applied, first, to the payment of freight, primage and general average, if the goods are held by the Competent Customs Official subject to such charges under notice given under section 83, 84 or 85, next to the payment of the duties which would be leviable on such goods if they were then cleared for home consumption, and next to the payment of the other charges (if any) payable to the Competent Customs Official in respect of the same.
+ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ The surplus, if any, shall be paid to the owner of the goods, on his application for the same : Provided that such application be made within one year from the sale of the goods, or that sufficient cause be shown for not making it within such period.
+Power to direct sale of perishable goods.
+If any goods of which the Competent Customs Official has taken charge under section 83, 84 or 85 be of a perishable nature, the Competent Customs Official may at any time direct the sale thereof, and shall apply the proceeds in like manner:
+Proviso.
+Provided that, where any goods liable to be sold under this section are arms, ammunition or military stores, they may be sold or otherwise disposed of at such place (whether within or without the Republic of the Union of Myanmar), and in such manner, as the Union Ministry of Planning and Finance may direct:
+Provided also that nothing in this section shall authorize the removal for home consumption of any dutiable goods without payment of duties thereon.
+<Amendment 21.09.1959, 18.06.1989, 17.03.2015, 06.12.2018>

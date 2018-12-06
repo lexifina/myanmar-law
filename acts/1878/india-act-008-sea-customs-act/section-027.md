@@ -1,0 +1,3 @@
+# Section 27 Goods derelict and wreck
+All goods derelict; jetsam; flotsam and wreck, brought or coming into or found in any place in the Republic of the Union of Myanmar, shall be subject to the same duties, if any, to which goods of the like kind are for the time being subject on importation at any customs-port, and shall in other respects be dealt with as if they were imported from a foreign port, unless it be shown to the satisfaction of the Competent Customs Official that such goods are the produce or manufacture of any place from which they are entitled to be admitted duty-free.
+<Amendment 21.09.1959, 18.06.1989, 17.03.2015>

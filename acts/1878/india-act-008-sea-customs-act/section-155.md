@@ -1,0 +1,4 @@
+# Section 155
+When, by any law for the time being in force, a special duty is imposed on denatured spirit, the Union Ministry of Planning and Finance may make rules for ascertaining and determining what spirit imported into the Republic of the Union of Myanmar shall be deemed to be denatured spirit for the purposes of ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ such law, and for causing such spirit to be denatured, if necessary, by officers of Government at the expense of the person importing the same, before the customs-duties leviable thereon are levied.
+In the absence of any such rules, or if any dispute arises as to their applicability, the Director-General of Customs shall decide what spirit is subject only to the said special duty, and such decision shall be final.
+<Amendment 09.03.1956, 18.06.1989,17.03.2015, 06.12.2018>

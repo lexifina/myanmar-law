@@ -1,0 +1,4 @@
+# Section 39 Payment of duties short- levied or erroneously refunded
+When customs-duties or charges have been short-levied through inadvertence, error, collusion or misconstruction on the part of the officers of Customs, or through mis-statement as to customs value, quantity or description on the part of the owner, or when any such duty or charge, after having been levied, has been, owing to any such cause, erroneously refunded, ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ the person chargeable with the duty or charge so short-levied, or to whom such refund has erroneously been made, shall pay the deficiency or repay the amount paid to him in excess, on demand being made within seven years from the date of the first assessment or making of the refund;
+and the Competent Customs Official may refuse to pass any goods belonging to such person until the said deficiency or excess be paid or repaid.
+<Amendment 09.03.1956, 17.03.2015>

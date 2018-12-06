@@ -1,0 +1,5 @@
+# Section 123 Responsibility of warehouse-keeper
+The warehouse-keeper in respect of goods lodged in a Public Customs Warehouse, and the licensee in respect of goods lodged in a Private Customs Warehouse, shall be responsible for their due reception therein and delivery therefrom, and for their safe custody while deposited therein, according to the quantity, weight or gauge reported by the Custom-house officer who has assessed such goods, allowance being made, it necessary, for ullage and wastage as provided in sections 116 and 117 :
+Compensation for loss or injury.
+Provided that no owner of goods shall be entitled to claim from the Competent Customs Official, or from any keeper of a Public Customs Warehouse, compensation for any loss or damage occurring to such goods while they are being passed into or out of such warehouse, or while they remain therein, unless it be proved that such loss or damage was occasioned by the wilful act or neglect of the warehouse-keeper or of an officer of Customs.
+<Amendment 17.03.2015, 06.12.2018>

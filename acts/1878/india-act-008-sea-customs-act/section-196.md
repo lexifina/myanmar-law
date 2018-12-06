@@ -1,0 +1,2 @@
+# Section 196
+The unshipping, carrying, shipping and landing of all goods, and the bringing of them to the proper place for examination or weighing, and the putting of them into and out of the scales, and the opening, unpacking, bulking, sorting, lotting, marking and numbering of goods, where such operations are necessary or permitted, and the removing of goods to, and the placing of them in, the proper place of deposit, shall be performed by or at the expense of the owner of such goods.

@@ -1,0 +1,4 @@
+# Section 148 Duty on spirit exported under bond from one Myanmar port to another
+Notwithstanding anything in the Tariff Law, spirit exported under bond for excise-duty from any customs-port to any other customs-port shall be charged at the port of importation with excise-duty the ordinary rate to which the spirit of the like kind and strength is liable a such port:
+Provided that the Union Minister for Planning and Finance may authorize the import of such spirit without the payment of that duty at the port of importation when the spirit is to be delivered into a warehouse appointed by the Union Minister for Planning and Finance in this behalf, and the excise-duty thereon is to be paid on the removal of the spirit from a warehouse so appointed.
+<Amendment 21.09.1959, 18.06.1989,17.03.2015, 06.12.2018>

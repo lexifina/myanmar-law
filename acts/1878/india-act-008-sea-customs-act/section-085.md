@@ -1,0 +1,8 @@
+# Section 85 Power to permit immediate discharge
+Notwithstanding anything contained in sections 83 and 84, the Competent Customs Official in any customs-port to which the Director-General of Customs, by notification in the Gazette, declares this section to be applicable, may permit the master of any conveyance, immediately on receipt of an order under section 57 or a special pass under section 59, to discharge the cargo of such conveyance or any portion thereof into the custody of the ship's agents, if willing to receive the same, for the purpose of landing the same forthwith-
+(a) at the custom-house or any specified landing-place or wharf ; or
+(b) at any landing-place or the wharf belonging to the Myanmar Port Authority or the government organization or private or public company.
+Any ship's agent so receiving such cargo or portion shall be bound to discharge all claims for damage or short delivery which may be established in respect of the same by the owner thereof, and shall be entitled to recover from such owner his charges for service rendered, but not for commission or the ပင်လယ်ရေရ ကြောင််းအရကြောက်ခွန်အက်ဥပရေ like, where any agent for the landing of such cargo or portion has been previously appointed by the owner and such appointment is unrevoked.
+The Competent Customs Official shall take charge of all goods discharged under clause (a) of this section, and otherwise proceed in relation thereto as provided in sections 83 and 88.
+A public body or company at whose landing place or wharf any goods are discharged under clause (b) of this section shall not permit the same to be removed without an order in writing from the Competent Customs Official.
+<Amendment 09.03.1956, 17.03.2015>

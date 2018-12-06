@@ -1,0 +1,5 @@
+# Section 103 Period for which goods may remain warehoused under bond
+Any goods warehoused may be left in the warehouse in which they are deposited, or in any warehouse to which they may in manner hereinafter provided be removed, till the expiry of three years after the date of the bond executed in relation to such goods under section 92. The owner of any goods remaining in a warehouse on the expiry of such period shall clear the same for home consumption or shipment in manner hereinafter provided :
+Goods in Private Customs Warehouse on cancellation if licence.
+Provided that when the licence for any Private Customs Warehouse is cancelled, and the Competent Customs Official gives notice of such cancelment to the owner of any goods deposited in such warehouse, such owner shall in manner hereinafter provided, and within seven days from the date on which such notice is given, remove such goods to another warehouse or clear them for home consumption or shipment.
+<Amendment 17.03.2015, 06.12.2018> Of the Removal of Goods from one Warehouse to another.
