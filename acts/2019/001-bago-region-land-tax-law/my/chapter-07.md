@@ -1,2 +1,2 @@
-# အခန်း(၇)
-ကောင်စီဝင်အဖြစ်မှ ရပ်စဲခြင်း
+# Chapter 7
+Delisting from Land Tax List

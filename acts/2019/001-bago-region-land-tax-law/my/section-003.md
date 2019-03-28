@@ -1,12 +1,21 @@
-# ပုဒ်မ ၃
-ဤဥပဒေ၏ ရည်ရွယ်ချက်များမှာ အောက်ပါအတိုင်းဖြစ်သည်-
-(က) အရည်အသွေးပြည့်ဝ၍ ထိရောက်မှုနှင့် လုံ�ခုံမှုရှိသော တိုင်းရင်းဆေးပညာဖြင့် ကျန်းမာရေး စောင့်ရှောက်မှုပေးနိုင်ရန်၊
-( ခ ) တိုင်းရင်းဆေးဆရာများအား မိမိတို့၏ ကျင့်ဝတ်သိက္ခာနှင့် စည်းကမ်းများကို လိုက်နာစေရေး ကြီးကြပ်ထိန်းသိမ်းနိုင်ရန်၊
-( ဂ ) တိုင်းရင်းဆေးပညာ ခေတ်မီဖွံ့ဖြိုးတိုးတက်စေရန် အဆင့်အတန်းမြင့်မားစွာ စဉ်ဆက် မပြတ်လေ့ကျင့်သင်ကြားရေး၊ အသက်မွေးဝမ်းကျောင်းပြုရေး၊ တိုင်းရင်းဆေးပညာ သုတေသနလုပ်ငန်းများ ဖွံ့ဖြိုးတိုးတက်ရေးတို့နှင့်စပ်လျဉ်း၍ သက်ဆိုင်ရာအစိုးရဌာန၊
-အစိုးရအဖွဲ့အစည်းများ၊ ပြည်တွင်းပြည်ပအဖွဲ့အစည်းများနှင့် ပူးပေါင်းဆောင်ရွက် နိုင်ရန်၊
-(ဃ) တိုင်းရင်းဆေးဆရာများ၏ ဆေးပညာအရည်အသွေးနှင့် ဂုဏ်သိက္ခာကို ထိန်းသိမ်းမြှင့်တင် နိုင်ရန်၊
-( င ) ပြည်သူများအတွက် အရည်အသွေးပြည့်ဝပြီး အစွမ်းထက်မြက်၍ ဘေးဥပဒ်ကင်းသော တိုင်းရင်းဆေးဝါးများ ထွက်ပေါ်လာရေးအတွက် တိုင်းရင်းဆေးဝါးထုတ်လုပ်ရေးနှင့် အရည်အသွေး ထိန်းသိမ်းရေးကိစ္စရပ်များကို တိုင်းရင်းဆေးဝါးဥပဒေနှင့်အညီ အ�ကံပြု ပူးပေါင်းဆောင်ရွက်ရန်၊
-( စ ) တိုင်းရင်းဆေးပညာနှင့်သက်ဆိုင်သော အယူအဆသဘောတရားများ၊ ကုထုံးနည်းစနစ်များ၊
-ဆေးဝါးများနှင့်ဆိုင်သော အသိဉာဏ်ပစ္စည်းဆိုင်ရာ မူပိုင်ခွင့်ကိစ္စရပ်များကို တည်ဆဲ ဥပဒေများနှင့်အညီ ကြီးကြပ်ကွပ်ကဲနိုင်စေရန်၊
-(ဆ) တိုင်းရင်းဆေးပညာ၏ သမားစဉ်ကုထုံးနည်းစနစ်များနှင့် အစွမ်းထက် တိုင်းရင်းဆေးဝါးများကို တိမ်မြုပ်ပျောက်ကွယ်မှု မရှိစေရန်၊ ပိုမိုတိုးတက်ပြန့်ပွားစေရန်နှင့် ကာကွယ်ထိန်းသိမ်းရန်၊
-( ဇ ) တိုင်းရင်းဆေးပညာ ဖွံ့ဖြိုးတိုးတက်ရေးနှင့် တိုင်းရင်းဆေးပညာရှင်များ စည်းလုံး ညီညွတ်ရေးတို့အတွက် ပညာရပ်ဆိုင်ရာအသင်းအဖွဲ့များ ဖွဲ့စည်းရာတွင် ပေါင်းစပ်ညှိနှိုင်း ဆောင်ရွက်နိုင်ရန်။
+# Section 3 Region
+The following expressions contained in this Law shall have the meanings of the following:
+(A) Farmland means farmland; Land Kaing Kyun Land Land for sale Land planted with perennials; ဓ နိ မ ြေ၊ Garden land produce, It is called a flower garden. Land designated as Myay Nu Island. The term includes township boundaries; Residential houses within the village boundaries; Religious buildings and grounds; Excludes public lands not used for agriculture.
+(B) Region means Bago Region .
+(C) Government means the Bago Region Government.
+(D) Prime Minister means the Prime Minister of the Bago Region Government.
+(E) Village means the area demarcated under the Ward or Village Tract Administration Law as a village in an area not included in the relevant township boundary.
+( F ) Village tract means a village or An area demarcated by a ward or village tract administration law as a group of villages, either as a group or as a group.
+(G) Ward means the area within the relevant township boundary as the ward formed by the ward or village tract administration law.
+(H) Ward or Village Tract Administrator means a person appointed under the Ward or Village Tract Administration Law to carry out the relevant ward or village tract administration activities.
+(I) Land Revenue Officer means the Region; District Township General Administration Department Administrators
+(J) Land tax assessment department means agriculture; Ministry of Livestock and Irrigation, Department of Land Management and Statistics.
+(K) Land Tax Collection Department means the General Administration Department of the Ministry of the Union Government.
+(L) Land tax means the tax prescribed for assessment under this Law.
+(M) Assessment means the scrutiny and preparation to collect the land tax payable by the assessee under this Law.
+(D) Taxpayer means the person or organization to pay tax under this Law.
+(O) Agricultural year means the year beginning on July 1 and ending on June 30.
+(A) Land tax arrears means a land tax which is not paid within the prescribed date or until the due date.
+(Q) Failure to pay the land tax means the taxpayer who fails to pay the land tax levied under this Law.
+(D) Copper pillar business is the work to determine the land tax rate that is up-to-date. Land classification; Classification of land; Standardized harvesting and testing; Compilation of wholesale crop price list; Inspection of agricultural production costs; And land tenure investigations.
+Chapter (2) the purpose

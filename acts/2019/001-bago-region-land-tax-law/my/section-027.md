@@ -1,2 +1,2 @@
-# ပုဒ်မ ၂၇
-ကောင်စီသည် ပြည်တွင်းပြည်ပရှိ အဖွဲ့အစည်းများနှင့် အလှူရှင်များက လှူဒါန်းသော ပစ္စည်းများနှင့် အခြားအကူအညီများကို လက်ခံနိုင်သည့်အပြင် တည်ဆဲဥပဒေ စည်းမျဉ်းစည်းကမ်း များနှင့်အညီ တရားဝင် စီမံခန့်ခွဲပိုင်ခွင့်ရှိသည်။
+# Section 27
+According to this law or No court shall have jurisdiction over matters decided in accordance with the law or the rules prescribed by this law.

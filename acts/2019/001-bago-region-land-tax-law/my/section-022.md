@@ -1,2 +1,2 @@
-# ပုဒ်မ ၂၂
-ကောင်စီနှင့် အလုပ်အမှုဆောင်အဖွဲ့တို့သည် မိမိတို့၏ ဆောင်ရွက်ချက်များကို မြန်မာနိုင်ငံ တိုင်းရင်းဆေးဆရာအသင်းနှင့် နှီးနွှယ်အဖွဲ့အစည်းများသို့ ထုတ်ပြန်နိုင်သည့်အပြင် ဦးစီးဌာနနှင့် ဝန်ကြီးဌာနသို့ အသိပေး တင်ပြနိုင်သည်။
+# Section 22
+Those who have been assigned duties and authority must give the taxpayers at least 30 days in advance at least 30 days before the due date.

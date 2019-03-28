@@ -1,2 +1,2 @@
-# ပုဒ်မ ၁၂
-အလုပ်အမှုဆောင်အဖွဲ့၏ သက်တမ်းနှင့်အဖွဲ့ဝင်များ လစ်လပ်သည့်အခါ အစားထိုးခန့်ထားသူ အဖွဲ့ဝင်များ၏သက်တမ်းသည် ကောင်စီ၏ သက်တမ်းနှင့်အညီ ဖြစ်သည်။
+# Section 12
+The Land Tax Collection Department shall collect the land tax assessed under Section 10 of this

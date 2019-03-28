@@ -1,2 +1,3 @@
-# ပုဒ်မ ၂၈
-ကောင်စီသည် ကောင်စီအလုပ်အမှုဆောင်အဖွဲ့နှင့် ရုံးအဖွဲ့တို့၏ လစာနှင့်စရိတ်တို့ကို ကျခံ၍ ရုံးအဆောက်အဦကိုလည်း တာဝန်ယူရမည်။
+# Section 28
+(A) The land tax collected shall be paid to the budget of the Region Government in accordance with the provisions of the applicable law.
+(B) Revenues under sub-section (a) shall be used in accordance with the provisions of the budget law of the Region Government.

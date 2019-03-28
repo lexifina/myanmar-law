@@ -1,5 +1,3 @@
-# ပုဒ်မ ၂၀
-အစည်းအဝေးကို အောက်ပါအတိုင်း ကျင်းပဆောင်ရွက်ရမည် -
-(က) ကောင်စီ၏ ပုံမှန်အစည်းအဝေးကို သုံးလလျှင်တစ်ကြိမ် ကျင်းပပြုလုပ်ခြင်းနှင့် လိုအပ်ပါက အထူးအစည်းအဝေး ကျင်းပခြင်း၊
-( ခ ) အလုပ်အမှုဆောင်အဖွဲ့ အစည်းအဝေးကို တစ်လလျှင်တစ်ကြိမ် ကျင်းပပြုလုပ်ခြင်း နှင့် လိုအပ်ပါက အထူးအစည်းအဝေးကျင်းပခြင်း၊
-( ဂ ) အလုပ်အမှုဆောင်အဖွဲ့၏ ဆောင်ရွက်ချက်များကို ကောင်စီ၏ အနီးကပ်ဆုံး ပုံမှန် အစည်းအဝေးတွင် တင်ပြ၍ အဆုံးအဖြတ်ရယူခြင်း။
+# Section 20
+The Prime Minister shall appoint the Region Administrator, District Administrator Township Administrator The duties and powers of the ward or village tract administrator may be delegated.
+21 Those who have been given responsibilities and authority in exercising their duties and authority in relation to land tax shall be responsible in stages.
