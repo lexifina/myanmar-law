@@ -1,2 +1,3 @@
-# ပုဒ်မ ၂၄
-ကောင်စီသည် ပုဒ်မ ၂၃ ပါ ရုံးအဖွဲ့နှင့်ဌာနများကို လိုအပ်ချက်နှင့်အညီ ပြင်ဆင်ဖွဲ့စည်းနိုင်သည်။
+# Section 24
+The Prime Minister shall appoint the District Administrator, who is assigned duties and powers under Section 20 of this Law. Township Neighborhood If the village tract administrators fail to perform their duties and powers in relation to the land tax; If you use more or less. Termination of duty in the event of misuse; Action must be taken in accordance with existing laws. Upon such revocation, such duties and powers may be assigned to an appropriate officer.
+25 According to Section 20 of this law, those who are assigned to collect land tax shall, in connection with the collection of land tax; Shall be liable for the land tax collected.

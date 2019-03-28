@@ -1,2 +1,2 @@
-# ပုဒ်မ ၃၀
-ကောင်စီသည် မိမိရန်ပုံငွေဖြင့် သီးခြားရပ်တည်နိုင်ရန် ဆောင်ရွက်ရမည်။ မိမိရန်ပုံငွေဖြင့် ရပ်တည်ရာတွင် လုံလောက်မှုမရှိပါက ဝန်ကြီးဌာနမှတစ်ဆင့်အစိုးရအဖွဲ့၏ ခွင့်ပြုချက်ဖြင့် ပြည်ထောင်စု ဘဏ္ဍာရန်ပုံငွေမှ ကျခံသုံးစွဲနိုင်ရန် တင်ပြတောင်းခံနိုင်သည်။
+# Section 30
+Existing law promulgated regarding land tax assessment; Rules and regulations Order Instructions and procedures may continue to apply as long as they are not inconsistent with this law.

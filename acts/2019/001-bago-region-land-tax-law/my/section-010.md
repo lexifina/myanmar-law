@@ -1,2 +1,2 @@
-# ပုဒ်မ ၁၀
-နာယကအဖွဲ့သည် ကောင်စီ၏ လုပ်ငန်းတာဝန်များကို ဆောင်ရွက်ရန် ပုဒ်မ ၈ အရ ရွေးချယ် တင်မြှောက်ထားသူများကို အလုပ်အမှုဆောင်အဖွဲ့အဖြစ် တစ်ပါတည်း တာဝန်ပေးအပ်ရမည်။
+# Section 10
+The Land Taxation Department shall levy land tax in accordance with the provisions of this Law on any person who has the right to operate or use land in the ward or village tract except the land which is exempted from land tax under section 15 of this Law by the Prime Minister. In doing so, it should be assessed only once a year.

@@ -1,2 +1,2 @@
-# ပုဒ်မ ၆
-အစိုးရအဖွဲ့သည် ဝန်ကြီးဌာန ပြည်ထောင်စုဝန်ကြီး၊ ယင်းပြည်ထောင်စုဝန်ကြီးက တာဝန် ပေးအပ်သည့် ဝန်ကြီးဌာနမှ ညွှန်ကြားရေးမှူးချုပ် တစ်ဦး၊ တိုင်းရင်းဆေးပညာဦးစီးဌာနတွင် ဒုတိယညွှန်ကြားရေးမှူးချုပ် အဆင့်အောက်မနိမ့်သော ရာထူးတွင် တာဝန်ထမ်းဆောင်ခဲ့ဖူးသည့် အငြိမ်းစားပုဂ္ဂိုလ် တစ်ဦး နှင့် ဝါရင့်တိုင်းရင်းဆေးဆရာ လေးဦး စုစုပေါင်း ခုနစ်ဦး ပါဝင်သည့် နာယက အဖွဲ့ကို ဖွဲ့စည်းရမည်။
+# Section 6 Land taxes shall be determined at the rates prescribed in the appendix to this Law
+The Region Government shall request the Land Tax Assessment Department to carry out copper pillar work to set the modern land tax rate. From time to time, it is necessary to prepare and submit reasonable land tax rates based on the existing copper pillar activities.

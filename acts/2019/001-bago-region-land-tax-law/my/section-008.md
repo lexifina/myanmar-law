@@ -1,3 +1,2 @@
-# ပုဒ်မ ၈
-နာယကအဖွဲ့သည် ကောင်စီဝင်များထဲမှ ဥက္ကဋ္ဌ တစ်ဦးနှင့် ဒုတိယဥက္ကဋ္ဌ နှစ်ဦး၊ ကောင်စီဝင် ရှစ်ဦး၊
-အတွင်းရေးမှူး တစ်ဦး၊ တွဲဖက်အတွင်းရေးမှူး တစ်ဦး၊ ဘဏ္ဍာရေးမှူး တစ်ဦး၊ စာရင်းစစ်တစ်ဦးတို့ကို ကောင်စီဝင် များ၏ဆန္ဒမဲဖြင့် ရွေးချယ်တင်မြှောက်၍ တာဝန်ပေးအပ်ရမည်။
+# Section 8 Department under section 6 with the approval of the Region Hluttaw
+The Prime Minister shall issue an order announcing the period of assessment with the land tax rates amended under Section 7 of this Law.

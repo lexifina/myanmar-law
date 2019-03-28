@@ -1,2 +1,2 @@
-# ပုဒ်မ ၁၃
-ကောင်စီဖွဲ့စည်းခြင်း၊ အလုပ်အမှုဆောင်အဖွဲ့ ဖွဲ့စည်းခြင်း၊ အစည်းအဝေးကျင်းပခြင်းနှင့် ငွေကြေး ကိစ္စရပ်များကို ဘဏ္ဍာရေးစည်းမျဉ်းစည်းကမ်းသတ်မှတ်ချက်များနှင့်အညီ ဆောင်ရွက်ရမည်။
+# Section 13 Law
+If you fail to carry out land tax, land tax land tax matter, the rest of the money, but must be collected as open cases.

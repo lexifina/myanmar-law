@@ -1,3 +1,4 @@
-# ပုဒ်မ ၂၉
-ကောင်စီသည် ဘဏ္ဍာရေးဆိုင်ရာ ဆောင်ရွက်ချက်များကို တည်ဆဲဘဏ္ဍာရေး စည်းမျဉ်း၊
-စည်းကမ်း၊ ညွှန်ကြားချက်များနှင့်အညီ လိုက်နာဆောင်ရွက်ရမည်။
+# Section 29
+In implementing the provisions of this law:
+(A) The Region Government shall issue the necessary rules and regulations. Rules and Regulations The rules shall be issued within 90 days from the date of enactment of this law.
+(B) The Prime Minister shall issue the required notification letter for land tax matters; Order Instructions and procedures may be issued.
