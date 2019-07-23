@@ -1,0 +1,2 @@
+# Section 74
+The Region or State, or the Union Territory Committee on the Rights of the Child shall, under the guidance of the National Committee, establish the Township Coordination Bodies comprising suitable persons from the relevant township level government departments or government organizations or non-governmental organizations in coordination with the Region or State Advocate General’s Office, General Administration Department, Police Force and Social Welfare Office in order to implement the diversion programme for the child accused of committing an offence.

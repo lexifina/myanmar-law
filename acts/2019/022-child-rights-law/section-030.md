@@ -1,0 +1,2 @@
+# Section 30
+The relevant Social Welfare Officer for registration of adoption may, after the adoption has been registered, enquire, monitor or investigate, if necessary, whether the adoptive parents violate any duty and condition or prohibition relating to adoption in accordance with the specifications and if it is found that they violate any duty and condition or prohibition, he or she shall submit that the adoption should be cancelled with a remark to the Department of Social Welfare.

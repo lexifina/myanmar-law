@@ -1,0 +1,2 @@
+# Section 73
+The Department of Social Welfare shall, under the guidance of the National Committee, practise and provide the training by local and foreign experts for responsible persons from the relevant government departments or government organizations and volunteers from social welfare organizations or non-governmental organizations including juvenile judges, law officers, police force and Social Welfare Officers in order to implement the diversion programme for the best interests of the child accused of committing an offence.

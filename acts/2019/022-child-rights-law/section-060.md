@@ -1,0 +1,10 @@
+# Section 60
+In order to respect, protect and fulfil the rights of children who have been affected by armed conflicts, the relevant government departments and government organizations, armed forces and armed groups shall:
+(a) take feasible measures to prevent and protect a child against physical, emotional and sexual violence, neglect and exploitation within the State territory;
+(b) consider the children involved in or affected or displaced by armed conflicts as victims and implement the best interests of the children as a priority;
+(c) take measures against the recruitment and use of those in armed conflicts who have not attained the age of 18 years within the State territory and for discharge of such recruits;
+(d) ensure the prosecution of any person who is responsible for violations against children in connection with armed conflicts. If the violators are defence services personnel, the cases shall be transferred to a court-martial for taking action under military jurisdiction. After transferring the case, a certified copy of the decision of the court-martial shall be requested and sent it to the family of the violated child;
+(e) withdraw the case in which children involved in armed conflicts prosecuted under any other offence other than offences punishable by death, imprisonment for life, imprisonment for unlimited period or imprisonment for 20 years, and transfer the children to the Department of Social Welfare for reformation and care at a training school, shelter or temporary care centre or shelter;
+(f) take into consideration for the vulnerability of displaced children and victims as a result of armed conflicts, and ensure safety and access to the basic services as a priority;
+(g) disseminate information and give awareness to all adults and children in appropriate manners to know and adhere widely the provisions of this Chapter;
+(h) take measures and provide appropriate assistance for treatment and rehabilitation of children recruited or used, or affected in armed conflict for their education and reintegration into society to restore their physical and psychological well-being.

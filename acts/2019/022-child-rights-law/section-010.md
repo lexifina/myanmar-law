@@ -1,0 +1,3 @@
+# Section 10 State Government, Nay Pyi Taw Council and various levels of the Committee
+(a) The various levels of the Local Committee shall submit the report on functions and duties related to the rights of the child to the higher level of the Local Committee in accordance with the specifications.
+(b) The various levels of the Region or State Committee on the Rights of the Child or Union Territory Committee on the Rights of the Child shall submit the report on the functions and duties related to the rights of the child to the relevant Region or State Government or Nay Pyi Taw Council and the National Committee in accordance with the specifications.

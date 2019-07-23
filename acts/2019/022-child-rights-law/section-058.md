@@ -1,0 +1,4 @@
+# Section 58
+(a) Any person who thinks that a child specified in section 57 should be protected and cared may inform the relevant Social Welfare Officer, with reasons.
+(b) If the Social Welfare Officer receives the notice under subsection (a) or obtains information by any means by himself or herself, he or she shall investigate whether the child is in need of care and protection in accordance with the specifications, and submit the findings together with his or her remarks to the Department of Social Welfare in accordance with procedures. Moreover, the Social Welfare Officer may instruct to be entrusted the child to the parent or guardian, training school, shelter or temporary care centre or shelter.
+(c) The Social Welfare Officer shall report the case to the relevant police station if he or she finds that any person committed a crime against a child during the investigation.
