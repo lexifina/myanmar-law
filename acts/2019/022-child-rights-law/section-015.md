@@ -1,0 +1,4 @@
+# Section 15
+(a) If a volunteer or social organization or non-governmental organization wants to establish a shelter or temporary care centre or shelter, an application shall be submitted to the Department of Social Welfare to obtain the permit for establishment in accordance with the specifications.
+(b) The Department of Social Welfare may allow or refuse to issue the permit for establishment after scrutinizing the application under subsection (a) in accordance with the specifications. If the application is allowed, the permit shall be issued to the applicant by prescribing the tenure and conditions of the permit for establishment. If the application is refused, the Department shall reply a letter with the reason for rejection to the applicant.
+(c) The Department of Social Welfare shall proceed to renew the permit for establishment in accordance with the specifications upon the application for renewal of the permit after the expiry.

@@ -1,0 +1,6 @@
+# Section 91
+(a) The law officers of the Office of the Attorney General of the Union and various levels of law offices shall, in accordance with specifications, hire a lawyer to appear in the court at the expense of the State for the impoverished child offender who is charged with an offence punishable by death.
+(b) A child who is accused of, detained, arrested, charged with, sentenced or imprisoned for any offence or a child victim of an offence or witnesses related to the juvenile crime who wish to request support due to special circumstances may, in accordance with the specifications, request legal assistance from the Legal Aid Body of the relevant Region concerning with the juvenile crime.
+(c) There shall be the right of appeal or revision in accordance with law against the order or decision passed by the Juvenile Court under this Law.
+(d) A copy of the judgement and order passed by the Juvenile Court or Appellate Court or Court of Revision regarding the juvenile crime shall be sent to the relevant Region or State Social Welfare Office or Union Territory Social Welfare Office, Self-Administered Division or Self-Administered Zone Social Welfare Office or District Social Welfare Office.
+If it is passed by the Supreme Court of the Union, the copy of such judgment and order shall be sent to the Ministry.

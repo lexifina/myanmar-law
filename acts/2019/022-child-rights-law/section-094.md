@@ -1,0 +1,8 @@
+# Section 94
+The officer in charge of a prison shall:
+(a) make the best possible arrangements for a pregnant female prisoner to provide health care, delivery of a baby in any hospital outside prison and care of the mother and baby.
+If the child was born in prison, it shall not be mentioned on the birth certificate of the child;
+(b) allow the child of a female prisoner to stay with the mother in prison until he or she attains the age of 4 years if there is no guardian or caregiver outside prison or if the child was born in prison or if the mother wishes the child to remain with her. The child may be allowed to remain with the mother in prison until he or she attains the age of 6 years, if the mother so wishes;
+(c) be responsible for the food, livelihood and health care of the child who stays in prison with his or her mother who is a prisoner, and coordinate and make arrangements with the relevant government departments and government organizations in order to establish day care centres for early children and nursery schools, and to make sports and physical exercises;
+(d) inform the Department of Social Welfare promptly when a female prisoner dies in prison leaving behind a child living with her, or when a child living with a female prisoner attains the age of 6 years, in order to make arrangements for the care and guardianship of the child;
+(e) coordinate and make arrangements with the relevant government departments and government organizations to provide the continued formal education in prison, to supply teaching aids, to make sports and physical exercises for school-age children who are in prison and have incomplete education.
