@@ -1,0 +1,3 @@
+# Section 9
+The variety shall be deemed to be distinct if it is clearly distinguishable from any other variety whose existence is a matter of common knowledge at the time of the filing of the application.
+In particular, the filing of an application for the granting of a breeder’s right or for the entering of another variety in an official register of varieties, in any country, shall be deemed to render that other variety a matter of common knowledge from the date of the application, provided that the application leads to the granting of a breeder’s right or to the entering of the said other variety in the official register of varieties, as the case may be.
