@@ -1,0 +1,5 @@
+# Section 8
+The applied variety shall be deemed to be as a new plant variety,
+(a) if at the date of filing of the application for a breeder’s right, propagating or harvested material of the variety has not been sold or otherwise disposed of to others, by or with the consent of the breeder, for purposes of commercial exploitation of the variety earlier than one year within Myanmar before the date of filing the application, in other foreign countries earlier than four years or earlier than six years in case of trees and vines before the said date;
+(b) if propagating or harvested materials of the applied variety, which it was not possible to apply in the past, such varieties may be deemed to be new even if the sale for the purposes of commercial exploitation of propagating or harvested materials of such variety took place in Myanmar within four years before the filing date or, in the case of trees or of vines, within six years before the said date;
+(c) the provision under subsection (b) of this Section, shall apply to the applications for a breeder’s right filed within one year only after the enactment of this Law.

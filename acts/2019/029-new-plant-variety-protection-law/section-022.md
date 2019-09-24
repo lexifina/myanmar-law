@@ -1,0 +1,4 @@
+# Section 22
+(a) During the period between the publication of the application by Central Committee and the grant of that right the breeder shall enjoy provisional protection to safeguard the interests of the breeder.
+(b) The applicant is considered to be the holder of a breeder’s right in relation to any person who, during the provisional period has carried out acts which, once the right is granted, require the breeder’s authorization as provided in Sections 23, 24, 25 and 26. The applicant shall have the same rights to enter into license agreements and to initiate legal proceedings as if on the publication date the breeder’s right had been granted to the applicant in respect of the variety concerned. The rights conferred under this paragraph shall be deemed never to have been conferred if the right is not granted.
+CHAPTER (VII) PLANT BREEDER'S RIGHT

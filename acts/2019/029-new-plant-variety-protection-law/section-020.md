@@ -1,0 +1,5 @@
+# Section 20
+An applicant for a breeder’s right of a new plant variety:
+(a) shall enjoy the right of priority for a period of twelve months from the day after the date of filing of the first application if he/she applies a subsequent application for the same new plant variety after applying the right of protection in a foreign country or intergovernmental organization which has entered with Myanmar into agreements on plant variety protection.
+(b) shall submit, within a period of three months from the filing date of the application, a copy of documents which constitute the first application, certified to be a true copy by the authority with which that first application was filed, and samples or other evidence that the variety which is the subject matter of both applications is the same.
+(c) shall allow a period of two years after the expiration of the period of priority or, where the first application is rejected or withdrawn, an appropriate time, after such rejection or withdrawal, in which to furnish, to the Central Committee, any necessary information, documents or materials required for the purpose of the examination.

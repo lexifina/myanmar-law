@@ -1,0 +1,2 @@
+# Section 25
+Subject to provisions of Sections 27and 28, the acts referred to in Section 23 in respect of products made directly from harvested material of the protected variety falling within the provisions of Section 24 through the unauthorized use of the said harvested material shall require the authorization of the breeder, unless the breeder has had reasonable opportunity to exercise his right in relation to the said harvested material.

@@ -1,0 +1,2 @@
+# Section 24
+Subject to the provisions of Sections 27 and 28, the acts referred to in Section 23 in respect of harvested material, including entire plants and parts of plants, obtained through the unauthorized use of propagating material of the protected variety shall require the authorization of the breeder, unless the breeder has had reasonable opportunity to exercise his right in relation to the said propagating material.
