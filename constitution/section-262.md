@@ -1,6 +1,6 @@
 # Section 262
 (a) The Chief Minister of the Region or State shall :
-(i) select suitable persons who have prescribed qualifications under Sub-Section (a) of Section 261, from among the Region or State Hluttaw representatives or from among persons who are not Hluttaw representatives concerned;
+(i) select suitable persons who have prescribed qualifications under sub-section (a) of section 261;
 (ii) request for a list of suitable Defence Services personnel nominated by the Commander-in-Chief of the Defence Services to assign responsibilities of Security and Border Affairs;
 (iii) obtain a list of Chairpersons of Leading Bodies of the Self-Administered Division or the Self-Administered Zone in the Region or State concerned;
 (iv) obtain the list of Hluttaw representatives elected to carry out the affairs of National races in the Region or State concerned from the relevant Election Commission.
