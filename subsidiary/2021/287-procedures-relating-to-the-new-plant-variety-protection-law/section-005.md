@@ -1,0 +1,10 @@
+# Section 5
+(a) The Technical Committee shall preliminarily examine the application mentioned in subparagraph (a) of paragraph 4 whether it is in compliance with sections 8, 12 and 13 of the Law or not and if it is complied, the application shall be published and if there is no objection within one month, the DUS examiner shall continue to test whether the applied variety complies with the provisions of sections 9, 10 and 11 of the Law or not.
+(b) If there is a rejection due to the denomination of a new plant variety which does not comply with the provisions of sections 12 and 13 of the Law, the plant breeder shall submit other proposed denomination during three months from the rejected period.
+(c) If the new denomination shall not be submitted during prescribed period, the application shall be declared null and avoid automatically and reapplication may be made with new date.
+(d) The name of a new plant variety shall be registered in the Central Committee from the time of the granting of a plant breeder’s right.
+(e) In the examination of the application whether it complies with the provisions of sections 9, 10 and 11 of the Law or not mentioned in the subparagraph (a), the DUS examiners shall examine an applied variety by using one of the methods mentioned in the section 18 (b) of the Law, and analyze the recorded data and report to the Central Committee with remark, and the Central Committee shall announce it to the public.
+(f) If there is no objection by the public within one month, the Central Committee shall issue a recognition certificate to a plant breeder for the protection of a new plant variety in form (2).
+(g) If the Central Committee decides to reject the recognition as a new plant variety, the rejection shall be informed to the plant breeder.
+(h) The plant breeder shall pay the annual fee designated by the Central Committee with the approval of the Ministry for a protected new plant variety.
+(The Procedures relating to the New Plant Variety Protection Law)
