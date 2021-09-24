@@ -1,0 +1,2 @@
+# Section 11
+If a plant breeder requests to check whether any person acts done for commercial purposes, for experimental purposes, for propagation of the protected new plant variety on his or her own holdings with the permitted amount in this procedure and for the purpose of the breeding other varieties under section 28 of the Law or not, the members of the Technical Committee shall inspect these.
