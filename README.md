@@ -9,11 +9,11 @@ The law of Myanmar as a git history: one file per section (and per schedule, cha
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Myanmar's national law, which global-law reads at `myanmar/national/acts/`.
 
-**What is in it now:** the Constitution of 2008; 154 acts and laws, from the India Acts still in force (among them the Penal Code, the Code of Criminal Procedure and the Contract Act) through Burma Acts, Union laws and laws since 1988 (among them the Companies Law 2017, the Farmland Law and labour and investment laws); and 9 rules, regulations and notifications. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; every commit names its source.
+**What is in it now:** the Constitution of 2008; 317 acts and laws, from the India Acts still in force (among them the Penal Code, the Code of Criminal Procedure and the Contract Act) through Burma Acts, Union laws and laws since 1988 (among them the Companies Law 2017, the Farmland Law and labour and investment laws); and 14 rules, regulations and notifications. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; every commit names its source.
 
 Each act is a folder with one file per provision (`constitution/section-001.md` is section 1 of the Constitution; `acts/1860/india-act-045-penal-code/section-302.md` is section 302 of the Penal Code, punishment for murder). Each folder's `README.md` lists its provisions and names its source.
 
-The text is in English, as the sources print it; the Constitution is the official English version printed by the Ministry of Information in September 2008. Section 452 bases its interpretation on the Myanmar text, which is not part of this record yet: the Burmese PDFs we found are in legacy fonts or have unreliable text layers. Laws made after February 2021 are labelled by the authority that issued them, as published.
+The text is in English, as the sources print it, and in Burmese, the authoritative language, for 196 laws (in each act's `my/` folder: the Pyidaungsu Hluttaw's own PDFs, read by glyph id because their text layers map glyphs to the wrong characters; see STRUCTURE.md). The Constitution is the official English version printed by the Ministry of Information in September 2008. Burmese PDFs in legacy fonts (Zawgyi, Win Innwa) are still held. Laws made after February 2021 are labelled by the authority that issued them, as published.
 
 ## Questions as git commands
 
@@ -65,7 +65,7 @@ The Companies Law and the other laws taken as enacted are credited to the law th
 - **Most earlier versions.** Most acts have one version: the text as enacted or as last consolidated. The suspension of parts of the Constitution in February 2021 and later proclamations are not here.
 - **All of the law.** Laws whose texts are only scans, only in legacy-font Burmese, or have no reliable date are held back (listed in `REPRODUCE.md`); there is no case law.
 - **The Myanmar text**, which section 452 makes the basis of the Constitution's interpretation.
-- **Texts from their publisher.** The Myanmar Law Information System (mlis.gov.mm) and the Union Attorney General's Office do not answer from our network, so most texts are copies held by WIPO Lex, the Myanmar Law Library, FAOLEX and other libraries, marked `Source-status: secondary copy` in each commit.
+- **Texts from their publisher.** The Myanmar Law Information System (mlis.gov.mm) and the Union Attorney General's Office do not answer from our network, so most texts are copies held by WIPO Lex, the Myanmar Law Library, FAOLEX and other libraries, marked `Source-status: secondary copy` in each commit; the Burmese texts of the Pyidaungsu Hluttaw's laws come from the Hluttaw itself.
 - **Drawings.** The State Flag and State Seal in sections 437 and 438 are not included.
 
 ## Sources
@@ -79,6 +79,7 @@ The Companies Law and the other laws taken as enacted are credited to the law th
 | [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/MM) | Myanmar Law Information System texts: Code of Criminal Procedure, investment, IP, media and other laws | some | Copies of the official texts; some PDFs carry the publisher's OCR layer |
 | [Myanmar Law Library](https://www.myanmar-law-library.org/law-library/laws-and-regulations/) | India and Burma Acts, Union of Burma Acts and laws since 1988 | some | CC BY-SA 4.0; texts carry their amendment and repeal dates |
 | [FAOLEX](https://faolex.fao.org) | Land, farmland, forest, fisheries, environment, water and other laws and rules | no | FAO; non-commercial reuse with acknowledgement |
+| [Pyidaungsu Hluttaw](https://pyidaungsu.hluttaw.mm/governance/laws/third) | Pyidaungsu Hluttaw laws 2011 to 2020 and 2026, Burmese text as enacted | yes | State legal texts; read by glyph id (see STRUCTURE.md) |
 
 ## Licence
 
