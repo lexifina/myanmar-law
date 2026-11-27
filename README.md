@@ -9,7 +9,7 @@ The law of Myanmar as a git history: one file per section (and per schedule, cha
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Myanmar's national law, which global-law reads at `myanmar/national/acts/`.
 
-**What is in it now:** the Constitution of 2008; 120 acts and laws, from the India Acts still in force (among them the Penal Code, the Code of Criminal Procedure and the Contract Act) through Burma Acts, Union laws and laws since 1988 (among them the Companies Law 2017, the Farmland Law and labour and investment laws); and 9 rules, regulations and notifications. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; every commit names its source.
+**What is in it now:** the Constitution of 2008; 152 acts and laws, from the India Acts still in force (among them the Penal Code, the Code of Criminal Procedure and the Contract Act) through Burma Acts, Union laws and laws since 1988 (among them the Companies Law 2017, the Farmland Law and labour and investment laws); and 9 rules, regulations and notifications. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; every commit names its source.
 
 Each act is a folder with one file per provision (`constitution/section-001.md` is section 1 of the Constitution; `acts/1860/india-act-045-penal-code/section-302.md` is section 302 of the Penal Code, punishment for murder). Each folder's `README.md` lists its provisions and names its source.
 
