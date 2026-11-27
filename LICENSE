@@ -22,6 +22,9 @@ Source and Source-status trailers name the copy each text was read from:
 - FAOLEX (https://faolex.fao.org), Food and Agriculture Organization of the United Nations: texts whose
   Source-status names it. FAO terms: reuse for non-commercial purposes with acknowledgement of FAO as the source
   (https://www.fao.org/contact-us/terms/en/).
+- Pyidaungsu Hluttaw (https://pyidaungsu.hluttaw.mm): the Burmese texts of the Pyidaungsu Hluttaw's laws, as the
+  Hluttaw publishes them. State legal texts; no licence stated. The Burmese words were recovered from the PDFs'
+  embedded fonts by glyph id (see STRUCTURE.md), not retyped or corrected.
 
 The arrangement of this repository, its tables, commit messages and tools are by Lexifina and are dedicated to the
 public domain under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/), except where a source's

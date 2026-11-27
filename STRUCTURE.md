@@ -7,11 +7,13 @@
 | `acts/<year>/burma-act-NNN-<slug>/` | A Burma Act (1897 to 1947), e.g. `acts/1927/burma-act-011-water-power-act/` |
 | `acts/<year>/NNN-<slug>/` | A law since independence (Union of Burma Acts, Revolutionary Council, Pyithu Hluttaw, SLORC, SPDC, Pyidaungsu Hluttaw and later laws, each labelled by the authority that issued it as published), by year and number, e.g. `acts/2017/029-myanmar-companies-law/` |
 | `subsidiary/<year>/NNN-<slug>/` | Rules, regulations, notifications and orders, by year and number, e.g. `subsidiary/2017/035-myanmar-investment-rules/` |
+| `regions/<region>/acts/<year>/NNN-<slug>/`, `regions/<region>/subsidiary/...` | Laws and rules of a Region or State Hluttaw (Bago Region, Mon State), Burmese text, by year and number |
 
 Each folder holds one file per section (`section-302.md`; `section-004-a.md` is section 4A; `section-002-to-003.md` is
 a range the text prints as one omitted block), per chapter or part heading (`chapter-02.md`, `part-01.md`) and per
 schedule (`schedule-1.md`), and a `README.md` naming the source. A Burmese text of an act sits in its folder's `my/`
-subfolder. No folder holds more than 1,000 entries.
+subfolder (`ပုဒ်မ ၁၂` is `section-012.md`); a law held only in Burmese has a Burmese slug, e.g.
+`acts/2014/057-.../my/`. No folder holds more than 1,000 entries.
 
 ## Dates
 
@@ -37,5 +39,13 @@ its subject and `In-force:` trailer. No date in this repository is the day we do
 
 Every commit names its source (`Source:`) and, for a copy held by someone other than the issuing authority,
 `Source-status: secondary copy (...)`. `Text-source:` says whether the words are the PDF's own text layer or the
-publisher's OCR layer; we run no OCR of our own. Burmese texts held only in legacy fonts (Zawgyi, Win Innwa) or with a
-broken text layer are not included until a conversion validated against a Unicode copy exists.
+publisher's OCR layer; we run no OCR of our own.
+
+Burmese texts: the Pyidaungsu Hluttaw's PDFs (and many copies of them) are set in Unicode fonts (Pyidaungsu, Myanmar3)
+but their ToUnicode maps give many glyphs the wrong character. Those texts are read by glyph id from the fonts embedded
+in the PDF (the glyph names, cmap and GSUB substitutions of the font itself) and put back into Unicode storage order:
+`Text-source: glyph-id conversion`. A text is used only when at least 98% of its Burmese characters form well-formed
+syllables, almost no glyph is left unexplained, and, for the Hluttaw's own PDFs, the decoded title matches the
+Hluttaw's Unicode title to at least 98%. The same check applies to the PDFs of the Ministry of Information (often the
+state newspaper's page: the law is cut out from its title to its signature block) and of Region and State Hluttaws.
+Their number and day come from the decoded text itself. Texts in legacy fonts (Zawgyi, Win Innwa) are still held.
