@@ -25,7 +25,10 @@ Each version is one commit, dated 12:00 Asia/Yangon on the day it took effect, w
   notification (those are held until a day is found);
 - `publication`: for an older Act printed from its gazette, the day printed with it (gazette or signing date), when the
   record gives no separate day of commencement;
-- `publisher-record` (repeals): the repeal date the publisher's record prints.
+- `publisher-record` (repeals): the repeal date the publisher's record prints;
+- `edition` (with `Date-basis: edition`): a text printed in an undated consolidated edition (The Burma Code, Volume XII,
+  1958 edition: the Code of Civil Procedure and the Evidence Act), dated by the edition's date of publication; in force
+  that day at the latest.
 
 Before 1970, which git cannot store, a commit is dated 1 January 1970 plus one second per commit, with the real day in
 its subject and `In-force:` trailer. No date in this repository is the day we downloaded anything.
