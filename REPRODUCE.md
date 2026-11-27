@@ -69,6 +69,8 @@ No second build of this corpus has been compared yet.
 - Companies Law: the DICA English text is the Law as signed on 6 December 2017 (Law No. 29/2017). Its from date, 1 August 2018, is the commencement date fixed under section 1(b) by President Notification 48/2018; that date is a historical fact and is not in the text. Later amendments are not recorded.
 - Companies Law: Part and Division headings are files; the italic sub-headings inside Divisions and the contents pages are dropped; each (a), (i), (A) item starts a line.
 
+- Runner (scripts/myanmar-law/runner, 2026-11-27): WIPO Lex, Myanmar Law Library and FAOLEX texts are read from their PDFs' own text layers (no OCR of our own), split into one file per section, and dated by the rules in STRUCTURE.md. Held back, with the reason: 197 Burmese text layer unreliable; 116 Burmese in a legacy font; 66 layout not recognised; 45 no reliable date; 42 no law number or year in the title; 26 scan without a text layer; 4 commencement left to a notification; no in-force day in the record; 1 law year 1988 does not fit the date 1998-06-08; 1 law year 2006 does not fit the date 2008-12-05; 1 an older version.
+
 ## What AI did and did not do
 
 The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.

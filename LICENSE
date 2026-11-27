@@ -1,17 +1,25 @@
-The legal text is the Constitution of the Republic of the Union of Myanmar (2008), English version, printed by
-the Printing and Publishing Enterprise, Ministry of Information, Myanmar, in September 2008. It is a state legal
-text and no licence is stated for it. It was read from the copy held by the Online Burma/Myanmar Library
-(https://www.burmalibrary.org).
+The legal texts in this repository are laws and other official instruments of Myanmar (and the India and Burma Acts
+in force there). They are state legal texts; no licence is stated for them by the issuing authorities. Each commit's
+Source and Source-status trailers name the copy each text was read from:
 
-The Penal Code (India Act XLV, 1860), text incorporating amendments to 25 March 2019, is the Myanmar Law Information System
-text, a state legal text with no stated licence, read from the copy held by UNODC SHERLOC (https://sherloc.unodc.org).
+- The Constitution of the Republic of the Union of Myanmar (2008), English version, printed by the Printing and
+  Publishing Enterprise, Ministry of Information, in September 2008, read from the copy held by the Online
+  Burma/Myanmar Library (https://www.burmalibrary.org). No licence stated.
+- The Penal Code (India Act XLV, 1860), Myanmar Law Information System text incorporating amendments to 25 March
+  2019, read from the copy held by UNODC SHERLOC (https://sherloc.unodc.org). No licence stated.
+- The Myanmar Companies Law (Pyidaungsu Hluttaw Law No. 29, 2017), English text, read from the Directorate of
+  Investment and Company Administration (https://www.myco.dica.gov.mm). No licence stated.
+- Myanmar Law Library (https://www.myanmar-law-library.org): the Contract Act and the other texts whose Source-status
+  names it. The Library's collection is published under the Creative Commons Attribution-ShareAlike 4.0
+  International licence (https://creativecommons.org/licenses/by-sa/4.0/). Files derived from it are shared under
+  the same licence, with attribution to the Myanmar Law Library.
+- WIPO Lex (https://www.wipo.int/wipolex/), World Intellectual Property Organization: copies of Myanmar Law
+  Information System texts. WIPO Lex terms of use: https://www.wipo.int/tools/en/disclaim.html. The texts are
+  official texts of Myanmar; WIPO claims no rights in them.
+- FAOLEX (https://faolex.fao.org), Food and Agriculture Organization of the United Nations: texts whose
+  Source-status names it. FAO terms: reuse for non-commercial purposes with acknowledgement of FAO as the source
+  (https://www.fao.org/contact-us/terms/en/).
 
-The Contract Act (India Act IX, 1872) is a state legal text with no stated licence, read from the copy held by the
-Myanmar Law Library (https://www.myanmar-law-library.org).
-
-The Myanmar Companies Law (Pyidaungsu Hluttaw Law No. 29, 2017), English text, is a state legal text with no stated licence,
-read from the Directorate of Investment and Company Administration (https://www.myco.dica.gov.mm).
-
-The arrangement of this repository, its tables, commit messages and tools are by Lexifina and may be reused under
-the Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/). This
-repository is not legal advice and not an official publication.
+The arrangement of this repository, its tables, commit messages and tools are by Lexifina and are dedicated to the
+public domain under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/), except where a source's
+own terms above require otherwise. This repository is not legal advice and not an official publication.

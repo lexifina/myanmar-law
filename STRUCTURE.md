@@ -1,0 +1,35 @@
+# Structure
+
+| Folder | What it holds |
+| --- | --- |
+| `constitution/` | The Constitution of the Republic of the Union of Myanmar (2008) |
+| `acts/<year>/india-act-NNN-<slug>/` | An India Act in force in Myanmar, by its year and number, e.g. `acts/1860/india-act-045-penal-code/`, `acts/1898/india-act-005-code-of-criminal-procedure/` |
+| `acts/<year>/burma-act-NNN-<slug>/` | A Burma Act (1897 to 1947), e.g. `acts/1927/burma-act-011-water-power-act/` |
+| `acts/<year>/NNN-<slug>/` | A law since independence (Union of Burma Acts, Revolutionary Council, Pyithu Hluttaw, SLORC, SPDC, Pyidaungsu Hluttaw and later laws, each labelled by the authority that issued it as published), by year and number, e.g. `acts/2017/029-myanmar-companies-law/` |
+| `subsidiary/<year>/NNN-<slug>/` | Rules, regulations, notifications and orders, by year and number, e.g. `subsidiary/2017/035-myanmar-investment-rules/` |
+
+Each folder holds one file per section (`section-302.md`; `section-004-a.md` is section 4A; `section-002-to-003.md` is
+a range the text prints as one omitted block), per chapter or part heading (`chapter-02.md`, `part-01.md`) and per
+schedule (`schedule-1.md`), and a `README.md` naming the source. A Burmese text of an act sits in its folder's `my/`
+subfolder. No folder holds more than 1,000 entries.
+
+## Dates
+
+Each version is one commit, dated 12:00 Asia/Yangon on the day it took effect, which its `In-force:` trailer repeats.
+`In-force-basis:` says where that day comes from:
+
+- `last-amendment` / `consolidation`: a consolidated text, dated by the last amendment it shows (or the date its publisher
+  consolidated it to). It was in force that day at the latest; the commit is credited to the publisher of the text;
+- `entry-into-force`: the entry-into-force day the publisher's record gives;
+- `enactment`: the day the law was enacted, used only when its own commencement clause does not leave the day to a
+  notification (those are held until a day is found).
+
+Before 1970, which git cannot store, a commit is dated 1 January 1970 plus one second per commit, with the real day in
+its subject and `In-force:` trailer. No date in this repository is the day we downloaded anything.
+
+## Sources and text
+
+Every commit names its source (`Source:`) and, for a copy held by someone other than the issuing authority,
+`Source-status: secondary copy (...)`. `Text-source:` says whether the words are the PDF's own text layer or the
+publisher's OCR layer; we run no OCR of our own. Burmese texts held only in legacy fonts (Zawgyi, Win Innwa) or with a
+broken text layer are not included until a conversion validated against a Unicode copy exists.
