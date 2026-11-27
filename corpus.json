@@ -1,0 +1,29 @@
+{
+  "corpus": "mm/national/acts",
+  "name": "Myanmar law: the Constitution, Acts and Union laws of Myanmar, with subsidiary legislation, from official texts and their secondary copies (WIPO Lex, Myanmar Law Library, FAOLEX)",
+  "label": "Myanmar",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Source",
+      "Source-status",
+      "Text-source",
+      "Kind"
+    ],
+    "time": "12:00 Asia/Yangon (UTC+6:30)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the enacting law for a text as enacted; the publisher of the text for a consolidated text",
+  "citation": {
+    "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/section-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(section|s\\.?) ?{n}\\b"
+  },
+  "sources": [
+    "https://www.wipo.int/wipolex/en/members/profile/MM",
+    "https://www.myanmar-law-library.org",
+    "https://faolex.fao.org"
+  ]
+}

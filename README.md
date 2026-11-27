@@ -9,11 +9,11 @@ The law of Myanmar as a git history: one file per section (and per schedule, cha
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Myanmar's national law, which global-law reads at `myanmar/national/acts/`.
 
-**What is in it now:** four acts, each in one version: the Constitution of 2008 (preamble, sections 1 to 457 and five schedules), the Penal Code (1860) as amended to 25 March 2019, the Contract Act (1872) and the Myanmar Companies Law (2017), 1,765 provisions in all. [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions; [`data/laws.csv`](data/laws.csv) lists the law or publisher each version is credited to.
+**What is in it now:** the Constitution of 2008; 84 acts and laws, from the India Acts still in force (among them the Penal Code, the Code of Criminal Procedure and the Contract Act) through Burma Acts, Union laws and laws since 1988 (among them the Companies Law 2017, the Farmland Law and labour and investment laws); and 9 rules, regulations and notifications. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; every commit names its source.
 
-Each act is a folder with one file per provision (`constitution/section-001.md` is section 1 of the Constitution; `penal-code/section-302.md` is section 302 of the Penal Code, punishment for murder). Each folder's `README.md` lists its provisions and their changes.
+Each act is a folder with one file per provision (`constitution/section-001.md` is section 1 of the Constitution; `acts/1860/india-act-045-penal-code/section-302.md` is section 302 of the Penal Code, punishment for murder). Each folder's `README.md` lists its provisions and names its source.
 
-The text is in English, as the sources print it; the Constitution is the official English version printed by the Ministry of Information in September 2008. Section 452 bases its interpretation on the Myanmar text, which is not part of this record.
+The text is in English, as the sources print it; the Constitution is the official English version printed by the Ministry of Information in September 2008. Section 452 bases its interpretation on the Myanmar text, which is not part of this record yet: the Burmese PDFs we found are in legacy fonts or have unreliable text layers. Laws made after February 2021 are labelled by the authority that issued them, as published.
 
 ## Questions as git commands
 
@@ -51,7 +51,7 @@ Each commit is dated at noon, Asia/Yangon, on the day the version took effect, a
 - the Companies Law, 1 August 2018, its commencement under President Notification 48/2018 (it was signed on 6 December 2017);
 - the Penal Code and the Contract Act, whose texts give no such day: the Penal Code from its last amendment shown, 25 March 2019 (Law No. 10/2019), and the Contract Act from the day its PDF was made, 4 June 2018 (the Act came into force on 1 September 1872).
 
-The Companies Law is credited to the law that enacted it (`Pyidaungsu Hluttaw Law No. 29/2017`). The other three acts are each the "oldest version available", credited to the publisher of the text, not to a law.
+The Companies Law and the other laws taken as enacted are credited to the law that made them (for example `Pyidaungsu Hluttaw Law No. 29/2017`). A consolidated text (the Penal Code, the Code of Criminal Procedure and others "as amended to" a date) is dated by the last amendment it shows and credited to the publisher of the text; the `In-force-basis:` trailer says which rule gave the day.
 
 ## How it is checked
 
@@ -62,10 +62,10 @@ The Companies Law is credited to the law that enacted it (`Pyidaungsu Hluttaw La
 
 ## What it does not show
 
-- **Later history.** No official consolidated text with amendments was found, so each act has one version. Later amendments, the suspension of parts of the Constitution in February 2021 and later proclamations are not here.
-- **Most of the law.** Only these four acts: no other laws, no regulations or notifications, and no case law.
+- **Most earlier versions.** Most acts have one version: the text as enacted or as last consolidated. The suspension of parts of the Constitution in February 2021 and later proclamations are not here.
+- **All of the law.** Laws whose texts are only scans, only in legacy-font Burmese, or have no reliable date are held back (listed in `REPRODUCE.md`); there is no case law.
 - **The Myanmar text**, which section 452 makes the basis of the Constitution's interpretation.
-- **Texts from their publisher.** Only the Companies Law is read from its publisher; the other three are copies held by libraries (see Sources).
+- **Texts from their publisher.** The Myanmar Law Information System (mlis.gov.mm) and the Union Attorney General's Office do not answer from our network, so most texts are copies held by WIPO Lex, the Myanmar Law Library, FAOLEX and other libraries, marked `Source-status: secondary copy` in each commit.
 - **Drawings.** The State Flag and State Seal in sections 437 and 438 are not included.
 
 ## Sources
@@ -76,10 +76,13 @@ The Companies Law is credited to the law that enacted it (`Pyidaungsu Hluttaw La
 | [UNODC SHERLOC](https://sherloc.unodc.org/cld/uploads/res/document/mmr/1861/myanmar_penal_code_html/The_Penal_Code_incorporating_amendments_to_25_March_2019.pdf) | Penal Code, Myanmar Law Information System text amended to 25 March 2019 | no | A copy of the official text; marginal notes follow the section number |
 | [Myanmar Law Library](https://www.myanmar-law-library.org/IMG/pdf/the_contract_act.pdf) | Contract Act, Burma Code text | no | Sections 76 to 123 and 239 to 266 shown as repealed |
 | [Directorate of Investment and Company Administration](https://www.myco.dica.gov.mm/documentation/mm/MCL.en-US.pdf) | Myanmar Companies Law, official English text | no | The Law as signed; later amendments are not recorded |
+| [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/MM) | Myanmar Law Information System texts: Code of Criminal Procedure, investment, IP, media and other laws | some | Copies of the official texts; some PDFs carry the publisher's OCR layer |
+| [Myanmar Law Library](https://www.myanmar-law-library.org/law-library/laws-and-regulations/) | India and Burma Acts, Union of Burma Acts and laws since 1988 | some | CC BY-SA 4.0; texts carry their amendment and repeal dates |
+| [FAOLEX](https://faolex.fao.org) | Land, farmland, forest, fisheries, environment, water and other laws and rules | no | FAO; non-commercial reuse with acknowledgement |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). The four texts are state legal texts, and no licence is stated for any of them; Lexifina's arrangement, tables, commit messages and tools are under the Creative Commons Attribution 4.0 International licence.
+See [`LICENSE`](LICENSE). The texts are state legal texts, and no licence is stated for them by the issuing authorities; files derived from the Myanmar Law Library are shared under CC BY-SA 4.0, as it requires. Lexifina's arrangement, tables, commit messages and tools are dedicated to the public domain under CC0 1.0.
 
 No AI model wrote, translated or corrected legal text; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
