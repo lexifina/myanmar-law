@@ -22,7 +22,10 @@ Each version is one commit, dated 12:00 Asia/Yangon on the day it took effect, w
   consolidated it to). It was in force that day at the latest; the commit is credited to the publisher of the text;
 - `entry-into-force`: the entry-into-force day the publisher's record gives;
 - `enactment`: the day the law was enacted, used only when its own commencement clause does not leave the day to a
-  notification (those are held until a day is found).
+  notification (those are held until a day is found);
+- `publication`: for an older Act printed from its gazette, the day printed with it (gazette or signing date), when the
+  record gives no separate day of commencement;
+- `publisher-record` (repeals): the repeal date the publisher's record prints.
 
 Before 1970, which git cannot store, a commit is dated 1 January 1970 plus one second per commit, with the real day in
 its subject and `In-force:` trailer. No date in this repository is the day we downloaded anything.
