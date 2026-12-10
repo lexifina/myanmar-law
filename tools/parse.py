@@ -83,6 +83,6 @@ corpus = {
     'Amendments, the 2021 suspension and later proclamations are not recorded: no official consolidated text was found. The text is the 2008 printing only.',
     'Page numbers and chapter headings are dropped; wrapped lines are joined; sub-clauses (a), (b) and list items each start a line; curly quotes and dashes are made plain.',
     'The state flag and seal drawings in sections 437 and 438 are not text and are not included.'],
-  'ai_use': ['none. Claude Code wrote the parser; no model produced or altered any legal text.']}
+  'ai_use': ['none. An AI model wrote the parser; no model produced or altered any legal text.']}
 (H / 'corpus.json').write_text(json.dumps(corpus, ensure_ascii=False, indent=1) + '\n', encoding='utf8', newline='\n')
 print(len(units), 'units')
