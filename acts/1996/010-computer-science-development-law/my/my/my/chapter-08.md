@@ -1,2 +1,0 @@
-# Chapter VIII
-Finance
